@@ -14,6 +14,132 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  // ─── SEC FY2027 examination priorities: technology (November 2026) ───────
+  {
+    id: 30,
+    slug: "sec-2027-exam-priorities-ai-account-takeover-reg-s-p",
+    category: "Exam Readiness",
+    title: "What the SEC Will Examine in 2027: AI, Account Takeovers, and Regulation S-P",
+    excerpt: "The SEC's fiscal 2027 examination priorities create no new rules, but they say plainly where examiners will look: how firms use and monitor AI (the SEC now calls it \"super intelligence\"), how they stop account takeovers and fraudulent transfers, and whether the amended Regulation S-P is actually running. Here is what the document says, what the law requires, and what to have ready.",
+    image: "/assets/blog/centience-sec-2027-exam-priorities.png",
+    author: "Orville Matias",
+    date: "November 2026",
+    metaTitle: "SEC 2027 Exam Priorities: AI and Reg S-P | Centience",
+    metaDescription: "What the SEC's FY2027 exam priorities say about AI, account takeovers, Regulation S-P and S-ID, what the rules require, and what evidence to have ready.",
+    content: `
+[STAT_CARDS]
+Oct 23, 2026 | Priorities Released | A staff statement that creates no new or additional obligations
+348 | SEC Enforcement Actions, FY2026 | $1.095 billion in monetary relief ordered
+$325,000 | Reg S-P and S-ID Penalty | After branch email account takeovers from 2019 to 2024
+June 3, 2026 | Smaller-Entity Compliance Date | Amended Reg S-P now applies to firms of every size
+[/STAT_CARDS]
+
+On October 23, 2026, the SEC's Division of Examinations published its **[Fiscal Year 2027 Examination Priorities](https://www.sec.gov/files/2027-exam-priorities.pdf)**. Most of the document covers fiduciary duty, conflicts, complex products and broker-dealer financial responsibility. The technology section is short, but it is more specific than usual, and it lines up with an enforcement case that has already happened.
+
+This article covers three things: what the document actually says about technology, which rules sit underneath it, and what a registered investment adviser or broker-dealer should be able to show an examiner in 2027.
+
+## First, what this document is and isn't
+
+The priorities are a staff statement, and the document says so on its first page. In the Division's words, it "has no legal force or effect: it does not alter or amend applicable law, and it creates no new or additional obligations for any person." The [press release](https://www.sec.gov/newsroom/press-releases/2026-109-sec-announces-fiscal-year-2027-examination-priorities) adds that the priorities "are not an exhaustive list of the matters that examiners will review."
+
+That cuts both ways. Nothing in the priorities is a new requirement. But the priorities tell you where examiners will spend their time, and examiners test you against rules that already exist. Treat the document as a map of where the existing rules will be tested, not as a new rulebook.
+
+## The SEC's new word for AI
+
+The 2027 document uses a term most firms have not seen in a regulator's mouth before: **super intelligence (SI)**. The document does not define it. Its examples describe the tools firms already use. In the leadership message, the Division writes that registrants are "using generative SI tools to support research, drafting, coding, and client communications, as well as advisory and portfolio management functions, and compliance monitoring and surveillance."
+
+The more important sentence comes next. The Division says it is trying to understand "how the technologies influence outcomes and whether firms continue to comply with existing, technology-neutral obligations."
+
+[CALLOUT:Rule]
+There is still no SEC rule titled "AI." For an adviser, the obligations that apply to AI use are the ones that already apply to everything else: the compliance rule (Rule 206(4)-7), which requires reasonably designed policies and an annual review of their adequacy and effectiveness; the books and records rule (Rule 204-2); and the fiduciary duty and anti-fraud provisions. For a broker-dealer, FINRA has said the same thing in [Regulatory Notice 24-09](https://www.finra.org/rules-guidance/notices/24-09): its rules are technology-neutral, so supervision (Rule 3110), communications (Rule 2210) and recordkeeping (Rule 4511) apply when firms use generative AI. **The priorities confirm that examiners will test AI use against these existing obligations.**
+[/CALLOUT]
+
+The priorities name where examiners will look. Under "Emerging Financial Technology," the Division will prioritize "policies and procedures relating to monitoring SI, including its use in fraud prevention and detection, back-office operations, compliance with AML and Reg BI obligations, and trading functions." For automated investment tools and algorithms, reviews will generally assess whether "(1) representations are fair and accurate; (2) operations and controls are consistent with disclosures made to investors; and (3) algorithms lead to advice or recommendations consistent with investors' investment profiles or stated strategies."
+
+In practice, an examiner asking about AI is likely to ask three plain questions. Which AI tools are your people using, and for what? Who decided each use was acceptable, and on what conditions? And how do you know the conditions are being followed? A firm that can answer all three in writing, with dates, is in a very different position from one that has a policy and nothing else.
+
+## Attackers are using it too
+
+The same section turns to threats. "Threat actors are using SI to automate and accelerate cyberattacks, making those attacks more efficient and harder to detect." The Division will focus on firms' "assessment and preparation for potential threats from SI-related cyberattacks," naming "SI-generated phishing messaging and synthetic or deepfake voice and video used for social engineering."
+
+This is the most practical paragraph in the document for a small firm, because the attack it describes is ordinary and cheap. A convincing email from a client, or a phone call in a client's voice, asks for a wire or a change of bank details. The defenses are also ordinary:
+
+- **Call-back verification** on any request to move money or change account instructions, using a number already on file, never one supplied in the request.
+- **A second person** to approve transfers above a threshold, with the approval recorded.
+- **Training that shows current examples.** Annual security awareness training should include voice and video impersonation, not only misspelled phishing emails.
+- **An incident scenario that rehearses it.** Your incident response tabletop should include a deepfake request, not only ransomware.
+
+## Account takeover is the case that already happened
+
+The priorities' section on Regulation S-ID is explicit: examiners will focus on "identification and detection of and response to red flags intended to prevent and mitigate against identity theft, particularly during customer account takeovers and fraudulent transfers," and will assess "whether firms are updating their Identity Theft Prevention Program to address emerging risks, such as those related to SI and stolen credentials."
+
+That language describes a case the SEC has already brought. On November 25, 2025, the Commission settled with **[M Holdings Securities](https://www.sec.gov/enforcement-litigation/administrative-proceedings/34-104255-s)**, an Oregon broker-dealer and investment adviser, for violating Rule 30(a) of Regulation S-P and Rule 201 of Regulation S-ID. Between July 2019 and March 2024, several of the firm's branch offices experienced email account takeovers that exposed records and personal information of approximately 8,500 individuals. The firm agreed to a censure, a cease-and-desist order and a **$325,000** civil penalty.
+
+[CALLOUT:Rule]
+Read what the order describes as missing. Before September 2020 the firm had no written policies to govern information security across its branch offices. After it adopted one, branches "continued to lack required information security policies and controls, such as multi-factor authentication, annual security awareness training, and written incident response policies, through March 2024." And its Identity Theft Prevention Program was not updated to reflect the risks shown by its own incidents. **None of these is an advanced control. Each is a basic one that was missing, or written down but not followed.**
+[/CALLOUT]
+
+The SEC's [fiscal 2026 enforcement results](https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026), released November 10, list the case among actions involving "privacy and identity-protection breaches." Overall enforcement volume fell, to 348 actions, but cases about basic compliance obligations continued.
+
+## Regulation S-P: the amended rule is now being examined
+
+The amendments to Regulation S-P adopted in 2024 are now in force for every covered firm. Larger entities had to comply by December 3, 2025, and smaller entities by June 3, 2026. The priorities say examiners will evaluate "response program policies and procedures for unauthorized access to or use of customer information, including customer notification procedures and oversight of service providers," and will "review how firms are addressing operational risk, including technology risks."
+
+What the rule itself requires, for SEC-registered advisers and broker-dealers:
+
+[TIMELINE]
+Safeguards (17 CFR 248.30(a)(1)–(2)) | Written policies and procedures that address administrative, technical and physical safeguards for customer information. This is the provision M Holdings was charged under.
+Incident response program (248.30(a)(3)) | Procedures reasonably designed to detect, respond to and recover from unauthorized access to or use of customer information, including assessing the incident and containing it.
+Customer notification (248.30(a)(4)) | Notice to affected individuals whose sensitive customer information was, or is reasonably likely to have been, accessed or used without authorization, as soon as practicable and no later than 30 days after becoming aware of the incident, unless an exception applies.
+Service provider oversight (248.30(a)(5)) | Policies and procedures for oversight of service providers, including due diligence and monitoring, so that each provider protects customer information and, under 248.30(a)(5)(i)(B), notifies the firm as soon as possible and no later than 72 hours after becoming aware of a breach affecting a customer information system it maintains.
+[/TIMELINE]
+
+One scope point is often missed. Regulation S-P applies to SEC-registered advisers and broker-dealers. A state-registered or exempt reporting adviser is generally covered instead by the FTC's Safeguards Rule, which has its own requirements. Confirm which regime applies before you build to either.
+
+## Cybersecurity: the list examiners read from
+
+The general cybersecurity paragraph is effectively a checklist. Examinations "will review firms' policies and procedures regarding governance practices, data loss prevention, access controls, account management, and the response and recovery protocols for cyber-related incidents, including ransomware attacks," and the Division "will assess risks associated with registrants' increased use of third-party service providers and shared technologies."
+
+For advisers, two further lines matter. The Division will focus on "advisers using third parties to access clients' accounts, where existing controls may be insufficient to protect client assets and data." And it will prioritize advisers that have changed: firms that grew "through mergers, acquisitions or other means, or are operating from multiple geographically dispersed branch offices." Examinations will also "typically analyze an adviser's annual compliance review." The M Holdings facts, with incidents spread across branch offices running different controls, are the kind of situation that sentence is aimed at.
+
+## What to have ready
+
+None of the following is new law. It is the evidence that answers the questions the priorities say examiners will ask.
+
+- **An AI use register by workflow, not just a tool list.** For each use: the tool and account type (firm or personal), what data it may receive, who may use it, the conditions, who approved it and when, and the records decision for that workflow.
+- **MFA coverage for every person with access to customer information**, including contractors, branch staff and service accounts. Record any exception with a named owner, a reason and an expiry date.
+- **A written transfer-verification procedure**, plus evidence it is followed: call-back logs, second approvals, and the date it was last tested.
+- **An Identity Theft Prevention Program with a recent update date**, and a note of what changed and why, including stolen credentials and AI-assisted impersonation.
+- **An incident response plan that has been exercised.** Keep the date, the scenario (ideally including ransomware and a deepfake request), who took part, and what you changed afterwards.
+- **A service provider inventory** showing which vendors hold or can reach customer information, their notification terms (including 72 hours), and the date of their last review.
+- **An annual compliance review that tests implementation, not just wording**: which controls were checked, how, and what was found and fixed.
+
+## Three things not to over-read
+
+**There is no new AI rule.** The priorities say examiners will test AI use against existing, technology-neutral obligations. A separately titled AI policy or an AI committee is not something the rules examined here prescribe, although a written policy is often the simplest way to show your procedures cover AI.
+
+**There is no universal requirement to archive every prompt or pre-approve every AI output.** Some prompts and responses will be required records, and some outputs will be communications that need review. Which ones depends on the workflow, so assess each workflow against the records and communications rules that apply to it.
+
+**A clean list does not guarantee a clean exam.** The priorities are not exhaustive, and an examiner can ask about anything. What the list does give you is a fair indication of where a well-prepared firm should already have answers.
+
+If you want a fast read on where your firm stands against these areas, the Centience Governance Score is a free, five-minute self-assessment that scores your firm 0–100 across cybersecurity, data and records, supervision, infrastructure and AI governance.
+
+[CTA_BUTTON:Get Your Free Governance Score|/assessments/governance-score]
+
+[RELATED_SERVICE:Technology Governance for Regulated Firms|Read-only verification of your controls against the rules that apply to your firm, AI use decisions recorded by workflow, findings with a named owner, exceptions with an expiry date, and dated evidence, all alongside your existing IT team or MSP.|/governance]
+
+For the vendor side of Regulation S-P, see [vendor due diligence in 2026](/insights/vendor-due-diligence-third-party-risk-reg-sp-finra-2026). For what happens after a gap is found, see [why compliance programs fail after the finding](/insights/governance-findings-who-chases-remediation-accountability). Or read more about [AI governance](/ai-governance) and [cybersecurity governance](/cybersecurity) for regulated firms.
+
+[FAQ_ACCORDION]
+Are the SEC's examination priorities binding? | No. The document states that it is a staff statement with "no legal force or effect" that "creates no new or additional obligations for any person." It describes where the Division of Examinations expects to focus. Examiners then test firms against rules that already exist, such as the compliance rule, Regulation S-P and Regulation S-ID.
+What does "super intelligence" mean in the SEC's 2027 priorities? | The document uses "super intelligence (SI)" without defining it. Its examples describe generative tools firms already use for research, drafting, coding, client communications, portfolio management and compliance monitoring. It does not introduce a new category of regulated technology; the Division says it will assess whether firms using these tools continue to comply with existing, technology-neutral obligations.
+Do we need a separate AI policy to satisfy examiners? | The rules discussed here do not prescribe a separately titled AI policy. What they require is policies and procedures reasonably designed to address how the firm actually operates, which now usually includes AI use. Many firms find a short written AI use policy, backed by a register of approved uses, is the clearest way to show that.
+Does Regulation S-P apply to state-registered investment advisers? | Generally no. Regulation S-P applies to SEC-registered investment advisers, broker-dealers and investment companies, among others. State-registered and exempt reporting advisers are generally subject to the FTC's Safeguards Rule instead. Confirm your firm's regime before building a program to either.
+What is the 72-hour service provider provision in amended Regulation S-P? | A firm's service provider oversight policies must be reasonably designed to ensure that each service provider takes appropriate measures to notify the firm as soon as possible, and no later than 72 hours, after becoming aware of a breach resulting in unauthorized access to a customer information system it maintains. Firms commonly support this through contract terms and due diligence records.
+What did the SEC find missing in the M Holdings case? | According to the SEC's summary, the firm had no written information security policies across its branch offices before September 2020, and branches continued to lack controls such as multi-factor authentication, annual security awareness training and written incident response policies through March 2024. Its Identity Theft Prevention Program was not updated to reflect risks from its own incidents. The firm paid a $325,000 civil penalty.
+[/FAQ_ACCORDION]
+`,
+  },
   // ─── The accountability gap after a finding (October 2026) ───────────────
   {
     id: 29,

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0b1520"/>
+      <stop offset="100%" style="stop-color:#1a2540"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e8b84b"/>
+      <stop offset="100%" style="stop-color:#f5d070"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Diagonal rule lines -->
+  <g stroke="#e8b84b" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="630" x2="630" y2="0"/>
+    <line x1="200" y1="630" x2="830" y2="0"/>
+    <line x1="400" y1="630" x2="1030" y2="0"/>
+    <line x1="600" y1="630" x2="1200" y2="30"/>
+    <line x1="800" y1="630" x2="1200" y2="230"/>
+  </g>
+
+  <!-- Watermark -->
+  <text x="600" y="392" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif" font-size="190" font-weight="900"
+        fill="#e8b84b" fill-opacity="0.025" text-anchor="middle" letter-spacing="8">FY2027</text>
+
+  <!-- Right: the three focus areas -->
+  <g transform="translate(720, 150)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+          font-size="14" font-weight="700" fill="#e8b84b" fill-opacity="0.6" letter-spacing="2.6">WHERE EXAMINERS WILL LOOK</text>
+
+    <g transform="translate(0, 34)">
+      <rect x="0" y="0" width="340" height="84" rx="10" fill="#e8b84b" fill-opacity="0.06" stroke="#e8b84b" stroke-opacity="0.35"/>
+      <text x="22" y="36" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+            font-size="22" font-weight="800" fill="#f5d070">Super intelligence</text>
+      <text x="22" y="62" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+            font-size="15" font-weight="500" fill="#ffffff" fill-opacity="0.55">Use, monitoring, deepfake threats</text>
+    </g>
+
+    <g transform="translate(0, 134)">
+      <rect x="0" y="0" width="340" height="84" rx="10" fill="#e8b84b" fill-opacity="0.06" stroke="#e8b84b" stroke-opacity="0.35"/>
+      <text x="22" y="36" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+            font-size="22" font-weight="800" fill="#f5d070">Account takeover</text>
+      <text x="22" y="62" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+            font-size="15" font-weight="500" fill="#ffffff" fill-opacity="0.55">Regulation S-ID red flags</text>
+    </g>
+
+    <g transform="translate(0, 234)">
+      <rect x="0" y="0" width="340" height="84" rx="10" fill="#e8b84b" fill-opacity="0.06" stroke="#e8b84b" stroke-opacity="0.35"/>
+      <text x="22" y="36" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+            font-size="22" font-weight="800" fill="#f5d070">Regulation S-P</text>
+      <text x="22" y="62" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+            font-size="15" font-weight="500" fill="#ffffff" fill-opacity="0.55">Incident response, vendors, notice</text>
+    </g>
+  </g>
+
+  <!-- Left: title block -->
+  <g transform="translate(88, 196)">
+    <rect x="0" y="-56" width="58" height="4" fill="url(#gold)"/>
+    <text x="0" y="-22" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+          font-size="17" font-weight="700" fill="#e8b84b" letter-spacing="3.2">EXAM READINESS</text>
+
+    <text x="0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+          font-size="50" font-weight="800" fill="#ffffff">What the SEC</text>
+    <text x="0" y="94" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+          font-size="50" font-weight="800" fill="url(#gold)">Will Examine in 2027</text>
+
+    <text x="0" y="150" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+          font-size="21" font-weight="500" fill="#ffffff" fill-opacity="0.58">The technology section of the FY2027</text>
+    <text x="0" y="182" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+          font-size="21" font-weight="500" fill="#ffffff" fill-opacity="0.58">examination priorities, read closely</text>
+  </g>
+
+  <!-- Footer brand -->
+  <g transform="translate(88, 556)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+          font-size="23" font-weight="800" fill="#ffffff" fill-opacity="0.9" letter-spacing="1.2">CENTIENCE</text>
+    <text x="0" y="26" font-family="system-ui, -apple-system, 'Segoe UI', 'Liberation Sans', sans-serif"
+          font-size="15" font-weight="500" fill="#e8b84b" fill-opacity="0.68" letter-spacing="0.6">Technology governance for regulated firms</text>
+  </g>
+</svg>
