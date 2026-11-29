@@ -100,7 +100,7 @@ const PlatformPage = () => (
             </p>
             <div className="flex flex-wrap gap-4">
               <Button variant="cta" size="xl" asChild>
-                <Link href="/contact">Book a demo <ArrowRight size={16} /></Link>
+                <Link href="/book-review?intent=platform">Book a demo <ArrowRight size={16} /></Link>
               </Button>
               <Button variant="outline" size="xl" className="bg-white/5 text-white border-white/40 hover:bg-white/15 hover:text-white" asChild>
                 <Link href="/assessments/governance-score">See it first — free Governance Score</Link>
@@ -259,7 +259,7 @@ const PlatformPage = () => (
         </div>
         <p className="text-center text-sm text-muted-foreground mt-8">
           Pricing scales with firm size and scope.{" "}
-          <Link href="/contact" className="text-gold font-semibold hover:text-gold/80">Book a demo for a quote →</Link>
+          <Link href="/book-review?intent=platform" className="text-gold font-semibold hover:text-gold/80">Book a demo for a quote →</Link>
         </p>
       </div>
     </section>
@@ -275,7 +275,7 @@ const PlatformPage = () => (
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <Button variant="cta" size="xl" asChild>
-            <Link href="/contact">Book a demo <ArrowRight size={16} /></Link>
+            <Link href="/book-review?intent=platform">Book a demo <ArrowRight size={16} /></Link>
           </Button>
           <Button variant="outline" size="xl" className="bg-white/5 text-white border-white/40 hover:bg-white/15 hover:text-white" asChild>
             <Link href="/assessments/governance-score">Get your free Governance Score</Link>

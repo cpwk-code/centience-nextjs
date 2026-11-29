@@ -45,7 +45,7 @@ const PlatformSection = () => (
               <Link href="/platform">Explore the platform <ArrowRight size={16} /></Link>
             </Button>
             <Button variant="outline" size="lg" className="bg-white/5 text-white border-white/40 hover:bg-white/15 hover:text-white" asChild>
-              <Link href="/contact">Book a demo</Link>
+              <Link href="/book-review?intent=platform">Book a demo</Link>
             </Button>
           </div>
         </motion.div>

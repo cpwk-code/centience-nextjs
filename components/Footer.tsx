@@ -5,10 +5,12 @@ import centienceLogoDark from "@/assets/centience-logo-dark-v2.png";
 
 const footerLinks = {
   Services: [
+    { label: "Fully Managed IT", href: "/infrastructure" },
+    { label: "Managed Cybersecurity", href: "/cybersecurity" },
     { label: "AI Governance", href: "/ai-governance" },
-    { label: "Cybersecurity", href: "/cybersecurity" },
-    { label: "Infrastructure", href: "/infrastructure" },
-    { label: "Technology Governance", href: "/governance" },
+    { label: "Data Governance", href: "/data-governance" },
+    { label: "Governance & Controls", href: "/governance" },
+    { label: "Co-Managed IT", href: "/co-management" },
   ],
   Industries: [
     { label: "Accounting & CPA", href: "/industries/accounting-cpa" },
@@ -22,6 +24,8 @@ const footerLinks = {
     { label: "About", href: "/about" },
     { label: "Partners", href: "/partners" },
     { label: "Contact", href: "/contact" },
+    { label: "Trust & Security", href: "/trust" },
+    { label: "Client Support", href: "/book/support" },
     { label: "Insights", href: "/insights" },
     { label: "Articles", href: "/insights/articles" },
     { label: "Locations", href: "/locations" },
@@ -53,7 +57,7 @@ const Footer = () => {
               <img src={centienceLogoDark.src} alt="Centience" className="h-10 sm:h-11 lg:h-12 w-auto object-contain" width={180} height={48} loading="lazy" />
             </Link>
             <p className="text-sm text-warm-white/50 leading-relaxed mb-6 max-w-xs">
-              Continuous AI & Technology Governance for regulated organizations — built on managed infrastructure, technically enforced, continuously operated.
+              Managed IT, cybersecurity and AI governance for regulated firms, with the evidence to prove every control.
             </p>
             <div className="space-y-3 mb-6">
               <a href="mailto:hello@centience.ai" className="flex items-center gap-2 text-sm text-warm-white/50 hover:text-gold transition-colors">

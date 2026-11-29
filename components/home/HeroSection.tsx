@@ -3,11 +3,13 @@ import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { ArrowRight, Server, Lock, Database, Brain, Shield, Users } from "lucide-react";
 
-const stats = [
-  { value: "20+", label: "Years Operating Governance Programs" },
-  { value: "1,000+", label: "Organizations Served" },
-  { value: "Proven", label: "Track Record Across SEC, FINRA & HIPAA Reviews" },
-  { value: "10+", label: "Year Average Client Relationship" },
+const paths = [
+  { icon: Server, title: "Managed IT", desc: "Help desk, devices, Microsoft 365 and cloud, run to a documented standard.", href: "/infrastructure" },
+  { icon: Lock, title: "Managed Cybersecurity", desc: "Threat protection, vulnerability management and incident readiness.", href: "/cybersecurity" },
+  { icon: Brain, title: "AI Governance", desc: "Approved tools, data boundaries and supervision for AI at work.", href: "/ai-governance" },
+  { icon: Database, title: "Data Governance", desc: "Access, retention and sensitive data, controlled and recorded.", href: "/data-governance" },
+  { icon: Shield, title: "Governance & Controls", desc: "One program that turns all of it into evidence.", href: "/governance", program: true },
+  { icon: Users, title: "Co-Managed", desc: "Keep your IT provider. We add security, governance and evidence.", href: "/co-management" },
 ];
 
 const HeroSection = () => (
@@ -22,8 +24,8 @@ const HeroSection = () => (
 
     <div className="absolute top-0 left-0 right-0 h-[2px]" style={{ background: "var(--gradient-gold)" }} />
 
-    <div className="container mx-auto relative z-10 pt-24 pb-16 lg:pt-40 lg:pb-32">
-      <div className="grid lg:grid-cols-2 gap-16 lg:gap-20 items-start">
+    <div className="container mx-auto relative z-10 pt-24 pb-16 lg:pt-40 lg:pb-28">
+      <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -33,47 +35,43 @@ const HeroSection = () => (
           <div className="flex items-center gap-3 mb-8">
             <div className="gold-line" />
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">
-              For RIAs, Broker-Dealers &amp; Regulated Firms
+              Managed IT, security &amp; AI governance for investment firms
             </p>
           </div>
 
-          <h1 className="text-4xl md:text-5xl lg:text-[3.3rem] font-display font-extrabold leading-[1.1] mb-6">
-            Your firm is using AI on client data.{" "}
-            <span className="text-gradient-gold">Can you prove to an examiner it&rsquo;s controlled?</span>
+          <h1 className="text-4xl md:text-5xl lg:text-[3.5rem] font-display font-extrabold leading-[1.08] mb-6">
+            Run your IT.
+            <br />
+            Secure your firm.
+            <br />
+            <span className="text-gradient-gold">Prove your controls.</span>
           </h1>
 
-          <p className="text-lg leading-relaxed mb-10 opacity-70">
-            Centience runs your IT, cybersecurity, data, and AI oversight as one program — and keeps the audit evidence assembled, so you&rsquo;re ready before the SEC, FINRA, or a client ever asks.
+          <p className="text-lg leading-relaxed mb-10 opacity-75">
+            Centience manages your technology and cybersecurity, governs how your firm uses AI, and keeps the evidence
+            your CCO and examiners ask for. As your complete IT team, or alongside the one you have.
           </p>
 
           <div className="flex flex-col sm:flex-row flex-wrap gap-4 mb-6 w-full">
             <Button variant="cta" size="xl" asChild className="w-full sm:w-auto">
-              <Link href="/assessments/governance-score">
-                Get Your Free Assessment <ArrowRight size={16} />
+              <Link href="/book-review">
+                Book a 30-minute review <ArrowRight size={16} />
               </Link>
             </Button>
             <Button variant="cta-outline" size="xl" asChild className="w-full sm:w-auto">
-              <Link href="/governance">See how it works</Link>
+              <Link href="#engagement">Compare ways to work with us</Link>
             </Button>
           </div>
 
-          <p className="text-sm opacity-50 mb-14">
-            Questions? Call us directly:{" "}
+          <p className="text-sm opacity-60 mb-12">
+            Prefer to call?{" "}
             <a href="tel:+18779457177" className="text-gold hover:text-gold/80 transition-colors font-semibold">
               (877) 945-7177
             </a>
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-6 pt-8 border-t border-border/10">
-            {stats.map((stat) => (
-              <div key={stat.label}>
-                <p className="text-2xl font-display font-bold text-gold">{stat.value}</p>
-                <p className="text-xs text-warm-white/50 mt-1 uppercase tracking-wider">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-          <p className="text-xs text-warm-white/40 mt-4 leading-relaxed">
-            Built on 20+ years and 1,000+ organizations served through our OfficeSafe → Compuwork heritage — now delivered as Centience.
+          <p className="text-xs text-warm-white/50 leading-relaxed pt-6 border-t border-border/10">
+            Built on 20+ years serving regulated firms through our OfficeSafe and Compuwork heritage, since 2005.
           </p>
         </motion.div>
 
@@ -81,26 +79,24 @@ const HeroSection = () => (
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.2, ease: "easeOut" }}
-          className="hidden lg:block lg:pt-[52px]"
+          className="lg:pt-[52px]"
         >
-          <div className="grid grid-cols-2 gap-4">
-            {[
-              { icon: Server, title: "Infrastructure Governance", desc: "Managed infrastructure with technically enforced governance controls", href: "/infrastructure" },
-              { icon: Lock, title: "Cybersecurity Governance", desc: "Continuous security posture, vendor risk, and incident readiness", href: "/cybersecurity" },
-              { icon: Database, title: "Data Governance", desc: "Classification, retention, lineage, and access controls — continuously maintained", href: "/data-governance" },
-              { icon: Brain, title: "AI Governance", desc: "Policy, oversight, and ongoing monitoring for regulated AI adoption", href: "/ai-governance" },
-              { icon: Shield, title: "Technology Governance", desc: "Integrated GRC across infrastructure, cybersecurity, data, and AI — one accountable firm", href: "/governance" },
-              { icon: Users, title: "Works With Your Team", desc: "Works alongside your existing IT team, vCISO, or compliance counsel — Centience is the accountable operator", href: "/co-management" },
-            ].map((item, i) => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {paths.map((item) => (
               <Link
                 key={item.title}
                 href={item.href}
-                className="rounded-xl border border-border/10 bg-primary/30 backdrop-blur-sm p-8 hover:border-gold/20 hover:bg-primary/40 transition-colors duration-300 block"
-                style={{ animationDelay: `${i * 0.1}s` }}
+                className={`rounded-xl border bg-primary/30 backdrop-blur-sm p-6 lg:p-7 hover:bg-primary/40 transition-colors duration-300 block ${
+                  item.program ? "border-gold/60 hover:border-gold" : "border-border/10 hover:border-gold/30"
+                }`}
               >
-                <item.icon size={24} className="text-gold mb-4" />
+                {item.program ? (
+                  <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-gold mb-3">The program</p>
+                ) : (
+                  <item.icon size={22} className="text-gold mb-3" />
+                )}
                 <h3 className="font-display font-bold text-base mb-2">{item.title}</h3>
-                <p className="text-sm opacity-60 leading-relaxed">{item.desc}</p>
+                <p className="text-sm opacity-70 leading-relaxed">{item.desc}</p>
               </Link>
             ))}
           </div>
