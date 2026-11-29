@@ -175,3 +175,29 @@ export function splitName(name: string): { firstname: string; lastname: string }
   if (parts.length <= 1) return { firstname: parts[0] ?? "", lastname: "" };
   return { firstname: parts[0], lastname: parts.slice(1).join(" ") };
 }
+
+/**
+ * Warning block for the internal "new submission" notification emails.
+ *
+ * A form submission always reports success to the visitor, even when the CRM
+ * sync fails (missing, revoked or rotated HUBSPOT_ACCESS_TOKEN). Putting the
+ * failure in the notification email makes it visible the same day instead of
+ * only in Vercel logs. Returns empty strings when there is nothing to report.
+ */
+export function syncAlert(problems: string[]): { subjectSuffix: string; html: string } {
+  if (problems.length === 0) return { subjectSuffix: '', html: '' };
+  const items = problems
+    .map((p) => `<li style="margin: 4px 0;">${p}</li>`)
+    .join('');
+  return {
+    subjectSuffix: ' [sync failed]',
+    html: `
+              <div style="background: #fff4e5; border: 1px solid #f0b429; color: #5c3c00; padding: 14px 18px; border-radius: 8px; margin-bottom: 16px; font-size: 13px; line-height: 1.5;">
+                <strong>Action needed: this submission was not fully saved.</strong>
+                <ul style="margin: 8px 0 0; padding-left: 18px;">${items}</ul>
+              </div>`,
+  };
+}
+
+export const HUBSPOT_SYNC_FAILED =
+  'Not saved to HubSpot. Add this contact by hand, then check HUBSPOT_ACCESS_TOKEN in Vercel (missing, revoked or rotated) and the Vercel logs for "HubSpot".';

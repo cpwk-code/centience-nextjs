@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { Resend } from 'resend';
-import { upsertContact, addNoteToContact } from '@/lib/hubspot';
+import { upsertContact, addNoteToContact, syncAlert, HUBSPOT_SYNC_FAILED } from '@/lib/hubspot';
 import { guardSubmission } from '@/lib/submissionGuard';
 import { safe, subjectSafe, escapeHtml, capped } from '@/lib/emailSafe';
 
@@ -56,12 +56,14 @@ export async function POST(req: NextRequest) {
       }
     }
 
+    let hubspotSynced = false;
     // 1b. Upsert to HubSpot (non-fatal) — every form becomes a contact
     try {
       const contactId = await upsertContact({
         email, firstname: firstName, lastname: lastName, company,
         jobtitle: jobTitle, phone, industry, lifecyclestage: 'lead',
       });
+      hubspotSynced = !!contactId;
       await addNoteToContact(
         contactId,
         `Started assessment: ${assessmentType || industry}${isReturning ? ' (returning visitor)' : ''}. Source: centience.ai assessment form.`
@@ -75,12 +77,13 @@ export async function POST(req: NextRequest) {
     if (resendKey) {
       try {
         const resend = new Resend(resendKey);
+        const alert = syncAlert([...(hubspotSynced ? [] : [HUBSPOT_SYNC_FAILED])]);
         await resend.emails.send({
           from: 'Centience <notifications@website.cpwk.com>',
           to: 'hello@centience.ai',
-          subject: `New Assessment Lead: ${subjectSafe(fullName, 80)} — ${subjectSafe(assessmentType, 80) || subjectSafe(industry, 80)}`,
+          subject: `New Assessment Lead: ${subjectSafe(fullName, 80)} — ${subjectSafe(assessmentType, 80) || subjectSafe(industry, 80)}${alert.subjectSuffix}`,
           html: `
-            <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #f9f9f9; border-radius: 8px;">
+            <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #f9f9f9; border-radius: 8px;">${alert.html}
               <div style="background: #0f1f3d; padding: 20px 24px; border-radius: 8px 8px 0 0;">
                 <h1 style="color: #e8a820; margin: 0; font-size: 20px;">New Governance Assessment Lead</h1>
                 <p style="color: #ffffff; margin: 4px 0 0; font-size: 14px;">${safe(assessmentType, 120) || safe(industry, 120) + ' Assessment'}</p>

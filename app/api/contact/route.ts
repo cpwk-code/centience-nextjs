@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { Resend } from 'resend';
-import { upsertContact, addNoteToContact, splitName } from '@/lib/hubspot';
+import { upsertContact, addNoteToContact, splitName, syncAlert, HUBSPOT_SYNC_FAILED } from '@/lib/hubspot';
 import { guardSubmission } from '@/lib/submissionGuard';
 import { safe, subjectSafe, escapeHtml, capped } from '@/lib/emailSafe';
 
@@ -63,6 +63,7 @@ export async function POST(req: NextRequest) {
       }
     }
 
+    let hubspotSynced = false;
     // 1b. Upsert to HubSpot (non-fatal) — every form becomes a contact
     try {
       const first = firstName || splitName(fullName).firstname;
@@ -71,6 +72,7 @@ export async function POST(req: NextRequest) {
         email, firstname: first, lastname: last, company,
         jobtitle: jobTitle, phone, lifecyclestage: 'lead',
       });
+      hubspotSynced = !!contactId;
       await addNoteToContact(
         contactId,
         `Contact form submission.${serviceOrReason ? ` Reason: ${serviceOrReason}.` : ''}` +
@@ -87,12 +89,13 @@ export async function POST(req: NextRequest) {
     if (resendKey) {
       try {
         const resend = new Resend(resendKey);
+        const alert = syncAlert([...(hubspotSynced ? [] : [HUBSPOT_SYNC_FAILED])]);
         await resend.emails.send({
           from: 'Centience <notifications@website.cpwk.com>',
           to: 'hello@centience.ai',
-          subject: `New Contact: ${subjectSafe(fullName, 80)} — ${subjectSafe(company, 80) || 'No Company'}`,
+          subject: `New Contact: ${subjectSafe(fullName, 80)} — ${subjectSafe(company, 80) || 'No Company'}${alert.subjectSuffix}`,
           html: `
-            <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #f9f9f9; border-radius: 8px;">
+            <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #f9f9f9; border-radius: 8px;">${alert.html}
               <div style="background: #0f1f3d; padding: 20px 24px; border-radius: 8px 8px 0 0;">
                 <h1 style="color: #e8a820; margin: 0; font-size: 20px;">New Contact Form Submission</h1>
                 <p style="color: #ffffff; margin: 4px 0 0; font-size: 14px;">${safe(referringPage, 200) || 'centience.ai/contact'}</p>
