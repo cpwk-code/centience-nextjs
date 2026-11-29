@@ -66,6 +66,7 @@ const FoundingPage = () => {
           service: "Founding Customer Program — Reserve Slot",
           message,
           referringPage: "/founding",
+          captchaToken: captchaToken || undefined,
         }),
       });
       if (!res.ok) throw new Error("Submission failed");
