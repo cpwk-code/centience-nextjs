@@ -226,8 +226,6 @@ const ProfessionalServicesPage = () => {
         facts={[
           { label: "Target Clients", value: "Accounting Firms, Consulting Companies, Professional Services" },
           { label: "Compliance Focus", value: "SOC 2, NIST, ISO 27001, AICPA" },
-          { label: "Threat Protection", value: "99%" },
-          { label: "System Uptime", value: "99.9%" },
           { label: "Years Experience", value: "20+" },
         ]}
         services={[
