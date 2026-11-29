@@ -184,6 +184,12 @@ const nextConfig: NextConfig = {
         destination: '/locations/ai-governance-palm-beach',
         permanent: true,
       },
+      // Rule 17a-4 is an SEC rule, not a FINRA rule: compliance page renamed (301)
+      {
+        source: '/compliance/finra-17a-4',
+        destination: '/compliance/sec-rule-17a-4',
+        permanent: true,
+      },
       // Legacy page URLs
       {
         source: '/about-us',

@@ -129,7 +129,7 @@ export const dataGovernanceFaqs: FaqItem[] = [
   {
     question: 'How long do we have to keep records?',
     answer:
-      'It depends on the rule that governs the record, not on a single universal period. Broker-dealers work to SEC Rule 17a-4, which sets a core six-year period for many categories with the first two years readily accessible. Investment advisers work to Advisers Act Rule 204-2. Healthcare organisations have their own schedules under HIPAA. The common failure is applying one retention period to everything and discovering it was the wrong one for a category.',
+      'It depends on the rule that governs the record, not on a single universal period. Broker-dealers work to SEC Rule 17a-4, which sets six years for certain categories and three years for many others, including communications, with the first two years readily accessible. Investment advisers work to Advisers Act Rule 204-2. Healthcare organizations have their own schedules under HIPAA. The common failure is applying one retention period to everything and discovering it was the wrong one for a category.',
   },
   {
     question: 'What does immutable retention actually require?',

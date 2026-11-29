@@ -155,7 +155,7 @@ const About = () => {
                   whileHover={{ scale: 1.05, rotate: -1 }}
                   className="bg-gold-gradient rounded-3xl p-8 text-center shadow-gold-lg"
                 >
-                  <p className="text-5xl lg:text-6xl font-bold text-primary mb-2">24/7</p>
+                  <p className="text-5xl lg:text-6xl font-bold text-primary mb-2">Responsive</p>
                   <p className="text-primary/80 font-medium">{stats.support_label}</p>
                 </motion.div>
               </div>

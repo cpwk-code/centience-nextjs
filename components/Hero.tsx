@@ -205,7 +205,7 @@ const StatsCardContent = () => (
       {[
         { end: 99, suffix: "%+", title: "Audit Success Rate", desc: "Across all clients audit" },
         { end: 20, suffix: "+", title: "Years of Excellence", desc: "Serving NYC, CT & South Florida" },
-        { end: 0, suffix: "", title: "Avg. Response Time", desc: "24/7/365 expert support", label: "15m" },
+        { end: 0, suffix: "", title: "Avg. Response Time", desc: "Responsive expert support", label: "15m" },
         { end: 99, suffix: "%", title: "Threats Prevented", desc: "Proactive patching & monitoring" },
       ].map((stat, i) => (
         <div key={i} className="group flex items-center gap-4 p-4 rounded-xl bg-primary/30 hover:bg-primary/40 transition-all duration-300 border border-white/5">

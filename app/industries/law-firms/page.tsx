@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Legal AI Governance & Technology Governance for Law Firms | Centience",
-    description: "Centience governs AI adoption in legal practice — protecting client confidentiality, managing privilege risk, and meeting ABA and state bar professional responsibility requirements. Technically enforced governance for law firms deploying AI.",
+    description: "Centience governs AI adoption in legal practice — protecting client confidentiality, managing privilege risk, and meeting ABA and state bar professional responsibility requirements. Governance that is run, checked, and documented for law firms deploying AI.",
     url: "https://centience.ai/industries/law-firms",
     type: 'website',
     siteName: 'Centience',

@@ -83,7 +83,7 @@ This is the highest-stakes AI governance obligation currently facing SEC-registe
 • Surveillance Outputs: AI surveillance alerts, dispositions, and escalations must be retained.
 • Audit Logs: Retain AI model version history, configuration changes, and retraining events.
 
-Retention minimum: 3 years accessible / 6 years total for most broker-dealer records. Adviser records: 5 years.`,
+Retention: 3 or 6 years for broker-dealer records depending on record type under SEC Rule 17a-4, with the first 2 years easily accessible. Adviser records under Rule 204-2: generally 5 years.`,
           },
           {
             heading: "5. Supervision Framework",
@@ -280,7 +280,7 @@ Response checklist: Contain → Assess (is PHI involved?) → Determine breach v
 • Cybersecurity Risk Management Rules (2023): Public companies must disclose material cybersecurity incidents within 4 business days on Form 8-K and disclose risk management processes annually on Form 10-K.
 • Proposed Investment Adviser Cybersecurity Rule: Would require written cybersecurity policies, annual risk assessments, incident reporting to SEC, and recordkeeping of cybersecurity events.
 • SEC Enforcement: The SEC has brought enforcement actions for inadequate cybersecurity policies, failure to disclose breaches, and misrepresentation of security controls.` },
-          { heading: "2. Required Technical Controls Under SEC", body: `SEC examiners evaluate whether cybersecurity policies are technically enforced. These controls must be documented and evidenced:
+          { heading: "2. Required Technical Controls Under SEC", body: `SEC examiners evaluate whether cybersecurity policies are implemented and operating. These controls must be documented and evidenced:
 
 ✓ Encryption of customer data at rest and in transit. Reg S-P requires safeguarding of customer records.
 ✓ MFA on all systems handling customer data, financial records, and trading systems.
@@ -447,7 +447,7 @@ Response checklist: Contain → Assess (is PHI involved?) → Determine breach v
         label: "SEC",
         fullName: "Securities and Exchange Commission",
         file: "/guides/centience-infrastructure-governance-guide-sec.pdf",
-        intro: "SEC examiners evaluate whether compliance controls are technically enforced — not just documented. This guide covers how managed infrastructure implements Regulation S-P safeguards, books-and-records WORM storage, MFA enforcement, and the technical evidence SEC examiners request on Day 1 of a technology examination.",
+        intro: "SEC examiners evaluate whether compliance controls are implemented and operating — not just documented. This guide covers how managed infrastructure implements Regulation S-P safeguards, books-and-records WORM storage, MFA enforcement, and the technical evidence SEC examiners request on Day 1 of a technology examination.",
         sections: [
           { heading: "1. Why Infrastructure Governance Matters to the SEC", body: `The SEC does not regulate infrastructure directly, but infrastructure is how you prove every other governance obligation is real:
 
@@ -521,10 +521,10 @@ Response checklist: Contain → Assess (is PHI involved?) → Determine breach v
 • Remote Access: MFA-enforced VPN or ZTNA for all remote access with session logging. FINRA has specifically examined remote access security in recent cycles.
 • Network Monitoring: IDS/IPS and SIEM ingesting network logs. Required to support the incident detection obligations under Rule 4370.
 • Wireless Security: WPA3 or WPA2-Enterprise on corporate wireless with isolated guest network. Document wireless configuration for examination evidence.` },
-          { heading: "4. Records Infrastructure Under FINRA", body: `FINRA rules 4511 and 4512 require electronic records to be maintained in specific format:
+          { heading: "4. Records Infrastructure Under FINRA", body: `FINRA Rule 4511 requires records to be preserved in the format and media that SEC Rule 17a-4 requires:
 
-• WORM Compliance: Rule 17a-4 requires electronic records to be stored in a non-rewriteable non-erasable format. Your storage infrastructure must meet this requirement.
-• Retention Periods: Books and records must be retained for defined periods. 6 years for most broker-dealer records with 3 years in an accessible location.
+• WORM Compliance: SEC Rule 17a-4 requires electronic records to be stored in a non-rewriteable non-erasable format. Your storage infrastructure must meet this requirement.
+• Retention Periods: Books and records must be retained for defined periods under SEC Rule 17a-4: six years for certain broker-dealer records and three years for others, including communications, with the first two years in an easily accessible place.
 • Email and Communications Archiving: All electronic communications must be captured and archived. Infrastructure gaps create recordkeeping failures.
 • Retrieval Capability: Archived records must be retrievable promptly within 24 hours for recent records. Test your retrieval capability before an examination requests records.
 • Backup and Recovery: Rule 4370 requires ability to recover records in a business disruption. Backup infrastructure must be tested and documented.` },
@@ -583,7 +583,7 @@ Response checklist: Contain → Assess (is PHI involved?) → Determine breach v
 
 • Unique User Identification (Required): Every user must have a unique identifier for accessing ePHI systems. Shared accounts are a required safeguard violation that OCR has penalized.
 • Role-Based Access Control: Users should access only the minimum necessary ePHI for their job function. Configure RBAC in EHR and clinical systems with quarterly role assignment review.
-• Audit Logging (Required): All access to ePHI systems must be logged including user ID, date, time, action, and data accessed. Logs must be retained for 6 years.
+• Audit Logging (Required): All access to ePHI systems must be logged including user ID, date, time, action, and data accessed. Many organizations retain logs for 6 years to align with HIPAA's documentation retention requirement.
 • MFA for Remote Access: Not explicitly required by HIPAA text but OCR has stated MFA is expected for remote ePHI access in the current threat environment.
 • Termination Procedures: Same-day access revocation for terminated workforce members with documented evidence. Combined with MDM remote wipe for devices.` },
           { heading: "6. HIPAA Infrastructure Governance Checklist", body: `Infrastructure governance evidence for OCR examination readiness:

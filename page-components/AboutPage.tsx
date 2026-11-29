@@ -123,7 +123,7 @@ const AboutPage = () => (
             Centience is the evolution of two decades of hands-on technical work inside the most compliance-sensitive organizations in the country — financial services firms, healthcare organizations, and law firms that could not afford to get it wrong.
           </p>
           <p className="text-lg leading-relaxed opacity-70 mb-10 max-w-2xl">
-            We have governed technology environments through FINRA examinations, HIPAA audits, SEC reviews, and the transition from traditional IT to AI-enabled operations. Every engagement has reinforced the same conviction: governance has to be technically enforced, not theoretically documented.
+            We have governed technology environments through FINRA examinations, HIPAA audits, SEC reviews, and the transition from traditional IT to AI-enabled operations. Every engagement has reinforced the same conviction: governance has to be run and checked in practice, not theoretically documented.
           </p>
           <Button variant="cta" size="xl" asChild>
             <Link href="/assessments/governance-score">
@@ -173,7 +173,7 @@ const AboutPage = () => (
           </p>
           <p>
             It confirmed what Compuwork had been demonstrating since 2005: regulated organizations didn't
-            just need technology management. They needed governance — technically enforced, continuously
+            just need technology management. They needed governance — run and checked in practice, continuously
             monitored, and documented to withstand regulatory scrutiny.
           </p>
           <p>
@@ -206,12 +206,12 @@ const AboutPage = () => (
             assessments. There are firms that manage IT infrastructure.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            Centience is the only firm that does all three — because effective governance requires control
+            Centience does all three — because effective governance requires control
             of the environment being governed.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
             When Centience manages your infrastructure, your cybersecurity, your data, and your AI environment,
-            governance is not theoretical. Controls are technically enforced. Evidence is continuously
+            governance is not theoretical. Controls are run, checked, and documented. Evidence is continuously
             collected. When regulators arrive, the documentation is already assembled.
           </p>
           <p className="text-muted-foreground leading-relaxed font-semibold text-primary">
@@ -306,7 +306,7 @@ const AboutPage = () => (
               governance challenges Centience clients face daily.
             </p>
             <p>
-              His approach has always been the same: governance has to be technically enforced, not
+              His approach has always been the same: governance has to be run and checked in practice, not
               theoretically documented. That conviction is the foundation of the Centience model.
             </p>
             <div>
@@ -323,7 +323,7 @@ const AboutPage = () => (
             <blockquote className="border-l-2 border-accent pl-6 italic text-primary">
               "We built Centience because after 20 years of managing technology inside regulated
               organizations, we saw the same problem everywhere: firms were deploying technology faster
-              than they could govern it. Governance has to be technically enforced — not written in a
+              than they could govern it. Governance has to be run and checked in practice — not written in a
               policy document and forgotten. That is what Centience is built to do."
               <span className="block mt-2 text-sm not-italic text-muted-foreground font-semibold">
                 — Orville Matias, Founder & CEO, Centience

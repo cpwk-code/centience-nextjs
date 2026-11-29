@@ -16,7 +16,7 @@ const capabilities = [
   {
     icon: Archive,
     title: "Records Retention Management",
-    description: "Implement and enforce retention schedules aligned to FINRA Rule 17a-4 (6-year minimum), HIPAA's 6-year retention requirement, SEC books-and-records rules, and state-specific obligations. Automated destruction after retention periods expire.",
+    description: "Implement and maintain retention schedules aligned to SEC Rule 17a-4 (three or six years, depending on record type), HIPAA's six-year documentation retention requirement, SEC books-and-records rules, and state-specific obligations. Automated destruction after retention periods expire.",
   },
   {
     icon: Database,
@@ -41,8 +41,8 @@ const capabilities = [
 ];
 
 const frameworks = [
-  "FINRA Rule 17a-4 — Electronic records retention",
-  "SEC Books and Records Rules (15c3-3, 17a-3/4)",
+  "SEC Rule 17a-4 & FINRA Rule 4511 — Electronic records retention",
+  "SEC Books and Records Rules (17a-3, Advisers Act 204-2)",
   "HIPAA Privacy & Security Rules — PHI data governance",
   "NIST Privacy Framework",
   "NIST AI RMF — AI data governance requirements",
@@ -69,7 +69,7 @@ const regulatoryStats = [
   },
   {
     stat: "6 years",
-    label: "Core retention period for broker-dealer records under SEC Rule 17a-4, which FINRA Rule 4511 requires members to follow",
+    label: "Retention period for certain broker-dealer records, such as blotters and ledgers, under SEC Rule 17a-4 (many others, including communications, are three years), which FINRA Rule 4511 requires members to follow",
     source: "SEC Rule 17a-4; FINRA Rule 4511",
   },
   {
@@ -294,7 +294,7 @@ const DataGovernancePage = () => (
                 <ArrowRight size={14} className="text-accent group-hover:translate-x-1 transition-transform" />
                 <span className="font-semibold text-primary text-sm">Financial Services</span>
               </div>
-              <p className="text-xs text-muted-foreground leading-relaxed">FINRA 17a-4, SEC books and records, off-channel communications, and AI data trail requirements.</p>
+              <p className="text-xs text-muted-foreground leading-relaxed">SEC Rule 17a-4, FINRA Rule 4511, SEC books and records, off-channel communications, and AI data trail requirements.</p>
             </a>
             <a href="/industries/healthcare" className="card-premium p-5 block hover:border-accent/50 transition-colors group">
               <div className="flex items-center gap-2 mb-2">

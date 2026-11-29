@@ -106,7 +106,7 @@ const ProfessionalServicesPage = () => {
     {
       icon: Headphones,
       title: "Priority IT Support",
-      description: "24/7 help desk with rapid response times to keep your team productive and clients satisfied"
+      description: "Responsive help desk support to keep your team productive and clients satisfied"
     },
   ];
 
@@ -142,7 +142,7 @@ const ProfessionalServicesPage = () => {
     {
       icon: Eye,
       title: "Continuous Monitoring",
-      description: "24/7 security monitoring with real-time alerts for suspicious activity and potential threats"
+      description: "Ongoing security monitoring with automated real-time alerts for suspicious activity and potential threats"
     },
     {
       icon: Lock,
@@ -174,7 +174,7 @@ const ProfessionalServicesPage = () => {
     "Protect Client Data",
     "Pass Client Audits",
     "Reduce IT Management Time",
-    "24/7 System Availability"
+    "Reliable System Availability"
   ];
 
   if (isLoading) {
@@ -222,13 +222,12 @@ const ProfessionalServicesPage = () => {
       <KeyFacts
         entityName="Centience Professional Services IT"
         entityType="Service"
-        description="Managed IT services for accounting firms, consulting companies, and professional services. SOC 2 certification support, secure remote work, and 24/7 IT support."
+        description="Managed IT services for accounting firms, consulting companies, and professional services. SOC 2 certification support, secure remote work, and responsive IT support."
         facts={[
           { label: "Target Clients", value: "Accounting Firms, Consulting Companies, Professional Services" },
           { label: "Compliance Focus", value: "SOC 2, NIST, ISO 27001, AICPA" },
           { label: "Threat Protection", value: "99%" },
           { label: "System Uptime", value: "99.9%" },
-          { label: "Support Availability", value: "24/7/365" },
           { label: "Years Experience", value: "20+" },
         ]}
         services={[
@@ -237,7 +236,7 @@ const ProfessionalServicesPage = () => {
           "Client Data Protection",
           "Seasonal IT Scaling",
           "Practice Management Integration",
-          "24/7 Help Desk Support",
+          "Responsive Help Desk Support",
         ]}
         locations={[
           "New York, NY",
@@ -383,7 +382,7 @@ const ProfessionalServicesPage = () => {
               </div>
               <p className="text-primary-foreground text-xl md:text-2xl leading-relaxed">
                 We act as your{" "}
-                <span className="text-gold font-bold">in-house IT department</span>, delivering comprehensive technology management, cybersecurity compliance support, and 24/7 monitoring so you can focus on serving your clients.
+                <span className="text-gold font-bold">in-house IT department</span>, delivering comprehensive technology management, cybersecurity compliance support, and ongoing monitoring so you can focus on serving your clients.
               </p>
             </motion.div>
           </AnimatedSection>
@@ -499,7 +498,7 @@ const ProfessionalServicesPage = () => {
             <AnimatedSection direction="left">
               <span className="text-gold font-semibold text-sm uppercase tracking-wider mb-4 block">What You Get</span>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-foreground mb-6">
-                24/7 IT Support That Minimizes{" "}
+                Responsive IT Support That Minimizes{" "}
                 <span className="text-gradient-gold">Risk and Downtime</span>
               </h2>
               <p className="text-muted-foreground text-lg mb-8">

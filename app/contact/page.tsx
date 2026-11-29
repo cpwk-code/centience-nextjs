@@ -188,10 +188,6 @@ export default function Page() {
             "value": "SEC, FINRA, HIPAA"
       },
       {
-            "label": "Support Availability",
-            "value": "24/7"
-      },
-      {
             "label": "Contact Phone",
             "value": "877.945.7177"
       },

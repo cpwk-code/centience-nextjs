@@ -39,7 +39,7 @@ const layers = [
     description: "What it enables: Documented classification, retention, lineage, and access controls across every system — so your data posture is defensible before a regulator, auditor, or client ever asks.",
     items: [
       "Data classification and sensitive data inventory",
-      "Records retention aligned to FINRA 17a-4, HIPAA, and SEC",
+      "Records retention aligned to SEC Rule 17a-4, FINRA Rule 4511, and HIPAA",
       "Data lineage and AI audit trails",
       "Access control governance and audit logs",
       "Off-channel communications capture and retention",

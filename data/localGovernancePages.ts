@@ -144,7 +144,7 @@ export const localGovernancePages: Record<string, LandingPageData> = {
     related: [
       { label: "Financial Services Governance", href: "/industries/financial-services" },
       { label: "SEC Exam Readiness Checklist", href: "/compare/sec-exam-readiness-checklist" },
-      { label: "Books & Records (Rule 17a-4)", href: "/compliance/finra-17a-4" },
+      { label: "Books & Records (SEC Rule 17a-4)", href: "/compliance/sec-rule-17a-4" },
     ],
     ctaHeading: "See where your New York firm stands — in minutes.",
   },

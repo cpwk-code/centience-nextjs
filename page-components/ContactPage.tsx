@@ -168,7 +168,7 @@ const ContactPage = () => {
               <div className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center">
                 <Clock className="w-5 h-5 text-accent" />
               </div>
-              <span className="font-medium">24/7 Support Available</span>
+              <span className="font-medium">Responsive Support</span>
             </div>
           </div>
         </div>
@@ -439,7 +439,7 @@ const ContactPage = () => {
               <div className="section-navy rounded-2xl p-6">
                 <h4 className="text-lg font-display font-bold mb-3">Need Immediate Help?</h4>
                 <p className="opacity-70 text-sm mb-4">
-                  Our 24/7 support team is ready to assist you with any urgent IT issues.
+                  Our support team is ready to assist you with urgent IT issues.
                 </p>
                 <a href="tel:+18779457177"
                   className="inline-flex items-center gap-2 text-accent font-semibold hover:opacity-80 transition-opacity">
@@ -452,7 +452,7 @@ const ContactPage = () => {
               <div className="card-premium p-6">
                 <h4 className="font-display font-bold text-primary mb-4">Why Partner With Us?</h4>
                 <ul className="space-y-3">
-                  {["Clean audit & exam track record", "20+ years of compliance expertise", "24/7 dedicated support", "100+ satisfied clients"].map((item) => (
+                  {["Clean audit & exam track record", "20+ years of compliance expertise", "Dedicated, responsive support", "100+ satisfied clients"].map((item) => (
                     <li key={item} className="flex items-center gap-3 text-muted-foreground text-sm">
                       <div className="w-2 h-2 bg-accent rounded-full flex-shrink-0" />
                       {item}
