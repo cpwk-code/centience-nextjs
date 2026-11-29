@@ -10,7 +10,7 @@ const NewsletterPage = () => {
         <div className="container mx-auto max-w-3xl text-center">
           <div className="flex items-center gap-3 justify-center mb-6">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Newsletter</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Centience Insights</p>
             <div className="gold-line" />
           </div>
           <h1 className="text-4xl md:text-5xl font-display font-extrabold mb-6">
