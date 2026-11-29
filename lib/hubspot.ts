@@ -76,7 +76,13 @@ function extractExistingId(msg: string): string | null {
  * HubSpot is not configured or the call failed (never throws).
  */
 export async function upsertContact(props: ContactProps): Promise<string | null> {
-  if (!hubspotEnabled() || !props.email) return null;
+  if (!hubspotEnabled()) {
+    // Without this log a missing token looks exactly like success: the form
+    // reports "subscribed" and nothing reaches the CRM.
+    console.warn('[hubspot] HUBSPOT_ACCESS_TOKEN not set; contact not synced to HubSpot');
+    return null;
+  }
+  if (!props.email) return null;
   const properties = cleanProps(props);
 
   try {

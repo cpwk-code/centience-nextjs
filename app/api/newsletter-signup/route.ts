@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { Resend } from 'resend';
 import { upsertContact, addNoteToContact, splitName } from '@/lib/hubspot';
+import { addToNewsletterList } from '@/lib/newsletter';
 import { guardSubmission } from '@/lib/submissionGuard';
 import { safe, subjectSafe, escapeHtml, capped } from '@/lib/emailSafe';
 
@@ -18,8 +19,10 @@ export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
 
-    // Spam / geo gate: honeypot + USA-only + email validation (+ hCaptcha if a token is sent).
-    const guard = await guardSubmission(req, body, { captcha: 'optional' });
+    // Spam / geo gate: honeypot + USA-only + email validation + hCaptcha.
+    // The form sends its captcha token; verification is enforced once
+    // HCAPTCHA_SECRET_KEY is set in Vercel (fail-open until then).
+    const guard = await guardSubmission(req, body, { captcha: 'required' });
     if (!guard.ok) return guard.response!;
 
     const { name, email, industry } = body;
@@ -47,6 +50,10 @@ export async function POST(req: NextRequest) {
         console.error('Supabase insert error (non-fatal):', dbErr);
       }
     }
+
+    // 1a. Add to the Resend newsletter list (non-fatal). This is the list the
+    // biweekly newsletter is sent to, so a signup reaches it even if HubSpot fails.
+    await addToNewsletterList(String(email).trim(), String(name));
 
     // 1b. Upsert to HubSpot (non-fatal) — every form becomes a contact
     try {
