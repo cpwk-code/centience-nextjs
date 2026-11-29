@@ -515,7 +515,7 @@ const LeadCaptureModal = ({
 
                 <p className="text-[11px] text-muted-foreground text-center">
                   {isGuide
-                    ? "By downloading, you agree to our Privacy Policy. We send governance updates quarterly — never spam."
+                    ? "By downloading, you agree to our Privacy Policy."
                     : ""}
                 </p>
                 <p className="text-xs text-muted-foreground text-center">

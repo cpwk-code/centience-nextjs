@@ -79,7 +79,7 @@ export async function POST(req: NextRequest) {
             <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #f9f9f9; border-radius: 8px;">
               <div style="background: #0f1f3d; padding: 20px 24px; border-radius: 8px 8px 0 0;">
                 <h1 style="color: #e8a820; margin: 0; font-size: 20px;">New Newsletter Subscriber</h1>
-                <p style="color: #ffffff; margin: 4px 0 0; font-size: 14px;">Governance Intelligence Newsletter</p>
+                <p style="color: #ffffff; margin: 4px 0 0; font-size: 14px;">Centience Insights Newsletter</p>
               </div>
               <div style="background: #ffffff; padding: 24px; border-radius: 0 0 8px 8px; border: 1px solid #e0e0e0; border-top: none;">
                 <table style="width: 100%; border-collapse: collapse;">
