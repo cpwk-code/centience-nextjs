@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { Resend } from 'resend';
-import { upsertContact, addNoteToContact, splitName } from '@/lib/hubspot';
+import { upsertContact, addNoteToContact, splitName, syncAlert, HUBSPOT_SYNC_FAILED } from '@/lib/hubspot';
 import { addToNewsletterList } from '@/lib/newsletter';
 import { guardSubmission } from '@/lib/submissionGuard';
 import { safe, subjectSafe, escapeHtml, capped } from '@/lib/emailSafe';
@@ -53,14 +53,16 @@ export async function POST(req: NextRequest) {
 
     // 1a. Add to the Resend newsletter list (non-fatal). This is the list the
     // biweekly newsletter is sent to, so a signup reaches it even if HubSpot fails.
-    await addToNewsletterList(String(email).trim(), String(name));
+    const listAdded = await addToNewsletterList(String(email).trim(), String(name));
 
+    let hubspotSynced = false;
     // 1b. Upsert to HubSpot (non-fatal) — every form becomes a contact
     try {
       const { firstname, lastname } = splitName(name);
       const contactId = await upsertContact({
         email, firstname, lastname, industry, lifecyclestage: 'subscriber',
       });
+      hubspotSynced = !!contactId;
       await addNoteToContact(contactId, `Newsletter signup${industry ? ` · Industry: ${industry}` : ''}.`);
     } catch (hsErr) {
       console.error('HubSpot sync error (non-fatal):', hsErr);
@@ -71,12 +73,13 @@ export async function POST(req: NextRequest) {
     if (resendKey) {
       try {
         const resend = new Resend(resendKey);
+        const alert = syncAlert([...(hubspotSynced ? [] : [HUBSPOT_SYNC_FAILED]), ...(listAdded ? [] : ['Not added to the Resend newsletter list. Add them to the &quot;Centience Insights Newsletter&quot; segment by hand and check RESEND_API_KEY.'])]);
         await resend.emails.send({
           from: 'Centience <notifications@website.cpwk.com>',
           to: 'hello@centience.ai',
-          subject: `New Newsletter Subscriber: ${subjectSafe(name, 80)}`,
+          subject: `New Newsletter Subscriber: ${subjectSafe(name, 80)}${alert.subjectSuffix}`,
           html: `
-            <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #f9f9f9; border-radius: 8px;">
+            <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #f9f9f9; border-radius: 8px;">${alert.html}
               <div style="background: #0f1f3d; padding: 20px 24px; border-radius: 8px 8px 0 0;">
                 <h1 style="color: #e8a820; margin: 0; font-size: 20px;">New Newsletter Subscriber</h1>
                 <p style="color: #ffffff; margin: 4px 0 0; font-size: 14px;">Governance Intelligence Newsletter</p>
