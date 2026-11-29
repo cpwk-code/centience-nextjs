@@ -390,7 +390,7 @@ The Centience Governance Score is a free, five-minute self-assessment that score
 
 [RELATED_SERVICE:Cybersecurity Governance|Control testing against your live environment, findings with a named owner and a citation, vendor and sub-processor tracking, and an evidence record that accumulates as it is produced.|/cybersecurity]
 
-For the records foundation underneath this, see our guide to [data governance and FINRA 17a-4 retention](/insights/data-governance-financial-services-finra-17a-4-sec-records-2026), what [Reg S-P now requires of smaller RIAs](/insights/reg-sp-june-3-2026-deadline-smaller-ria-compliance), or how Centience supports [financial services firms](/industries/financial-services) specifically.
+For the records foundation underneath this, see our guide to [data governance and SEC Rule 17a-4 retention](/insights/data-governance-financial-services-finra-17a-4-sec-records-2026), what [Reg S-P now requires of smaller RIAs](/insights/reg-sp-june-3-2026-deadline-smaller-ria-compliance), or how Centience supports [financial services firms](/industries/financial-services) specifically.
 
 [FAQ_ACCORDION]
 Does amended Reg S-P require a written contract with every service provider? | No. The proposing release contemplated a written contract requirement, but the adopted rule requires policies and procedures reasonably designed to ensure service providers protect customer information and provide breach notification within 72 hours. A contractual representation is the cleanest route, but documented notice of the expectation with evidence it was sent and acknowledged can also support a reasonably designed program.
@@ -415,7 +415,7 @@ What is the difference between a finding being remediated and being verified? | 
     metaDescription: "FINRA 4511 and SEC 17a-4 apply to AI prompts and outputs about firm business. Why most regulated firms cannot produce an AI audit trail, the Copilot sub-processor gap, and how to build defensible AI recordkeeping.",
     content: `
 [STAT_CARDS]
-6 Years | FINRA 17a-4 Retention | Business communications must be immutable and readily accessible
+3 Years | SEC Rule 17a-4 Retention | Business communications must be immutable, with the first two years readily accessible
 Feb 2025 | SEC Enforcement Signal | The Cyber and Emerging Technologies Unit made AI-related misconduct an explicit priority
 $90M | Two Sigma Civil Penalties | Paid for failing to address known vulnerabilities in its investment models
 0 | What Most Firms Can Produce | The number of AI interactions the average firm can retrieve on request
@@ -496,11 +496,11 @@ The Centience Governance Score is a free, five-minute self-assessment that score
 
 [RELATED_SERVICE:AI Governance|Policy, tool inventory, staff attestation, shadow-AI detection, and retained AI audit trails — operated continuously as part of one accountable program.|/ai-governance]
 
-For the records foundation underneath this, see our guide to [data governance and FINRA 17a-4 retention](/insights/data-governance-financial-services-finra-17a-4-sec-records-2026), or how Centience supports [financial services firms](/industries/financial-services) specifically.
+For the records foundation underneath this, see our guide to [data governance and SEC Rule 17a-4 retention](/insights/data-governance-financial-services-finra-17a-4-sec-records-2026), or how Centience supports [financial services firms](/industries/financial-services) specifically.
 
 [FAQ_ACCORDION]
 Are AI prompts really covered by FINRA and SEC recordkeeping rules? | The rules turn on substance, not channel. FINRA Rule 4511 and SEC Rule 17a-4 require preservation of communications relating to the firm's business. A prompt asking an AI assistant to analyze a client position or draft client correspondence is such a communication, and there is no AI exemption in the rules.
-How long do we need to retain AI interaction records? | Apply the same schedule you already apply to the underlying record type. For most broker-dealer business communications that is six years under SEC Rule 17a-4, with the first two years readily accessible. Advisers, municipal advisors, and healthcare organizations have their own schedules, so retention should be set per applicable rule rather than assumed.
+How long do we need to retain AI interaction records? | Apply the same schedule you already apply to the underlying record type. For most broker-dealer business communications that is three years under SEC Rule 17a-4, with the first two years readily accessible. Advisers, municipal advisors, and healthcare organizations have their own schedules, so retention should be set per applicable rule rather than assumed.
 Does using Microsoft Copilot keep our data inside our tenant? | Not necessarily. Some AI features route requests through model providers acting as sub-processors outside your Microsoft tenant, which means the data leaves the boundary your other controls assume and the interaction log may sit with a third party. This should be verified for your specific configuration and licensing rather than assumed.
 What is shadow AI and why does it create a records problem? | Shadow AI is any AI tool used without compliance approval or visibility. It creates a records problem because the firm cannot retain what it cannot see — business communications occur on a channel outside every archiving and supervision control the firm operates.
 Where should a firm start if it has none of this in place? | Start with the inventory and the attestation, not the technology. Knowing which AI tools are in use and having staff formally acknowledge a scoped policy produces the two artifacts examiners ask for first, and both can be completed in weeks.
@@ -522,8 +522,8 @@ Where should a firm start if it has none of this in place? | Start with the inve
     content: `
 [STAT_CARDS]
 June 3, 2026 | Reg S-P Deadline Passed | Smaller SEC-registered advisers are now in scope
-6 Years | FINRA 17a-4 Core Retention | Records must be immutable and readily accessible
-60 Days | Reg S-P Breach Notice | The clock starts at discovery of unauthorized access
+3–6 Years | SEC Rule 17a-4 Retention | Varies by record type; records must be immutable and readily accessible
+30 Days | Reg S-P Breach Notice | The clock starts when the firm becomes aware of unauthorized access
 5 Domains | What Exams Now Probe | Infrastructure, cybersecurity, data, AI, and supervision
 [/STAT_CARDS]
 
@@ -1181,7 +1181,7 @@ Schedule your AI Governance Assessment. We evaluate cybersecurity controls along
     author: "Orville Matias",
     date: "April 2026",
     metaTitle: "Cybersecurity Governance for SEC Regulated Firms | Centience",
-    metaDescription: "SEC cybersecurity rules require registered investment advisers and broker-dealers to have technically enforced cybersecurity programs. Learn what the rules require and where firms fall short.",
+    metaDescription: "SEC cybersecurity rules expect registered investment advisers and broker-dealers to have cybersecurity programs that are implemented, not just written. Learn what the rules require and where firms fall short.",
     content: `
 The SEC's cybersecurity regulatory activity between 2023 and 2026 has been more significant than any prior period in the agency's history. For SEC-regulated organizations — registered investment advisers, broker-dealers, and public companies — cybersecurity is now a formal regulatory compliance obligation with specific documentation, disclosure, and incident response requirements.
 
@@ -1603,7 +1603,7 @@ The question is not whether shadow AI is running inside your organization. Based
 
 [CTA_BOX]
 ## Find Out Where You Stand in Minutes
-Centience conducts a structured AI Governance Score for regulated organizations in financial services and healthcare. Clear exposure picture. Regulatory gap analysis. A technically enforced governance roadmap — not a policy template.
+Centience conducts a structured AI Governance Score for regulated organizations in financial services and healthcare. Clear exposure picture. Regulatory gap analysis. An operational governance roadmap — not a policy template.
 [CTA_BUTTON:Get Your Free Assessment|/assessments/governance-score]
 [/CTA_BOX]
 
@@ -1735,7 +1735,7 @@ Written policies are necessary but not sufficient. The SEC expects evidence of i
 
 Firms that rely solely on the governance layer — policies without technical enforcement — will struggle in examinations because they cannot demonstrate that employees are actually following the policies. The CB Financial Form 8-K filed in May 2026 is the clearest available illustration of what happens when policies exist but technical controls are absent: one employee, one unauthorized AI tool, one SEC disclosure.
 
-[RELATED_SERVICE:AI Governance Program|Centience builds and operates SEC-ready AI governance programs for registered investment advisers — technically enforced, not just documented.|/governance]
+[RELATED_SERVICE:AI Governance Program|Centience builds and operates SEC-ready AI governance programs for registered investment advisers — run, checked, and documented, not just written down.|/governance]
 
 [FAQ_ACCORDION]
 What AI rules apply to SEC-registered investment advisers?|No single rule is titled "AI governance." The SEC applies existing rules — Rule 206(4)-7 (compliance policies), Rule 204-2 (books and records), and Section 206 (anti-fraud) — to AI use. The 2024 AI washing enforcement actions and 2026 examination priorities have made clear that AI governance is a compliance requirement, not optional.
@@ -1760,7 +1760,7 @@ What do SEC examiners ask about AI governance?|Based on 2026 examination priorit
     content: `
 [STAT_CARDS]
 3 Years | Minimum Retention | Most FINRA books and records (first 2 years accessible)
-6 Years | Extended Retention | Customer account records and certain correspondence
+6 Years | Extended Retention | Customer account records, blotters, and ledgers
 4511 | FINRA Rule | General books and records requirement for broker-dealers
 17a-4 | SEC Rule | Electronic records standards — applies to AI outputs
 [/STAT_CARDS]
@@ -1855,7 +1855,7 @@ Firms that are both broker-dealers (regulated by FINRA) and registered investmen
 
 For dually registered firms, the more conservative standard generally applies. AI records must be preserved in a format that satisfies both 17a-4 and 204-2 requirements. The retention period is the longer of the two applicable periods. Supervision documentation must satisfy FINRA Rule 3110 for broker-dealer activities and the compliance program requirements of Rule 206(4)-7 for advisory activities.
 
-[RELATED_SERVICE:AI Governance Program|Centience builds books-and-records-compliant AI governance programs for broker-dealers and dually registered firms — technically enforced, not just documented.|/governance]
+[RELATED_SERVICE:AI Governance Program|Centience builds books-and-records-compliant AI governance programs for broker-dealers and dually registered firms — run, checked, and documented, not just written down.|/governance]
 
 [FAQ_ACCORDION]
 Do FINRA books and records rules apply to AI tools?|Yes. FINRA Rule 4511 and SEC Rule 17a-4 apply to business records regardless of medium. AI-generated communications, research outputs, and compliance documentation qualify as records that must be preserved in compliant format and retained for required periods.
@@ -1998,17 +1998,17 @@ How does HIPAA apply to AI features embedded in existing software?|Many software
     id: 23,
     slug: "data-governance-financial-services-finra-17a-4-sec-records-2026",
     category: "Data Governance",
-    title: "Data Governance for Financial Services Firms: FINRA 17a-4, SEC Records, and What Regulated Firms Must Control in 2026",
-    excerpt: "Most financial firms have data. Few govern it. Data governance for regulated organizations means documented classification, retention aligned to FINRA 17a-4 and SEC Rule 17a-4, lineage that survives an examination, and access controls that prove your sensitive data posture — before a regulator asks.",
+    title: "Data Governance for Financial Services Firms: SEC Rule 17a-4, FINRA Records Rules, and What Regulated Firms Must Control in 2026",
+    excerpt: "Most financial firms have data. Few govern it. Data governance for regulated organizations means documented classification, retention aligned to SEC Rule 17a-4 and FINRA Rule 4511, lineage that survives an examination, and access controls that prove your sensitive data posture — before a regulator asks.",
     image: "/assets/blog/centience-data-governance-financial-services.png",
     author: "Orville Matias",
     date: "June 2026",
-    metaTitle: "Data Governance for Financial Services Firms: FINRA 17a-4 and SEC Records 2026 | Centience",
-    metaDescription: "Financial firms must classify, retain, and control access to data under FINRA 17a-4, SEC Rule 17a-4, and Reg S-P. Learn what a defensible data governance program requires — and where most firms have gaps before an examination.",
+    metaTitle: "Data Governance for Financial Services Firms: SEC Rule 17a-4 and FINRA Records 2026 | Centience",
+    metaDescription: "Financial firms must classify, retain, and control access to data under SEC Rule 17a-4, FINRA Rule 4511, and Reg S-P. Learn what a defensible data governance program requires — and where most firms have gaps before an examination.",
     content: `
 [STAT_CARDS]
 $2.3B+ | FINRA/SEC Records Fines Since 2021 | Off-channel and records preservation failures
-6 Years | FINRA 17a-4 Core Retention | Customer account records, most business correspondence
+6 Years | SEC Rule 17a-4 Retention | Customer account records, blotters, and ledgers
 $1.9M | Average HIPAA Settlement | For healthcare financial organizations with dual obligations
 2025 | SEC AI Data Governance Priority | Explicitly cited in FY2026 examination priorities
 [/STAT_CARDS]
@@ -2021,14 +2021,14 @@ Most financial organizations have data scattered across dozens of systems — CR
 
 That gap is what FINRA examiners, SEC staff, and state regulators are now documenting.
 
-## The Records Retention Framework: What FINRA 17a-4 and SEC Rule 17a-4 Actually Require
+## The Records Retention Framework: What SEC Rule 17a-4 and FINRA Rule 4511 Actually Require
 
 FINRA Rule 4511 requires member firms to make and preserve books and records in accordance with SEC Rule 17a-4 under the Securities Exchange Act of 1934. Rule 17a-4 is one of the oldest and most technically specific records requirements in financial regulation — and it has become significantly more complex as records now exist across digital platforms, AI systems, and cloud environments.
 
 The core retention requirements most firms know:
 
-- **Three years**: General business records, most correspondence, account statements
-- **Six years**: Customer account records, blotters and ledgers, order records
+- **Three years**: General business records, most correspondence, account statements, order records
+- **Six years**: Customer account records, blotters and ledgers
 - **Life of the firm**: Articles of incorporation, stock certificates, partnership agreements
 
 What many firms underestimate is how Rule 17a-4 governs the *format* of those records, not just the duration.
@@ -2132,7 +2132,7 @@ Access control governance is not a one-time permission-setting exercise. It is a
 
 The access control failure pattern FINRA and SEC examiners find most often is not an employee with no authorization who gained access — it is employees with legacy access permissions that were never reviewed, former employees whose access was not terminated, and service accounts with excessive privileges that no one actively monitors.
 
-[RELATED_SERVICE:Data Governance Program|Centience builds and maintains continuous data governance programs for regulated financial organizations — classification, retention aligned to FINRA 17a-4, access control governance, and AI data lineage.|/data-governance]
+[RELATED_SERVICE:Data Governance Program|Centience builds and maintains continuous data governance programs for regulated financial organizations — classification, retention aligned to SEC Rule 17a-4, access control governance, and AI data lineage.|/data-governance]
 
 ## What a Defensible Data Governance Program Looks Like
 
@@ -2155,7 +2155,7 @@ The gap between most firms' current state and this posture is real but closeable
 [RELATED_SERVICE:AI Governance Program|AI governance at Centience is built on the data governance foundation — because AI audit trails require data lineage, and data lineage requires classification and retention controls that are already in place.|/ai-governance]
 
 [FAQ_ACCORDION]
-What is FINRA Rule 17a-4 and what does it require for financial firms?|SEC Rule 17a-4 under the Securities Exchange Act of 1934 requires broker-dealers to preserve books and records in a non-rewritable, non-erasable format for prescribed periods. General business records must be retained for three years; customer account records for six years; some records for the life of the firm. FINRA Rule 4511 requires member firms to comply with Rule 17a-4. The rule applies to records in any medium, including electronic communications, AI-generated content, and records in cloud systems.
+What is SEC Rule 17a-4 and what does it require for financial firms?|SEC Rule 17a-4 under the Securities Exchange Act of 1934 requires broker-dealers to preserve books and records in a non-rewritable, non-erasable format for prescribed periods. General business records must be retained for three years; customer account records for six years; some records for the life of the firm. FINRA Rule 4511 requires member firms to comply with Rule 17a-4. The rule applies to records in any medium, including electronic communications, AI-generated content, and records in cloud systems.
 What is data governance for financial services firms?|Data governance for financial services is the set of policies, procedures, and technical controls that define what data the firm holds, how it is classified, who can access it, how long it must be retained, and how it flows through the firm's systems — including AI tools. It creates the documented data posture that regulators can review in an examination and that makes AI governance, cybersecurity, and records compliance defensible rather than aspirational.
 How does Reg S-P relate to data governance?|Regulation S-P requires broker-dealers and investment advisers to adopt written policies and procedures to protect the privacy and security of customer financial information. The 2024 Reg S-P amendments strengthened the safeguards rule and added incident response and notification requirements. Data governance is the operational program that makes Reg S-P compliance real: it inventories customer data, controls access, enforces retention, and documents the firm's data posture for examination.
 What is data lineage and why does it matter for AI governance?|Data lineage is the documented record of where data came from, how it was transformed, and where it went. For financial firms using AI tools, data lineage means knowing what data an AI system consumed to produce a given output — critical for demonstrating supervision of AI-assisted decisions and producing records of AI processing in response to regulatory examination. Without data lineage, a firm cannot demonstrate what data its AI tools processed or whether that processing was appropriate.

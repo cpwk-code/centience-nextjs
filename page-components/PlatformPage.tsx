@@ -93,7 +93,7 @@ const PlatformPage = () => (
               The governance platform for regulated firms
             </h1>
             <p className="text-lg leading-relaxed opacity-75 mb-5 max-w-xl">
-              Continuous technology and AI governance in software: connect your environment, get scored against SEC, FINRA, and HIPAA obligations, and keep a standing evidence trail your examiners will actually accept.
+              Continuous technology and AI governance in software: connect your environment, get scored against SEC, FINRA, and HIPAA obligations, and keep a standing evidence trail, the kind examiners typically ask for, ready for your CCO to review.
             </p>
             <p className="text-lg leading-relaxed opacity-75 mb-8 max-w-xl">
               It runs alongside your internal IT or existing MSP — the governance layer that proves your controls are operating.

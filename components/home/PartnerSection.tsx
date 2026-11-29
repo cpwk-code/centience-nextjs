@@ -5,7 +5,7 @@ const partners = [
   {
     icon: ShieldCheck,
     title: "Fractional CISOs",
-    description: "You set the security strategy and governance program direction. Centience handles implementation and operational management — so your clients have a program that is technically enforced, not just designed.",
+    description: "You set the security strategy and governance program direction. Centience handles implementation and operational management — so your clients have a program that is run, checked, and documented, not just designed.",
   },
   {
     icon: Scale,
@@ -36,7 +36,7 @@ const PartnerSection = () => (
           Extend What You Offer. Protect What You've Built.
         </h2>
         <p className="text-muted-foreground leading-relaxed">
-          Centience works with fractional CISOs, compliance consultants, data privacy attorneys, accounting and risk firms, and technology partners. When your clients need a governance program that is technically enforced and continuously operated, Centience delivers it — without displacing you. Partner relationships are protected. Always.
+          Centience works with fractional CISOs, compliance consultants, data privacy attorneys, accounting and risk firms, and technology partners. When your clients need a governance program that is run, checked, documented, and continuously operated, Centience delivers it — without displacing you. Partner relationships are protected. Always.
         </p>
       </div>
 

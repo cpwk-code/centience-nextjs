@@ -76,7 +76,7 @@ const programs = [
     tag: "Control",
     items: [
       "Data classification and sensitive data inventory",
-      "Records retention aligned to FINRA 17a-4, HIPAA, and SEC",
+      "Records retention aligned to SEC Rule 17a-4, FINRA Rule 4511, and HIPAA",
       "Data lineage and AI audit trails",
       "Access control governance and audit logs",
     ],

@@ -5,11 +5,11 @@ import { dataGovernanceFaqs } from "@/data/serviceFaqs";
 
 export const metadata: Metadata = {
   title: "Data Governance for Regulated Organizations | Centience",
-  description: "Centience delivers continuous data governance for regulated organizations — data classification, FINRA 17a-4 retention, AI data lineage.",
+  description: "Centience delivers continuous data governance for regulated organizations — data classification, SEC Rule 17a-4 retention, AI data lineage.",
   keywords: [
     "data governance regulated organizations",
     "data governance financial services",
-    "FINRA 17a-4 records retention",
+    "SEC Rule 17a-4 records retention",
     "data governance HIPAA",
     "data classification compliance",
     "AI data lineage",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Data Governance for Regulated Organizations | Centience",
-    description: "Continuous data governance — classification, retention aligned to FINRA 17a-4 and HIPAA, AI data lineage, and access control governance. The control layer that makes every other governance program defensible.",
+    description: "Continuous data governance — classification, retention aligned to SEC Rule 17a-4, FINRA Rule 4511, and HIPAA, AI data lineage, and access control governance. The control layer that makes every other governance program defensible.",
     url: "https://centience.ai/data-governance",
     type: "website",
     siteName: "Centience",

@@ -89,7 +89,7 @@ const pressurePoints = [
   },
   {
     title: "FINRA Generative AI Governance",
-    body: "FINRA's 2026 Annual Regulatory Oversight Report introduced a dedicated Generative AI section for the first time — requiring documented governance over AI use cases, model risks, vendor oversight, and AI-enabled communications capture. Broker-dealers must demonstrate that technology controls are technically enforced, not just documented.",
+    body: "FINRA's 2026 Annual Regulatory Oversight Report introduced a dedicated Generative AI section for the first time — highlighting documented governance over AI use cases, model risks, vendor oversight, and AI-enabled communications capture. Broker-dealers should be able to show that technology controls operate in practice, not just on paper.",
   },
   {
     title: "Communication Compliance",
@@ -125,7 +125,7 @@ const FinancialServicesPage = () => (
             Financial services firms that govern their technology environment effectively don&apos;t just pass
             their exams. They operate more efficiently, adopt AI with documented oversight in place, and
             build the kind of institutional credibility that regulators — and clients — recognize. Centience
-            delivers governance programs that are technically enforced across your entire technology
+            delivers governance programs whose controls are run, checked, and documented across your entire technology
             environment — built specifically for the SEC, FINRA, and state regulatory requirements your
             firm answers to.
           </p>
@@ -162,7 +162,7 @@ const FinancialServicesPage = () => (
             SEC and FINRA examiners have expanded their technology governance scope significantly. Modern examinations look beyond cybersecurity policies to assess actual technical controls: how is data being accessed, how is AI being used, how are communications being archived, and what evidence exists that governance controls are operating.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            Firms that demonstrate technically enforced governance — not just documented policies — move through examinations faster, with fewer deficiency findings, and with a stronger regulatory relationship. That is the operational advantage Centience is built to deliver.
+            Firms that can show governance operating in practice — not just documented policies — go into examinations with their evidence already assembled and fewer gaps left to explain. That is the operational advantage Centience is built to deliver.
           </p>
           <p className="text-muted-foreground leading-relaxed font-semibold">
             Centience closes that gap — by managing the infrastructure where the controls must live.
@@ -197,7 +197,7 @@ const FinancialServicesPage = () => (
             What Centience Manages Inside Financial Services Firms
           </h2>
           <p className="text-muted-foreground leading-relaxed">
-            Centience operates the full technology stack for financial services clients — which means governance controls are technically enforced, not advisory.
+            Centience operates the full technology stack for financial services clients — which means governance controls are run, checked, and documented, not just advised on.
           </p>
         </div>
 
@@ -263,7 +263,7 @@ const FinancialServicesPage = () => (
 
           <blockquote className="border-l-4 border-accent pl-6 py-4 bg-card rounded-r-lg">
             <p className="text-primary italic leading-relaxed mb-3">
-              "Regulated firms need governance that is technically enforced — not written in a policy document filed in a drawer. When examiners arrive, the evidence has to already exist."
+              "Regulated firms need governance that is run and checked in practice — not written in a policy document filed in a drawer. When examiners arrive, the evidence has to already exist."
             </p>
             <cite className="text-sm text-muted-foreground not-italic font-semibold">— Orville Matias, Founder & CEO</cite>
           </blockquote>
@@ -276,7 +276,7 @@ const FinancialServicesPage = () => (
         <div className="max-w-4xl">
           <div className="border border-accent/20 rounded-xl p-5 bg-accent/5 mb-6">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent mb-2">How Data Governance Connects</p>
-            <p className="text-sm text-muted-foreground leading-relaxed mb-3">FINRA Rule 4511 and SEC Rule 17a-4 require a 6-year retention baseline — but retention only works when data is classified. Financial services firms need data classification policies that identify client asset records, AI-generated outputs, and off-channel communications (WhatsApp, text) before those records can be governed. Access control governance over who can see client financial data is equally foundational to SEC examination readiness.</p>
+            <p className="text-sm text-muted-foreground leading-relaxed mb-3">SEC Rule 17a-4 and FINRA Rule 4511 set retention periods of three or six years depending on record type — but retention only works when data is classified. Financial services firms need data classification policies that identify client asset records, AI-generated outputs, and off-channel communications (WhatsApp, text) before those records can be governed. Access control governance over who can see client financial data is equally foundational to SEC examination readiness.</p>
             <a href="/data-governance" className="text-accent hover:text-accent/80 transition-colors text-sm font-medium flex items-center gap-1">
               <ArrowRight size={12} /> Data Governance Program
             </a>

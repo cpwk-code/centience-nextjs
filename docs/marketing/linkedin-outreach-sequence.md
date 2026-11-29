@@ -177,7 +177,7 @@ Keep Touches 3–6 largely the same; just swap the pain framing.
 Default everyone to the Governance Score. Where it strengthens relevance, the
 follow-up can point to:
 - **Financial-services firms:** `/industries/financial-services`
-- **Reg S-P / Marketing Rule / books & records specifics:** `/compliance/reg-s-p`, `/compliance/sec-marketing-rule`, `/compliance/finra-17a-4`
+- **Reg S-P / Marketing Rule / books & records specifics:** `/compliance/reg-s-p`, `/compliance/sec-marketing-rule`, `/compliance/sec-rule-17a-4`
 - **NY firms:** `/locations/ria-governance-new-york`
 - **CT / Fairfield County:** `/locations/ria-governance-greenwich-ct`
 - **South Florida firms:** `/locations/financial-services-governance-south-florida`

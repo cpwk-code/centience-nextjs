@@ -50,7 +50,7 @@ const fallbackServices = [
     icon: "Server",
     name: "Governance MSP",
     slug: "governance-msp",
-    short_description: "Fully managed IT, co-managed augmentation, and 24/7 AI-powered help desk — one partner for all your IT needs.",
+    short_description: "Fully managed IT, co-managed augmentation, and a responsive AI-powered help desk — one partner for all your IT needs.",
   },
   {
     icon: "ShieldCheck",

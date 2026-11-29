@@ -57,30 +57,30 @@ export const complianceContent: Record<string, LandingPageData> = {
     related: [
       { label: "Financial Services Governance", href: "/industries/financial-services" },
       { label: "Cybersecurity", href: "/cybersecurity" },
-      { label: "Rule 17a-4 Recordkeeping", href: "/compliance/finra-17a-4" },
+      { label: "SEC Rule 17a-4 Recordkeeping", href: "/compliance/sec-rule-17a-4" },
     ],
   },
-  "finra-17a-4": {
-    slug: "finra-17a-4",
-    eyebrow: "SEC · Rule 17a-4 / FINRA 4511",
-    h1: "Books and Records Readiness: WORM Retention and Comms",
-    metaTitle: "Rule 17a-4 & FINRA 4511 Readiness | Centience",
-    metaDescription: "Understand SEC Rule 17a-4 and FINRA Rule 4511: immutable electronic recordkeeping, six-year retention, and business communications across email, Teams, and Slack.",
-    keywords: ["SEC Rule 17a-4 compliance", "FINRA Rule 4511 recordkeeping", "WORM storage requirement", "broker-dealer books and records retention", "six year record retention rule", "off-channel communications compliance", "Teams Slack archiving FINRA", "immutable electronic records SEC"],
+  "sec-rule-17a-4": {
+    slug: "sec-rule-17a-4",
+    eyebrow: "SEC · Rule 17a-4 & FINRA Rule 4511",
+    h1: "SEC Rule 17a-4 Readiness: WORM Retention and Comms",
+    metaTitle: "SEC Rule 17a-4 & FINRA Rule 4511 Readiness | Centience",
+    metaDescription: "Understand SEC Rule 17a-4 and FINRA Rule 4511: immutable electronic recordkeeping, three- and six-year retention periods, and business communications across email, Teams, and Slack.",
+    keywords: ["SEC Rule 17a-4 compliance", "FINRA Rule 4511 recordkeeping", "WORM storage requirement", "broker-dealer books and records retention", "SEC record retention periods", "off-channel communications compliance", "Teams Slack archiving FINRA", "immutable electronic records SEC"],
     intro: [
-      "SEC Rule 17a-4 and FINRA Rule 4511 govern how broker-dealers preserve their books and records. Together they require that many records be kept for defined periods, in a format that cannot be altered or deleted, and produced promptly when a regulator asks. These are among the most heavily examined obligations in the industry.",
+      "SEC Rule 17a-4, adopted under the Securities Exchange Act of 1934, and FINRA Rule 4511 govern how broker-dealers preserve their books and records. Together they require that many records be kept for defined periods, in a format that cannot be altered or deleted, and produced promptly when a regulator asks. These are among the most heavily examined obligations in the industry.",
       "The hard part today is not storage capacity. It is scope. Business now happens across email, chat platforms, collaboration tools, and mobile messaging, and regulators expect firms to capture and preserve those communications the same way they preserve email. This page explains the retention and format rules and how to keep your recordkeeping continuously evidenced.",
     ],
     sections: [
       {
         heading: "What the rule requires",
         body: [
-          "Rule 17a-4 sets out how long broker-dealers must retain specified records and in what condition. Records covered by the rule must generally be preserved for a defined period, with the earliest portion of that period kept readily accessible so the firm can retrieve records quickly on request. FINRA Rule 4511 layers on that member firms must make and preserve books and records as required and, where FINRA does not specify a period, retain them for at least six years.",
-          "A defining feature is the format requirement. Electronic records must be preserved in a non-rewriteable, non-erasable condition, commonly described as WORM (write once, read many) or an equivalent audit-trail approach that prevents alteration or deletion. The core retention benchmark most firms work to is six years, with the first two years readily accessible.",
+          "SEC Rule 17a-4 sets out how long broker-dealers must retain specified records and in what condition. Depending on the record type, records must be preserved for three or six years (some for longer), with the first two years kept in an easily accessible place so the firm can retrieve records quickly on request. FINRA Rule 4511 separately requires member firms to make and preserve books and records in the format and media Rule 17a-4 requires and, where no other period is specified, to retain them for at least six years.",
+          "A defining feature is the format requirement. Electronic records must be preserved in a non-rewriteable, non-erasable condition, commonly described as WORM (write once, read many) or an equivalent audit-trail approach that prevents alteration or deletion. Firms need a retention schedule that maps each record type to its required period.",
         ],
         bullets: [
           "Records preserved in a non-rewriteable, non-erasable (WORM) or equivalent immutable format",
-          "Six-year retention as the common benchmark, with the first two years readily accessible",
+          "Three- or six-year retention depending on record type, with the first two years easily accessible",
           "Complete, unaltered records producible promptly on regulatory request",
           "Coverage of business communications regardless of the channel they occur on",
         ],
@@ -107,8 +107,8 @@ export const complianceContent: Record<string, LandingPageData> = {
       },
     ],
     faqs: [
-      { question: "How long do broker-dealers have to keep records?", answer: "It depends on the record type, but six years is the common benchmark, with the first two years kept readily accessible. FINRA Rule 4511 requires at least six years where no other retention period is specified." },
-      { question: "What does WORM mean and is it required?", answer: "WORM stands for write once, read many. Rule 17a-4 requires electronic records to be preserved in a non-rewriteable, non-erasable condition, and the rule also permits an equivalent audit-trail approach that reliably prevents alteration or deletion of records." },
+      { question: "How long do broker-dealers have to keep records?", answer: "It depends on the record type. Under SEC Rule 17a-4, records such as blotters and ledgers must be kept for six years and many others, including business communications, for three years, with the first two years kept easily accessible. FINRA Rule 4511 requires at least six years where no other retention period is specified." },
+      { question: "What does WORM mean and is it required?", answer: "WORM stands for write once, read many. SEC Rule 17a-4 requires electronic records to be preserved in a non-rewriteable, non-erasable condition, and the rule also permits an equivalent audit-trail approach that reliably prevents alteration or deletion of records." },
       { question: "Do chat and collaboration tools count as business records?", answer: "Yes. If business is conducted over Teams, Slack, text messages, or similar channels, those communications are business records and must be captured and preserved on the same terms as email. Failure to capture off-channel communications has been a major enforcement focus." },
       { question: "What is off-channel communication risk?", answer: "It is the risk that employees conduct firm business on messaging platforms that are not captured by the firm's archiving system, leaving records that cannot be preserved or produced. Regulators have penalized firms significantly for these recordkeeping failures." },
     ],
@@ -174,7 +174,7 @@ export const complianceContent: Record<string, LandingPageData> = {
     related: [
       { label: "Financial Services Governance", href: "/industries/financial-services" },
       { label: "AI Governance", href: "/ai-governance" },
-      { label: "Books & Records (17a-4)", href: "/compliance/finra-17a-4" },
+      { label: "Books & Records (SEC Rule 17a-4)", href: "/compliance/sec-rule-17a-4" },
     ],
   },
   "sec-marketing-rule": {

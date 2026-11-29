@@ -8,13 +8,13 @@ const cards = [
     icon: Server,
     title: "Managed Infrastructure",
     description:
-      "Computers, networks, cloud, and endpoints — fully managed, monitored, and governed 24/7.",
+      "Computers, networks, cloud, and endpoints — fully managed, monitored with automated alerts, and governed.",
   },
   {
     icon: Shield,
     title: "Cybersecurity Operations",
     description:
-      "Security monitoring, vulnerability management, incident response, and compliance controls — continuously enforced.",
+      "Security monitoring, vulnerability management, incident response, and compliance controls — run, checked, and documented.",
   },
   {
     icon: Brain,
@@ -32,7 +32,7 @@ const cards = [
 
 const stats = [
   { value: "Proven", label: "Audit & Exam Track Record" },
-  { value: "24/7", label: "Infrastructure Monitoring" },
+  { value: "Ongoing", label: "Infrastructure Monitoring" },
   { value: "20+", label: "Years Technical Operations" },
   { value: "1,000+", label: "Regulated Organizations Served" },
 ];
@@ -51,10 +51,10 @@ const TechnicalFoundation = () => (
           Governance Without Technical Control Is Just a Policy Document.
         </h2>
         <p className="text-muted-foreground leading-relaxed mb-4">
-          There are firms that write governance frameworks. There are firms that conduct compliance assessments. There are firms that manage IT infrastructure. Centience is the only firm that does all three — because effective governance requires control of the environment being governed.
+          There are firms that write governance frameworks. There are firms that conduct compliance assessments. There are firms that manage IT infrastructure. Centience does all three — because effective governance requires control of the environment being governed.
         </p>
         <p className="text-muted-foreground leading-relaxed mb-4">
-          When Centience manages your infrastructure, your cybersecurity, your data, and your AI environment, governance is not theoretical. Controls are technically enforced. Evidence is continuously collected. When regulators arrive, the documentation is already assembled.
+          When Centience manages your infrastructure, your cybersecurity, your data, and your AI environment, governance is not theoretical. Controls are run, checked, and documented. Evidence is continuously collected. When regulators arrive, the documentation is already assembled.
         </p>
         <p className="text-muted-foreground leading-relaxed">
           That is why Centience maintains a documented track record of successful outcomes across client engagements — and why our average client relationship exceeds 10 years.

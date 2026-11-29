@@ -34,7 +34,7 @@ const cols = [
     items: [
       { text: "Builds and operates the program",      yes: true  },
       { text: "Continuous — never stops",             yes: true  },
-      { text: "Controls technically enforced",        yes: true  },
+      { text: "Controls run, checked, and documented", yes: true  },
       { text: "Evidence maintained in real time",     yes: true  },
       { text: "AI, data, cybersecurity, infrastructure", yes: true  },
       { text: "One accountable firm for all four",    yes: true  },

@@ -172,7 +172,7 @@ const IndustryPage = () => {
   // Generate SEO-optimized content
   const seoTitle = industry.metaTitle || `${industry.title} IT Solutions & Compliance Services`;
   const seoDescription = industry.metaDescription || 
-    `Expert managed IT services for ${industry.title.toLowerCase()} organizations. ${industry.frameworks.slice(0, 3).join(', ')} compliance, cybersecurity, and 24/7 support. Serving New York & Florida.`;
+    `Expert managed IT services for ${industry.title.toLowerCase()} organizations. ${industry.frameworks.slice(0, 3).join(', ')} compliance, cybersecurity, and responsive support. Serving New York & Florida.`;
   
   // Parse keywords from CMS or generate defaults
   const seoKeywords = industry.keywords 

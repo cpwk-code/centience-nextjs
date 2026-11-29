@@ -12,12 +12,12 @@ const services = [
   {
     icon: Shield,
     title: "Cybersecurity Governance",
-    description: "Continuous security posture monitoring, vulnerability management, vendor and third-party risk evaluation, incident response governance, and compliance readiness documentation — technically enforced at the infrastructure level, not advisory.",
+    description: "Continuous security posture monitoring, vulnerability management, vendor and third-party risk evaluation, incident response governance, and compliance readiness documentation — run and checked at the infrastructure level, not advisory.",
   },
   {
     icon: Server,
     title: "Infrastructure Governance",
-    description: "Managed workstations, servers, cloud environments, and endpoints with 24/7 monitoring, defined SLAs, and disaster recovery governance. The technical foundation that makes every cybersecurity and AI governance layer above it enforceable.",
+    description: "Managed workstations, servers, cloud environments, and endpoints with ongoing monitoring and automated alerts, defined SLAs, and disaster recovery governance. The technical foundation that makes every cybersecurity and AI governance layer above it enforceable.",
   },
 ];
 

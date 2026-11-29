@@ -50,7 +50,7 @@ const AIGovernancePage = () => (
             <span className="text-gradient-gold">It Is an Operational Obligation.</span>
           </h1>
           <p className="text-lg leading-relaxed opacity-70 mb-4 max-w-2xl">
-            Regulated organizations that govern AI effectively do not just avoid enforcement risk — they gain a measurable operational advantage. They deploy AI faster, adopt new tools with confidence, and demonstrate to regulators and clients that their AI environment is supervised. The question is not whether to govern AI. It is whether your governance program is technically enforced or just documented.
+            Regulated organizations that govern AI effectively do not just avoid enforcement risk — they gain a measurable operational advantage. They deploy AI faster, adopt new tools with confidence, and demonstrate to regulators and clients that their AI environment is supervised. The question is not whether to govern AI. It is whether your governance program is run and checked in practice or just documented.
           </p>
           <p className="text-lg leading-relaxed opacity-70 mb-6 max-w-2xl">
             Centience discovers AI usage across your organization, builds governance frameworks aligned to your regulatory requirements, and monitors compliance continuously — technically, not theoretically.
