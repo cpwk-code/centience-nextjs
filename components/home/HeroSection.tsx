@@ -12,6 +12,12 @@ const paths = [
   { icon: Users, title: "Co-Managed", desc: "Keep your IT provider. We add security, governance and evidence.", href: "/co-management" },
 ];
 
+const stats = [
+  { value: "20+", label: "Years serving regulated firms" },
+  { value: "1,000+", label: "Organizations served" },
+  { value: "10+", label: "Year average client relationship" },
+];
+
 const HeroSection = () => (
   <section className="section-navy relative overflow-hidden w-full">
     <div
@@ -70,8 +76,16 @@ const HeroSection = () => (
             </a>
           </p>
 
-          <p className="text-xs text-warm-white/50 leading-relaxed pt-6 border-t border-border/10">
-            Built on 20+ years serving regulated firms through our OfficeSafe and Compuwork heritage, since 2005.
+          <div className="grid grid-cols-3 gap-4 pt-8 border-t border-border/10">
+            {stats.map((stat) => (
+              <div key={stat.label}>
+                <p className="text-2xl font-display font-bold text-gold">{stat.value}</p>
+                <p className="text-xs text-warm-white/60 mt-1 uppercase tracking-wider leading-snug">{stat.label}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs text-warm-white/50 mt-4 leading-relaxed">
+            Through our OfficeSafe and Compuwork heritage, serving regulated firms since 2005.
           </p>
         </motion.div>
 

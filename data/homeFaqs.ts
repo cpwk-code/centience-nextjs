@@ -20,7 +20,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: 'How do you protect our data, including AI activity records?',
     answer:
-      'Customer data is hosted in the United States and encrypted in transit and at rest, and control checks use read-only connections. Our Trust & Security page lists where data is stored and which providers process it.',
+      'Customer data is hosted in the United States and encrypted in transit and at rest. Control checks use read-only connections, every staff account uses multi-factor authentication, and we do not use customer data to train AI models. Our SOC 2 audit is in progress. The Trust & Security page lists where data is stored and which providers process it.',
   },
   {
     question: 'Is the Governance Score a technical assessment?',

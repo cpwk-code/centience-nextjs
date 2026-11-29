@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import TrustPage from '@/page-components/TrustPage';
 
 const title = "Trust & Security | Centience";
-const description = "How Centience protects customer data: US data storage, encryption, read-only control checks, AI activity records and the providers that process data for us.";
+const description = "How Centience protects customer data: SOC 2 audit in progress, US data storage, encryption, staff MFA, read-only checks and the providers that process data.";
 
 export const metadata: Metadata = {
   title,

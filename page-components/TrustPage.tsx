@@ -5,12 +5,22 @@ import BookReviewSection from "@/components/BookReviewSection";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { MapPin, Lock, Eye, Bot, FileText, LifeBuoy, ArrowRight } from "lucide-react";
+import { MapPin, Lock, Eye, Bot, FileText, LifeBuoy, ArrowRight, BadgeCheck, KeyRound } from "lucide-react";
 
 const SECURITY_REQUEST =
   "mailto:hello@centience.ai?subject=Security%20documentation%20request&body=Firm%20name%3A%0AWhat%20you%20need%20(questionnaire%2C%20policies%2C%20other)%3A%0A";
 
 const practices = [
+  {
+    icon: BadgeCheck,
+    title: "SOC 2",
+    text: "Our SOC 2 audit is in progress. We will publish the timing once the audit period is scheduled, and we can walk you through our controls in the meantime.",
+  },
+  {
+    icon: KeyRound,
+    title: "Access controls",
+    text: "Multi-factor authentication on every Centience staff account, and regular reviews of who has access to customer data.",
+  },
   {
     icon: MapPin,
     title: "Where your data lives",
@@ -29,7 +39,7 @@ const practices = [
   {
     icon: Bot,
     title: "AI activity records",
-    text: "For firms using Claude Enterprise, AI activity is collected through Anthropic's Compliance API using a key your firm issues and can revoke at any time. Records are stored with the rest of your platform data and are visible only to your firm's authorized users and the Centience team supporting your account.",
+    text: "For firms using Claude Enterprise, AI activity is collected through Anthropic's Compliance API using a key your firm issues and can revoke at any time. Records are stored with the rest of your platform data and are visible only to your firm's authorized users and the Centience team supporting your account. We do not use customer data to train AI models.",
   },
   {
     icon: FileText,
