@@ -24,12 +24,12 @@ const navItems: NavItem[] = [
   {
     label: "Services",
     children: [
+      { label: "Fully Managed IT", href: "/infrastructure" },
+      { label: "Managed Cybersecurity", href: "/cybersecurity" },
       { label: "AI Governance", href: "/ai-governance" },
       { label: "Data Governance", href: "/data-governance" },
-      { label: "Cybersecurity Governance", href: "/cybersecurity" },
-      { label: "Infrastructure Governance", href: "/infrastructure" },
-      { label: "Technology Governance", href: "/governance" },
-      { label: "Works With Your Team", href: "/co-management" },
+      { label: "Governance & Controls Program", href: "/governance" },
+      { label: "Co-Managed with Your IT Team", href: "/co-management" },
     ],
   },
   {
@@ -171,7 +171,7 @@ const Navbar = () => {
           </a>
           <span className={`text-xs ${scrolled ? "text-foreground/20" : "text-warm-white/20"}`}>|</span>
           <Button variant="cta-nav" size="sm" asChild className="whitespace-nowrap shrink-0">
-            <Link href="/assessments/governance-score">Get Your Free Assessment</Link>
+            <Link href="/book-review">Book a 30-minute review</Link>
           </Button>
         </div>
 
@@ -246,7 +246,7 @@ const Navbar = () => {
                 (877) 945-7177
               </a>
               <Button variant="cta" size="default" className="w-full" asChild>
-                <Link href="/assessments/governance-score">Get Your Free Assessment</Link>
+                <Link href="/book-review">Book a 30-minute review</Link>
               </Button>
             </div>
           </nav>

@@ -1,19 +1,19 @@
 import type { Metadata } from 'next';
 import { buildFaqSchema } from '@/data/industryFaqs';
-import { cybersecurityFaqs } from '@/data/serviceFaqs';
+import { managedSecurityFaqs } from '@/data/managedServiceFaqs';
 import CybersecurityPage from '@/page-components/CybersecurityPage';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Cybersecurity Governance That Holds Up Under Examination | Centience",
-  description: "Technically enforced at the infrastructure level. Continuously monitored. Audit-ready for SEC, FINRA, and HIPAA examination.",
-  keywords: ["cybersecurity governance","cybersecurity governance regulated organizations","SEC cybersecurity examination","FINRA cybersecurity","HIPAA cybersecurity","continuous security monitoring","vendor risk management","incident response governance","cybersecurity compliance financial services"],
+  title: "Managed Cybersecurity for Investment Firms | Centience",
+  description: "Managed cybersecurity for investment firms: threat protection, vulnerability management, email and identity security and incident readiness, run as a service.",
+  keywords: ["managed cybersecurity for investment firms","managed security for RIAs","cybersecurity governance","cybersecurity governance regulated organizations","SEC cybersecurity examination","FINRA cybersecurity","HIPAA cybersecurity","continuous security monitoring","vendor risk management","incident response governance","cybersecurity compliance financial services"],
   alternates: {
     canonical: "https://centience.ai/cybersecurity",
   },
   openGraph: {
-    title: "Cybersecurity Governance That Holds Up Under Examination | Centience",
-    description: "Cybersecurity governance technically enforced at the infrastructure level — continuously monitored, documented, and audit-ready for SEC, FINRA, and HIPAA examination. Not just a policy binder.",
+    title: "Managed Cybersecurity for Investment Firms | Centience",
+    description: "Managed cybersecurity for investment firms: threat protection, vulnerability management, email and identity security and incident readiness, run as a service.",
     url: "https://centience.ai/cybersecurity",
     type: 'website',
     siteName: 'Centience',
@@ -22,14 +22,14 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Cybersecurity Governance That Holds Up Under Examination | Centience",
+        alt: "Managed Cybersecurity for Investment Firms | Centience",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Cybersecurity Governance That Holds Up Under Examination | Centience",
-    description: "Technically enforced at the infrastructure level. Continuously monitored. Audit-ready for SEC, FINRA, and HIPAA examination.",
+    title: "Managed Cybersecurity for Investment Firms | Centience",
+    description: "Managed cybersecurity for investment firms: threat protection, vulnerability management, email and identity security and incident readiness, run as a service.",
     images: ["https://centience.ai/og-image.png"],
   },
 };
@@ -39,14 +39,14 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://centience.ai/cybersecurity/#service",
-  "name": "Cybersecurity Governance",
+  "name": "Managed Cybersecurity",
   "url": "https://centience.ai/cybersecurity",
-  "description": "Centience Cybersecurity Governance — continuous cybersecurity oversight, vulnerability management, incident response, and examination-ready evidence for regulated organizations.",
+  "description": "Managed cybersecurity for investment firms: endpoint, email and identity protection, vulnerability management, incident response and security reporting.",
   "provider": { "@id": "https://centience.ai/#organization" },
   "areaServed": "Nationwide"
 };
 
-const faqSchema = buildFaqSchema(cybersecurityFaqs);
+const faqSchema = buildFaqSchema(managedSecurityFaqs);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -54,7 +54,7 @@ const breadcrumbSchema = {
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://centience.ai" },
     { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://centience.ai/governance" },
-    { "@type": "ListItem", "position": 3, "name": "Cybersecurity", "item": "https://centience.ai/cybersecurity" }
+    { "@type": "ListItem", "position": 3, "name": "Managed Cybersecurity", "item": "https://centience.ai/cybersecurity" }
   ]
 };
 

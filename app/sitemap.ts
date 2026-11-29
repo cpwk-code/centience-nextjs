@@ -24,15 +24,15 @@ function toLastMod(dateStr: string | undefined): string {
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     // Core
-    { url: 'https://centience.ai', lastModified: '2026-07-10', changeFrequency: 'weekly', priority: 1.0 },
+    { url: 'https://centience.ai', lastModified: '2026-11-29', changeFrequency: 'weekly', priority: 1.0 },
     // Platform (product)
     { url: 'https://centience.ai/platform', lastModified: '2026-07-14', changeFrequency: 'weekly', priority: 0.95 },
     { url: 'https://centience.ai/founding', lastModified: '2026-07-15', changeFrequency: 'weekly', priority: 0.8 },
     // Programs
     { url: 'https://centience.ai/governance', lastModified: '2026-07-10', changeFrequency: 'monthly', priority: 0.9 },
     { url: 'https://centience.ai/ai-governance', lastModified: '2026-07-10', changeFrequency: 'monthly', priority: 0.9 },
-    { url: 'https://centience.ai/cybersecurity', lastModified: '2026-07-10', changeFrequency: 'monthly', priority: 0.9 },
-    { url: 'https://centience.ai/infrastructure', lastModified: '2026-07-10', changeFrequency: 'monthly', priority: 0.9 },
+    { url: 'https://centience.ai/cybersecurity', lastModified: '2026-11-29', changeFrequency: 'monthly', priority: 0.9 },
+    { url: 'https://centience.ai/infrastructure', lastModified: '2026-11-29', changeFrequency: 'monthly', priority: 0.9 },
     { url: 'https://centience.ai/co-management', lastModified: '2026-07-10', changeFrequency: 'monthly', priority: 0.85 },
     { url: 'https://centience.ai/data-governance', lastModified: '2026-06-21', changeFrequency: 'monthly', priority: 0.9 },
     // Program enrollment — Governance Readiness Review (primary CTA)
@@ -73,6 +73,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: 'https://centience.ai/about', lastModified: '2026-05-01', changeFrequency: 'monthly', priority: 0.7 },
     { url: 'https://centience.ai/partners', lastModified: '2026-05-01', changeFrequency: 'monthly', priority: 0.65 },
     { url: 'https://centience.ai/contact', lastModified: '2026-05-01', changeFrequency: 'monthly', priority: 0.8 },
+    { url: 'https://centience.ai/book-review', lastModified: '2026-11-29', changeFrequency: 'monthly', priority: 0.8 },
+    { url: 'https://centience.ai/trust', lastModified: '2026-11-29', changeFrequency: 'monthly', priority: 0.7 },
     { url: 'https://centience.ai/privacy-policy', lastModified: '2026-05-01', changeFrequency: 'yearly', priority: 0.3 },
     { url: 'https://centience.ai/terms-of-service', lastModified: '2026-05-01', changeFrequency: 'yearly', priority: 0.3 },
     { url: 'https://centience.ai/sms-terms', lastModified: '2026-07-14', changeFrequency: 'yearly', priority: 0.3 },

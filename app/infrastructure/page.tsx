@@ -1,19 +1,19 @@
 import type { Metadata } from 'next';
 import { buildFaqSchema } from '@/data/industryFaqs';
-import { infrastructureFaqs } from '@/data/serviceFaqs';
+import { managedItFaqs } from '@/data/managedServiceFaqs';
 import InfrastructurePage from '@/page-components/InfrastructurePage';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Managed Infrastructure Governance | Centience",
-  description: "Own the infrastructure. Enforce the governance. 99.9% uptime. 24/7 monitoring. The foundation of continuously governed operations.",
-  keywords: ["managed infrastructure governance","infrastructure governance regulated organizations","managed IT governance","cloud governance","endpoint management","disaster recovery governance","compliance infrastructure","24/7 infrastructure monitoring"],
+  title: "Managed IT for Investment Firms & RIAs | Centience",
+  description: "Fully managed IT for investment firms: help desk, devices, Microsoft 365, cloud and backups, run to a documented standard with the evidence your CCO needs.",
+  keywords: ["managed IT for investment firms","managed IT for RIAs","IT support for financial advisors","managed infrastructure governance","infrastructure governance regulated organizations","managed IT governance","cloud governance","endpoint management","disaster recovery governance","compliance infrastructure","Microsoft 365 management"],
   alternates: {
     canonical: "https://centience.ai/infrastructure",
   },
   openGraph: {
-    title: "Managed Infrastructure Governance | Centience",
-    description: "Centience owns and operates your infrastructure — governed to your specific regulatory requirements. The technical foundation that makes every governance layer above it enforceable. 99.9% uptime. 24/7 monitoring.",
+    title: "Managed IT for Investment Firms & RIAs | Centience",
+    description: "Fully managed IT for investment firms: help desk, devices, Microsoft 365, cloud and backups, run to a documented standard with the evidence your CCO needs.",
     url: "https://centience.ai/infrastructure",
     type: 'website',
     siteName: 'Centience',
@@ -22,14 +22,14 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Managed Infrastructure Governance | Centience",
+        alt: "Managed IT for Investment Firms & RIAs | Centience",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Managed Infrastructure Governance | Centience",
-    description: "Own the infrastructure. Enforce the governance. 99.9% uptime. 24/7 monitoring. The foundation of continuously governed operations.",
+    title: "Managed IT for Investment Firms & RIAs | Centience",
+    description: "Fully managed IT for investment firms: help desk, devices, Microsoft 365, cloud and backups, run to a documented standard with the evidence your CCO needs.",
     images: ["https://centience.ai/og-image.png"],
   },
 };
@@ -39,14 +39,14 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://centience.ai/infrastructure/#service",
-  "name": "Infrastructure Governance",
+  "name": "Managed IT",
   "url": "https://centience.ai/infrastructure",
-  "description": "Centience Infrastructure Governance — managed infrastructure, 99.9% uptime, 24/7 monitoring, and the technical foundation that makes governance programs enforceable.",
+  "description": "Managed IT for investment firms: help desk, devices, Microsoft 365 and cloud, backup and recovery, run to a documented standard with evidence for the compliance program.",
   "provider": { "@id": "https://centience.ai/#organization" },
   "areaServed": "Nationwide"
 };
 
-const faqSchema = buildFaqSchema(infrastructureFaqs);
+const faqSchema = buildFaqSchema(managedItFaqs);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -54,7 +54,7 @@ const breadcrumbSchema = {
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://centience.ai" },
     { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://centience.ai/governance" },
-    { "@type": "ListItem", "position": 3, "name": "Infrastructure", "item": "https://centience.ai/infrastructure" }
+    { "@type": "ListItem", "position": 3, "name": "Managed IT", "item": "https://centience.ai/infrastructure" }
   ]
 };
 

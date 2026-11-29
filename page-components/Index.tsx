@@ -2,31 +2,28 @@
 import Layout from "@/components/Layout";
 import HeroSection from "@/components/home/HeroSection";
 import TrustBar from "@/components/home/TrustBar";
-import ProblemSection from "@/components/home/ProblemSection";
+import EngagementSection from "@/components/home/EngagementSection";
+import WhyCentienceSection from "@/components/home/WhyCentienceSection";
 import FounderQuote from "@/components/home/FounderQuote";
-import FrameworkSection from "@/components/home/FrameworkSection";
-import WhatYouGetSection from "@/components/home/WhatYouGetSection";
-import DifferentiatorSection from "@/components/home/DifferentiatorSection";
-import TechnicalFoundation from "@/components/home/TechnicalFoundation";
-import CapabilitiesSection from "@/components/home/CapabilitiesSection";
-import IndustriesSection from "@/components/home/IndustriesSection";
+import TrustTeaser from "@/components/home/TrustTeaser";
 import PlatformSection from "@/components/home/PlatformSection";
-import LeadMagnetCTA from "@/components/home/LeadMagnetCTA";
+import IndustriesSection from "@/components/home/IndustriesSection";
+import FAQSection from "@/components/FAQSection";
+import BookReviewSection from "@/components/BookReviewSection";
+import { homeFaqs } from "@/data/homeFaqs";
 
 const Index = () => (
   <Layout>
     <HeroSection />
     <TrustBar />
-    <ProblemSection />
+    <EngagementSection />
+    <WhyCentienceSection />
     <FounderQuote />
-    <FrameworkSection />
-    <WhatYouGetSection />
-    <DifferentiatorSection />
-    <TechnicalFoundation />
-    <CapabilitiesSection />
+    <TrustTeaser />
     <PlatformSection />
     <IndustriesSection />
-    <LeadMagnetCTA />
+    <FAQSection items={homeFaqs} heading="Common questions" />
+    <BookReviewSection />
   </Layout>
 );
 
