@@ -72,6 +72,7 @@ const InfrastructurePage = () => (
             <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-gold mb-3">Why firms switch</p>
             <ul className="space-y-3 text-sm opacity-90">
               {[
+                "99.9% uptime on the systems we manage",
                 "One team for IT, security and the evidence behind them",
                 "Reporting your CCO can use, not just ticket counts",
                 "A team that knows regulated firms",
