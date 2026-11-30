@@ -8,7 +8,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Brain, Eye, FileText, AlertTriangle, BarChart3, CheckCircle2, Cpu, Zap, Shield } from "lucide-react";
 
 const capabilities = [
-  { icon: Eye, title: "AI Usage Discovery", description: "See which AI tools your people use, approved or not: ChatGPT, Gemini, Claude, Microsoft Copilot, Perplexity and many others. Discovery draws on your identity provider's app approvals, sign-in activity and endpoint software inventory, for the systems you connect." },
+  { icon: Eye, title: "AI Usage Discovery", description: "See which AI tools your people use, approved or not: ChatGPT, Gemini, Claude, Grok, Microsoft Copilot, Perplexity and many others. Discovery draws on your identity provider's app approvals, sign-in activity and endpoint software inventory, for the systems you connect." },
   { icon: FileText, title: "AI Policy Development", description: "Develop AI usage policies, acceptable use guidelines, and governance frameworks tailored to your industry's regulatory requirements and your organization's specific AI deployment profile." },
   { icon: AlertTriangle, title: "AI Risk Assessment", description: "Evaluate AI-related risks including data privacy, model bias, vendor dependency, and regulatory exposure across all AI tools and platforms in your environment." },
   { icon: Zap, title: "Ongoing AI Monitoring", description: "Ongoing monitoring of AI usage in the systems you connect, so new tools, new use cases and new vendor AI features are picked up and governed as they appear, not found during an examination. Where providers offer enterprise usage and compliance data, we bring it into the same record." },
@@ -53,7 +53,7 @@ const AIGovernancePage = () => (
             Regulated organizations that govern AI effectively do not just avoid enforcement risk — they gain a measurable operational advantage. They deploy AI faster, adopt new tools with confidence, and demonstrate to regulators and clients that their AI environment is supervised. The question is not whether to govern AI. It is whether your governance program is run and checked in practice or just documented.
           </p>
           <p className="text-lg leading-relaxed opacity-70 mb-6 max-w-2xl">
-            Centience finds the AI tools in use across the systems you connect, from ChatGPT, Gemini and Claude to Copilot and many others, builds governance aligned to your regulatory requirements, and keeps monitoring as usage changes.
+            Centience finds the AI tools in use across the systems you connect, from ChatGPT, Gemini, Claude and Grok to Copilot and many others, builds governance aligned to your regulatory requirements, and keeps monitoring as usage changes.
           </p>
           <p className="text-base leading-relaxed opacity-60 mb-10 max-w-2xl italic">
             Governed AI is not a constraint on modernization. It is what makes modernization sustainable.

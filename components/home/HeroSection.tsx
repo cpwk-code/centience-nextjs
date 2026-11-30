@@ -7,7 +7,7 @@ import { ArrowRight, Server, Lock, Database, Brain } from "lucide-react";
 const paths = [
   { icon: Server, title: "Managed IT", desc: "Help desk, devices, Microsoft 365 and cloud, run to a documented standard.", href: "/infrastructure" },
   { icon: Lock, title: "Managed Cybersecurity", desc: "Threat protection, vulnerability management and incident readiness.", href: "/cybersecurity" },
-  { icon: Brain, title: "AI Governance", desc: "Approved tools, data boundaries and supervision for ChatGPT, Gemini, Claude, Copilot and more.", href: "/ai-governance" },
+  { icon: Brain, title: "AI Governance", desc: "Approved tools, data boundaries and supervision for ChatGPT, Gemini, Claude, Grok, Copilot and more.", href: "/ai-governance" },
   { icon: Database, title: "Data Governance", desc: "Access, retention and sensitive data, controlled and recorded.", href: "/data-governance" },
 ];
 
