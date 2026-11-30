@@ -193,14 +193,14 @@ const IndustryPage = () => {
   const faqItems = [
     {
       question: `What IT challenges do ${industry.title.toLowerCase()} organizations face?`,
-      answer: `${industry.title} organizations commonly face: ${industry.challenges.slice(0, 4).join(', ')}. Compuwork provides specialized IT solutions to address these challenges.`,
+      answer: `${industry.title} organizations commonly face: ${industry.challenges.slice(0, 4).join(', ')}. Centience provides specialized IT solutions to address these challenges.`,
     },
     {
       question: `What compliance frameworks do you support for ${industry.title.toLowerCase()}?`,
       answer: `We provide comprehensive support for ${industry.frameworks.join(', ')} compliance, ensuring your organization meets all regulatory requirements.`,
     },
     {
-      question: `How does Compuwork help ${industry.title.toLowerCase()} firms with cybersecurity?`,
+      question: `How does Centience help ${industry.title.toLowerCase()} firms with cybersecurity?`,
       answer: `We offer ${industry.solutions.map(s => s.title.toLowerCase()).join(', ')} tailored specifically for ${industry.title.toLowerCase()} organizations, protecting sensitive data and ensuring business continuity.`,
     },
   ];
