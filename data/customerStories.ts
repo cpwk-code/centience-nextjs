@@ -91,7 +91,7 @@ export const customerStories: CustomerStoryData[] = [
     tag: "Managed IT",
     title: "Rebuilding an environment to stand up to due diligence.",
     client: "A compliance consulting firm serving investment managers",
-    summary: "After a predecessor firm failed an investor-side cybersecurity review, an environment built to pass one.",
+    summary: "A predecessor firm failed an investor-side cybersecurity review. Our client passed it.",
     situation:
       "Investment managers vet their compliance consultants through third-party cybersecurity due diligence. A firm that previously held this kind of engagement had failed that review, so our client needed an environment that would stand up to the same scrutiny.",
     actions: [
@@ -102,7 +102,7 @@ export const customerStories: CustomerStoryData[] = [
       "Built a standard due diligence response package, so every questionnaire is answered the same way.",
     ],
     result:
-      "The firm now answers investor due diligence from a documented, controlled environment and a standard response package, instead of starting from scratch with each request.",
+      "The firm passed the same kind of cybersecurity due diligence review its predecessor had failed, and now answers each new questionnaire from a documented environment and a standard response package.",
   },
 ];
 
