@@ -172,7 +172,7 @@ const GuideDetailPage = ({ guide }: { guide: GuideData }) => {
       {/* Other guides */}
       <section className="py-16 bg-muted border-t border-border">
         <div className="container mx-auto max-w-4xl">
-          <p className="text-xs font-bold uppercase tracking-[0.25em] text-accent mb-6">More Governance Guides</p>
+          <p className="text-xs font-bold uppercase tracking-[0.25em] text-gold-ink mb-6">More Governance Guides</p>
           <div className="grid sm:grid-cols-2 gap-4">
             {otherGuides.map((g) => (
               <Link

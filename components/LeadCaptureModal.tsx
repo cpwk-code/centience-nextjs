@@ -330,7 +330,7 @@ const LeadCaptureModal = ({
             </div>
           ) : (
             <>
-              <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-accent mb-2">
+              <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-gold-ink mb-2">
                 {isGuide ? "Get Your Free Guide" : "Start Your Assessment"}
               </p>
               <h2 className="font-display font-bold text-primary text-xl mb-2">

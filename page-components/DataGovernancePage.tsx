@@ -140,7 +140,7 @@ const DataGovernancePage = () => (
         <div className="max-w-2xl mb-10">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Regulatory Reality</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Regulatory Reality</p>
           </div>
           <h2 className="text-2xl md:text-3xl font-display font-bold text-primary mb-4 leading-tight">
             Data Governance Failures Have a Price Tag
@@ -178,7 +178,7 @@ const DataGovernancePage = () => (
         <div className="max-w-2xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Capabilities</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Capabilities</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
             What Data Governance Covers
@@ -260,7 +260,7 @@ const DataGovernancePage = () => (
         <div className="max-w-2xl mb-12">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Regulatory Alignment</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Regulatory Alignment</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
             Frameworks We Align To

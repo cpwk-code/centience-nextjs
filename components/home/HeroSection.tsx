@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
+import { trackEvent } from "@/lib/analytics";
 import { ArrowRight, Server, Lock, Database, Brain } from "lucide-react";
 
 const paths = [
@@ -58,7 +59,7 @@ const HeroSection = () => (
 
           <div className="flex flex-col sm:flex-row flex-wrap gap-4 mb-6 w-full">
             <Button variant="cta" size="xl" asChild className="w-full sm:w-auto">
-              <Link href="/book-review">
+              <Link href="/book-review" onClick={() => trackEvent("review_cta_click", { placement: "hero" })}>
                 Book a 30-minute review <ArrowRight size={16} />
               </Link>
             </Button>

@@ -62,7 +62,7 @@ const AccountingCpaPage = () => (
     <section className="py-24 lg:py-32 bg-background">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Challenge</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Challenge</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">What CPA Firms Gain From Governed Technology Operations.</h2>
           <p className="text-muted-foreground leading-relaxed mb-4">Firms that govern AI adoption effectively — with documented oversight, independence risk assessment, and client data controls — can deploy AI tools across tax and audit workflows with confidence. They move faster, serve clients better, and demonstrate professional responsibility at the technical level.</p>
           <p className="text-muted-foreground leading-relaxed">The rapid adoption of AI tools for tax preparation, audit procedures, and financial analysis has introduced a new layer of governance complexity — one that most firms are managing informally, if at all. Centience closes that gap.</p>
@@ -81,7 +81,7 @@ const AccountingCpaPage = () => (
     <section className="py-24 lg:py-32 bg-muted">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Technical Capabilities</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Technical Capabilities</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">What Centience Manages Inside Accounting and CPA Firms</h2>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

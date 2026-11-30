@@ -101,7 +101,7 @@ const CapabilitiesSection = () => (
       <div className="max-w-2xl mb-16">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Programs</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Programs</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
           Four Integrated Governance Programs. One Accountable Firm.
@@ -144,7 +144,7 @@ const CapabilitiesSection = () => (
       <div className="max-w-2xl mb-16">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">How the Program Works</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">How the Program Works</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
           Baseline → Build → Operate → Evidence → Report → Improve

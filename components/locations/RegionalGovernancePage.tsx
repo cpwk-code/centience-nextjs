@@ -104,7 +104,7 @@ const RegionalGovernancePage = ({ region }: { region: Region }) => {
             <div className="max-w-3xl">
               <div className="flex items-center gap-3 mb-4">
                 <div className="gold-line" />
-                <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">{region.hookEyebrow}</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">{region.hookEyebrow}</p>
               </div>
               <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-6 leading-tight">
                 {region.hookHeading}

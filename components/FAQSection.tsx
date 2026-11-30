@@ -23,7 +23,7 @@ const FAQSection = ({ items, eyebrow = "FAQ", heading = "Frequently Asked Questi
         <div className="mb-12">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">{eyebrow}</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">{eyebrow}</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary leading-tight">
             {heading}

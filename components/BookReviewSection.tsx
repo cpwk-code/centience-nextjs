@@ -1,6 +1,8 @@
+"use client";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { trackEvent } from "@/lib/analytics";
 
 export type ReviewIntent = "managed-it" | "security" | "co-managed" | "governance" | "ai" | "platform" | "partner";
 
@@ -25,7 +27,7 @@ const BookReviewSection = ({
       <h2 className="text-3xl md:text-4xl font-display font-bold mb-5 leading-tight">{heading}</h2>
       <p className="text-lg opacity-70 mb-10">{text}</p>
       <Button variant="cta" size="xl" asChild>
-        <Link href={bookReviewHref(intent)}>
+        <Link href={bookReviewHref(intent)} onClick={() => trackEvent("review_cta_click", { placement: "closing", intent })}>
           Book a 30-minute review <ArrowRight size={16} />
         </Link>
       </Button>

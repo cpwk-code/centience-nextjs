@@ -153,7 +153,7 @@ const FinancialServicesPage = () => (
         <div className="max-w-3xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Regulatory Reality</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Regulatory Reality</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
             What Governed Financial Services Operations Actually Looks Like.
@@ -191,7 +191,7 @@ const FinancialServicesPage = () => (
         <div className="max-w-3xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Technical Capabilities</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Technical Capabilities</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
             What Centience Manages Inside Financial Services Firms

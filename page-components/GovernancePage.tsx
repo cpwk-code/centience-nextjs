@@ -146,7 +146,7 @@ const GovernancePage = () => (
         <div className="max-w-2xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Program</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Program</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">Four control areas. One program.</h2>
           <p className="text-muted-foreground leading-relaxed">The program covers four areas that depend on each other. Each is tracked in the same place, with the same evidence standard, whichever engagement model you choose.</p>
@@ -182,7 +182,7 @@ const GovernancePage = () => (
         <div className="max-w-2xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">How We Start</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">How We Start</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">Baseline → Build → Operate → Evidence → Report → Improve</h2>
           <p className="text-muted-foreground leading-relaxed mb-4">The program follows a structured operating rhythm that starts with a scoped baseline and runs from there.</p>

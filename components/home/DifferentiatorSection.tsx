@@ -66,7 +66,7 @@ const DifferentiatorSection = () => (
       <div className="max-w-2xl mb-16">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Why Centience</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Why Centience</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
           Not a Report. Not a Managed Service. A Governance Operation.
@@ -116,7 +116,7 @@ const DifferentiatorSection = () => (
       <div className="max-w-3xl">
         <div className="flex items-center gap-3 mb-8">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">In Practice</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">In Practice</p>
         </div>
         <div className="space-y-4">
           {outcomes.map((o, i) => (

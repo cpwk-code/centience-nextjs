@@ -90,7 +90,7 @@ const CybersecurityPage = () => (
           <div className="max-w-3xl mb-12">
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What we run</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What we run</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
               Security operations, not just a policy binder.
@@ -126,7 +126,7 @@ const CybersecurityPage = () => (
           <div className="max-w-3xl mb-10">
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Built for your obligations</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Built for your obligations</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
               Security work mapped to the rules you answer to.

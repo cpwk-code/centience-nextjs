@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import AnimatedSection from "@/components/AnimatedSection";
 import { bookReviewHref, type ReviewIntent } from "@/components/BookReviewSection";
+import { trackEvent } from "@/lib/analytics";
 
 const models: {
   name: string;
@@ -85,7 +86,7 @@ const EngagementSection = () => (
               <p className="text-sm text-foreground leading-relaxed mb-6">{m.youKeep}</p>
               <div className="mt-auto flex flex-wrap items-center gap-4">
                 <Button variant="cta" size="sm" asChild>
-                  <Link href={bookReviewHref(m.intent)}>Book a 30-minute review</Link>
+                  <Link href={bookReviewHref(m.intent)} onClick={() => trackEvent("review_cta_click", { placement: "engagement", intent: m.intent })}>Book a 30-minute review</Link>
                 </Button>
                 <Link href={m.href} className="text-sm font-semibold text-gold-ink hover:underline underline-offset-2 inline-flex items-center gap-1">
                   Learn more <ArrowRight size={14} />

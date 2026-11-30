@@ -203,7 +203,7 @@ const ContactPage = () => {
       {/* What Happens Next */}
       <section className="py-16 lg:py-20 bg-muted">
         <div className="container mx-auto max-w-3xl">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What Happens Next</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What Happens Next</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">No Pressure. No Obligation. A Straight Conversation.</h2>
           <p className="text-muted-foreground leading-relaxed mb-4">When you contact Centience, you will hear back within one business day. We will ask a few questions about your organization, your regulatory environment, and what is prompting the conversation. Then we will tell you honestly which engagement model fits, if any, and what a scoped review of your systems would cover.</p>
           <p className="text-muted-foreground leading-relaxed mb-8">Prefer to start on your own? The free Governance Score is a self-reported questionnaire that helps you decide where to look first.</p>
@@ -216,7 +216,7 @@ const ContactPage = () => {
       {/* Main Content */}
       <section className="py-20 bg-background">
         <div className="container mx-auto">
-          <div className="grid lg:grid-cols-5 gap-12 lg:gap-16">
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16">
 
             {/* Form */}
             <motion.div
@@ -224,7 +224,7 @@ const ContactPage = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="lg:col-span-3"
+              className="lg:col-span-3 min-w-0"
             >
               <div className="card-premium p-8 lg:p-10">
                 <h2 className="text-2xl lg:text-3xl font-display font-bold text-primary mb-2">Get in Touch</h2>
@@ -400,7 +400,7 @@ const ContactPage = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="lg:col-span-2 space-y-6"
+              className="lg:col-span-2 space-y-6 min-w-0"
             >
               <div>
                 <h3 className="text-xl font-display font-bold text-primary mb-4 flex items-center gap-2">

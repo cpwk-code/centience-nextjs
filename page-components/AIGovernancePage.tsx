@@ -80,7 +80,7 @@ const AIGovernancePage = () => (
           <div>
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What Governed AI Enables</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What Governed AI Enables</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
               AI Adoption Is a Competitive Advantage — When Governance Keeps Pace.
@@ -108,7 +108,7 @@ const AIGovernancePage = () => (
       <div className="container mx-auto max-w-3xl">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What Regulators Now Require</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What Regulators Now Require</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
           AI Is Now an Examination Priority. The Governance Gap Has a Price Tag.
@@ -128,7 +128,7 @@ const AIGovernancePage = () => (
         <div className="max-w-2xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The AI Governance Program</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The AI Governance Program</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">What Centience Delivers</h2>
         </div>
@@ -153,7 +153,7 @@ const AIGovernancePage = () => (
           <div>
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Standards Alignment</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Standards Alignment</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">Aligned With Leading AI Governance Standards</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">

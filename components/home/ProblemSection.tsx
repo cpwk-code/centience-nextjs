@@ -31,7 +31,7 @@ const ProblemSection = () => (
       <div className="max-w-3xl mb-20">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Technology Governance Gap</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Technology Governance Gap</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
           One Integrated Governance Program. Four Layers. Continuously Operated.
@@ -48,7 +48,7 @@ const ProblemSection = () => (
       <div className="max-w-2xl mb-16">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Opportunity</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Opportunity</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
           AI Is Reshaping How Regulated Organizations Operate. Governance Is What Makes It Stick.
@@ -82,7 +82,7 @@ const ProblemSection = () => (
         <div className="max-w-3xl mb-6">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Governance Gap Has a Price Tag</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Governance Gap Has a Price Tag</p>
           </div>
           <p className="text-muted-foreground leading-relaxed">
             SEC, FINRA, and HIPAA enforcement is accelerating — and regulators are now using AI to surface governance gaps faster than manual examination ever could.

@@ -139,7 +139,7 @@ const AboutPage = () => (
       <div className="container mx-auto max-w-3xl">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">How We Got Here</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">How We Got Here</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-8 leading-tight">
           We Didn't Plan to Build a Governance Firm. Our Clients Made It Necessary.
@@ -196,7 +196,7 @@ const AboutPage = () => (
         <div className="max-w-3xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Our Approach</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Our Approach</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
             Governance Without Technical Control Is Just a Policy Document.
@@ -253,7 +253,7 @@ const AboutPage = () => (
       <div className="container mx-auto">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Leadership</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Leadership</p>
         </div>
         <div className="grid lg:grid-cols-3 gap-12 items-start">
           <div className="lg:col-span-1">
@@ -339,7 +339,7 @@ const AboutPage = () => (
       <div className="container mx-auto max-w-3xl">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Our Journey</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Our Journey</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-12 leading-tight">
           Two Decades of Building Inside Regulated Organizations
@@ -397,7 +397,7 @@ const AboutPage = () => (
         <div className="max-w-2xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Core Values</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Core Values</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
             The Principles Behind Every Engagement
@@ -430,7 +430,7 @@ const AboutPage = () => (
         <div className="max-w-2xl mb-12">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Locations</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Locations</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
             New York Metro · South Florida · Nationwide
