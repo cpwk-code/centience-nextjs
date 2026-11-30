@@ -1,6 +1,7 @@
 "use client";
 import Layout from "@/components/Layout";
 import FAQSection from "@/components/FAQSection";
+import CustomerStory from "@/components/CustomerStory";
 import { aiGovernanceFaqs } from "@/data/serviceFaqs";
 import { Button } from "@/components/ui/button";
 import Link from 'next/link';
@@ -178,6 +179,8 @@ const AIGovernancePage = () => (
         </div>
       </div>
     </section>
+
+    <CustomerStory ids={["ai-supervision"]} className="bg-background border-b border-border" />
 
     <FAQSection items={aiGovernanceFaqs} heading="AI Governance — FAQ" />
 

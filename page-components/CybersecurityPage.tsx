@@ -1,6 +1,7 @@
 "use client";
 import Layout from "@/components/Layout";
 import FAQSection from "@/components/FAQSection";
+import CustomerStory from "@/components/CustomerStory";
 import AnimatedSection from "@/components/AnimatedSection";
 import BookReviewSection, { bookReviewHref } from "@/components/BookReviewSection";
 import { managedSecurityFaqs } from "@/data/managedServiceFaqs";
@@ -149,6 +150,12 @@ const CybersecurityPage = () => (
         </div>
       </div>
     </section>
+
+    <CustomerStory
+      ids={["phishing-blocked", "tabletop-exercise"]}
+      heading="Security work, seen from the client side."
+      className="bg-background border-b border-border"
+    />
 
     <FAQSection items={managedSecurityFaqs} heading="Managed cybersecurity: common questions" />
 

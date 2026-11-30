@@ -1,6 +1,7 @@
 "use client";
 import Layout from "@/components/Layout";
 import FAQSection from "@/components/FAQSection";
+import CustomerStory from "@/components/CustomerStory";
 import AnimatedSection from "@/components/AnimatedSection";
 import BookReviewSection, { bookReviewHref } from "@/components/BookReviewSection";
 import { managedItFaqs } from "@/data/managedServiceFaqs";
@@ -193,6 +194,8 @@ const InfrastructurePage = () => (
         </ol>
       </div>
     </section>
+
+    <CustomerStory ids={["due-diligence-rebuild"]} className="bg-muted" />
 
     <FAQSection items={managedItFaqs} heading="Managed IT: common questions" />
 

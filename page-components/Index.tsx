@@ -4,7 +4,7 @@ import HeroSection from "@/components/home/HeroSection";
 import TrustBar from "@/components/home/TrustBar";
 import EngagementSection from "@/components/home/EngagementSection";
 import WhyCentienceSection from "@/components/home/WhyCentienceSection";
-import CustomerStory from "@/components/CustomerStory";
+import CustomerStories from "@/components/CustomerStories";
 import FounderQuote from "@/components/home/FounderQuote";
 import TrustTeaser from "@/components/home/TrustTeaser";
 import PlatformSection from "@/components/home/PlatformSection";
@@ -19,7 +19,7 @@ const Index = () => (
     <TrustBar />
     <EngagementSection />
     <WhyCentienceSection />
-    <CustomerStory />
+    <CustomerStories />
     <FounderQuote />
     <TrustTeaser />
     <PlatformSection />

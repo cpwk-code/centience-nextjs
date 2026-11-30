@@ -1,6 +1,7 @@
 "use client";
 import Layout from "@/components/Layout";
 import FAQSection from "@/components/FAQSection";
+import CustomerStory from "@/components/CustomerStory";
 import { governanceFaqs } from "@/data/serviceFaqs";
 import { Button } from "@/components/ui/button";
 import Link from 'next/link';
@@ -201,6 +202,8 @@ const GovernancePage = () => (
         </div>
       </div>
     </section>
+
+    <CustomerStory ids={["audit-evidence"]} className="bg-muted" />
 
     <FAQSection items={governanceFaqs} heading="Technology Governance — FAQ" />
 

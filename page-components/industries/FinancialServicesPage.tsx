@@ -147,7 +147,7 @@ const FinancialServicesPage = () => (
 
     <EngagementSection />
     <WhyCentienceSection />
-    <CustomerStory />
+    <CustomerStory ids={["audit-evidence"]} />
 
     {/* Regulatory Reality */}
     <section className="py-24 lg:py-32 bg-background">
