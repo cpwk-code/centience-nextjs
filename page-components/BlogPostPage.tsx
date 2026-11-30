@@ -194,13 +194,13 @@ const BlogPostPage = ({ slug: slugProp }: { slug?: string } = {}) => {
                 sizes="(max-width: 896px) 100vw, 896px"
                 src={getSrc(post.image)}
                 alt={post.slug === 'top-6-managed-it-providers-west-palm-beach-financial-services'
-                  ? 'an image showing Compuwork IT specialists providing managed IT services for financial firms in West Palm Beach, ensuring audit-ready compliance and cybersecurity.'
+                  ? 'an image showing Centience IT specialists providing managed IT services for financial firms in West Palm Beach, ensuring audit-ready compliance and cybersecurity.'
                   : post.slug === 'top-managed-it-firms-in-west-palm-beach-for-wealth-management-firms' 
-                  ? 'Top Managed IT Firms in West Palm Beach for Wealth Management Firms - Skyline view of West Palm Beach with Compuwork logo.'
+                  ? 'Top Managed IT Firms in West Palm Beach for Wealth Management Firms - Skyline view of West Palm Beach with Centience logo.'
                    : post.slug === 'managed-it-services-in-boca-raton-for-hedge-funds'
                    ? 'Top 5 Managed IT Providers in Boca Raton for Hedge Funds – Professional financial analysis and technology support for Florida investment firms.'
                   : post.slug === 'disaster-recovery-financial-firms'
-                  ? 'Compuwork guide on disaster recovery for financial firms, featuring icons for cloud security and data protection over a server room background.'
+                  ? 'Centience guide on disaster recovery for financial firms, featuring icons for cloud security and data protection over a server room background.'
                    : post.slug === 'it-compliance-services-florida'
                    ? 'a professional working in one of the best Managed IT Services in USA explaining about IT compliance Services in Florida'
                    : post.slug === 'top-5-cybersecurity-companies-in-florida'
@@ -274,8 +274,8 @@ const BlogPostPage = ({ slug: slugProp }: { slug?: string } = {}) => {
                     dataRows.forEach((row: string, index: number) => {
                       const cells = row.split('|').filter((cell: string) => cell.trim()).map((cell: string) => cell.trim());
                       const bgClass = index % 2 === 0 ? 'bg-card' : 'bg-muted/30';
-                      const isCompuwork = cells[0]?.toLowerCase().includes('compuwork');
-                      const rowClass = isCompuwork ? 'bg-gold/10 font-medium' : bgClass;
+                      const isCentience = cells[0]?.toLowerCase().includes('centience');
+                      const rowClass = isCentience ? 'bg-gold/10 font-medium' : bgClass;
                       tableHtml += `<tr class="${rowClass}">`;
                       cells.forEach((cell: string, cellIndex: number) => {
                         const cellClass = cellIndex === 0 ? 'font-medium text-foreground' : 'text-muted-foreground';

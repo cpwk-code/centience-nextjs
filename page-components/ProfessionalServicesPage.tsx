@@ -246,8 +246,8 @@ const ProfessionalServicesPage = () => {
         ]}
         contactInfo={{
           phone: "(877) 945-7177",
-          email: "info@compuwork.ai",
-          website: "https://compuwork.ai/industries/professional-services",
+          email: "hello@centience.ai",
+          website: "https://centience.ai/industries/professional-services",
         }}
       />
       <Header />
