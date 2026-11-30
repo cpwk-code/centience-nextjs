@@ -26,7 +26,7 @@ const LeadMagnetCTA = () => (
         Know Where You Stand Before Regulators Ask.
       </h2>
       <p className="text-lg opacity-60 leading-relaxed mb-8 max-w-2xl mx-auto">
-        The free Governance Score evaluates your technology governance posture across infrastructure, cybersecurity, AI usage, and compliance readiness — then delivers an instant 0–100 score, a peer benchmark, and a prioritized gap map — free, with no commitment.
+        The free Governance Score evaluates your technology governance posture across infrastructure, cybersecurity, AI usage, and compliance readiness — then delivers a 0–100 score based on your answers and a prioritized list of areas to review — free, with no commitment.
       </p>
 
       <div className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm opacity-50 mb-12">

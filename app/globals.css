@@ -49,6 +49,8 @@
     --gold: 45 80% 55%;
     --gold-light: 43 96% 58%;
     --gold-dark: 35 90% 42%;
+    /* Small gold text on light backgrounds; about 6.5:1 on white. */
+    --gold-ink: 38 78% 28%;
     --gold-muted: 45 40% 75%;
     --warm-white: 45 30% 96%;
     --slate: 220 10% 46%;

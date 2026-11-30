@@ -1,15 +1,13 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import { ArrowRight, Server, Lock, Database, Brain, Shield, Users } from "lucide-react";
+import { ArrowRight, Server, Lock, Database, Brain } from "lucide-react";
 
 const paths = [
   { icon: Server, title: "Managed IT", desc: "Help desk, devices, Microsoft 365 and cloud, run to a documented standard.", href: "/infrastructure" },
   { icon: Lock, title: "Managed Cybersecurity", desc: "Threat protection, vulnerability management and incident readiness.", href: "/cybersecurity" },
-  { icon: Brain, title: "AI Governance", desc: "Approved tools, data boundaries and supervision for AI at work.", href: "/ai-governance" },
+  { icon: Brain, title: "AI Governance", desc: "Approved tools, data boundaries and supervision for ChatGPT, Gemini, Claude, Copilot and more.", href: "/ai-governance" },
   { icon: Database, title: "Data Governance", desc: "Access, retention and sensitive data, controlled and recorded.", href: "/data-governance" },
-  { icon: Shield, title: "Governance & Controls", desc: "One program that turns all of it into evidence.", href: "/governance", program: true },
-  { icon: Users, title: "Co-Managed", desc: "Keep your IT provider. We add security, governance and evidence.", href: "/co-management" },
 ];
 
 const stats = [
@@ -84,8 +82,8 @@ const HeroSection = () => (
               </div>
             ))}
           </div>
-          <p className="text-xs text-warm-white/50 mt-4 leading-relaxed">
-            Through our OfficeSafe and Compuwork heritage, serving regulated firms since 2005.
+          <p className="text-xs text-warm-white/60 mt-4 leading-relaxed">
+            Our team has served regulated firms since 2005.
           </p>
         </motion.div>
 
@@ -100,17 +98,11 @@ const HeroSection = () => (
               <Link
                 key={item.title}
                 href={item.href}
-                className={`rounded-xl border bg-primary/30 backdrop-blur-sm p-6 lg:p-7 hover:bg-primary/40 transition-colors duration-300 block ${
-                  item.program ? "border-gold/60 hover:border-gold" : "border-border/10 hover:border-gold/30"
-                }`}
+                className="rounded-xl border border-border/10 bg-primary/30 backdrop-blur-sm p-6 lg:p-8 hover:border-gold/30 hover:bg-primary/40 transition-colors duration-300 block"
               >
-                {item.program ? (
-                  <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-gold mb-3">The program</p>
-                ) : (
-                  <item.icon size={22} className="text-gold mb-3" />
-                )}
-                <h3 className="font-display font-bold text-base mb-2">{item.title}</h3>
-                <p className="text-sm opacity-70 leading-relaxed">{item.desc}</p>
+                <item.icon size={24} className="text-gold mb-4" />
+                <h3 className="font-display font-bold text-lg mb-2">{item.title}</h3>
+                <p className="text-sm opacity-75 leading-relaxed">{item.desc}</p>
               </Link>
             ))}
           </div>

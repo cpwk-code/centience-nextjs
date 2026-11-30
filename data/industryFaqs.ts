@@ -73,7 +73,7 @@ export const lawFirmsFaqs: FaqItem[] = [
   {
     question: "How long does a law firm governance assessment take?",
     answer:
-      "Centience governance assessments complete in minutes. You get a 0–100 score across security, confidentiality, records, and AI governance, a peer benchmark, and a prioritized roadmap — with no commitment required.",
+      "Centience governance assessments complete in minutes. You get a 0–100 score across security, confidentiality, records, and AI governance, and a prioritized roadmap — with no commitment required.",
   },
 ];
 

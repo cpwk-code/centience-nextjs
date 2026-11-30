@@ -173,7 +173,7 @@ const InsightsArticlesPage = () => {
             Ready to build your governance program?
           </h2>
           <p className="text-muted-foreground mb-8">
-            Start with an AI Governance Assessment. Results instantly.
+            Start with a 30-minute review, or take the self-reported Governance Score.
           </p>
           <Button variant="cta" size="lg" asChild>
             <Link href="/assessments/governance-score">

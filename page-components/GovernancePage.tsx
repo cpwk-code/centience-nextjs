@@ -12,7 +12,7 @@ const services = [
     icon: Server,
     title: "Managed Infrastructure",
     href: "/infrastructure",
-    description: "What it enables: Operational continuity, resilient systems, and the technical foundation that makes every governance layer above it enforceable. You cannot govern what you do not control.",
+    description: "What it enables: Operational continuity, resilient systems, and the technical foundation every other control depends on.",
     items: [
       "Managed infrastructure platform — computers, networks, cloud, endpoints",
       "Infrastructure monitoring and resilience aligned to your regulatory requirements",
@@ -66,8 +66,8 @@ const lifecycle = [
     icon: Search,
     number: "01",
     label: "BASELINE",
-    title: "Free Governance Score",
-    description: "We assess your current posture across infrastructure, cybersecurity, AI usage, vendor risk, and compliance readiness. You receive a prioritized gap map and a clear picture of where you stand before the program begins.",
+    title: "Scoped baseline review",
+    description: "We agree the systems and controls in scope, connect them with the access you authorize, and map where you stand: what is in place, what is missing and what has not yet been checked. (The public Governance Score is a separate, self-reported questionnaire.)",
   },
   {
     icon: Layers,
@@ -80,15 +80,15 @@ const lifecycle = [
     icon: Cog,
     number: "03",
     label: "OPERATE",
-    title: "Continuous Operation",
-    description: "The program runs continuously. Infrastructure is managed, controls are enforced, AI tools are monitored, vendors are assessed, and support is provided — as an ongoing function, not a project.",
+    title: "Ongoing Operation",
+    description: "The program runs on an agreed cadence. Controls are checked, gaps are assigned and fixed by the owner named in your scope, AI tools and vendors are reviewed, and every fix is re-checked. In fully managed engagements, Centience also runs the systems themselves.",
   },
   {
     icon: FileCheck,
     number: "04",
     label: "EVIDENCE",
-    title: "Real-Time Evidence Assembly",
-    description: "Audit evidence is assembled continuously — logs, access reviews, policy attestations, AI oversight records, and vendor assessments. Nothing is reconstructed before an exam.",
+    title: "Evidence Kept Current",
+    description: "Evidence is collected as the work happens: access reviews, policy attestations, AI oversight records, vendor assessments and fix verification. It is ready when your CCO or an examiner asks, not rebuilt the week before.",
   },
   {
     icon: BarChart3,
@@ -115,20 +115,20 @@ const GovernancePage = () => (
         <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="max-w-3xl">
           <div className="flex items-center gap-3 mb-6">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">The Centience Governance Program</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Governance &amp; Controls program</p>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-[3.25rem] font-display font-extrabold leading-[1.1] mb-6">
-            GRC Without Technical Enforcement{" "}
-            <span className="text-gradient-gold">Is Just Documentation.</span>
+            One program that turns your technology into{" "}
+            <span className="text-gradient-gold">evidence your CCO can use.</span>
           </h1>
           <p className="text-lg leading-relaxed opacity-70 mb-4 max-w-2xl">
-            Governance, risk, and compliance programs that exist only in documentation do not protect organizations. They protect the documentation. Centience builds governance programs whose controls are run, checked, and documented across your infrastructure, cybersecurity, data, and AI environment — and operates them continuously.
+            The Governance &amp; Controls program covers your infrastructure, cybersecurity, data and AI controls: what is checked, who owns each gap, what was fixed and what proves it. It is included in every Centience engagement, and available on its own when your IT team or provider runs the systems.
           </p>
           <p className="text-lg leading-relaxed opacity-70 mb-10 max-w-2xl">
-            Every layer works together. Every control is run, checked, and documented. Every piece of audit evidence is assembled in real time — not reconstructed before an exam.
+            What Centience operates depends on the model you choose. In fully managed engagements we run the IT and security controls. In co-managed and governance-only engagements we check the controls your team or provider runs, track corrective work and keep the evidence.
           </p>
           <Button variant="cta" size="xl" asChild>
-            <Link href="/assessments/governance-score">Get Your Free Assessment <ArrowRight size={16} /></Link>
+            <Link href="/book-review?intent=governance">Book a 30-minute review <ArrowRight size={16} /></Link>
           </Button>
           <p className="text-sm opacity-50 mt-5">
             Or call us directly:{" "}
@@ -148,8 +148,8 @@ const GovernancePage = () => (
             <div className="gold-line" />
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Program</p>
           </div>
-          <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">Four Integrated Governance Programs. One Accountable Firm.</h2>
-          <p className="text-muted-foreground leading-relaxed">Technology governance at Centience is structured as a four-layer stack. Each layer is managed as part of a single ongoing program — not separate engagements delivered by separate vendors.</p>
+          <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">Four control areas. One program.</h2>
+          <p className="text-muted-foreground leading-relaxed">The program covers four areas that depend on each other. Each is tracked in the same place, with the same evidence standard, whichever engagement model you choose.</p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -185,8 +185,8 @@ const GovernancePage = () => (
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">How We Start</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">Baseline → Build → Operate → Evidence → Report → Improve</h2>
-          <p className="text-muted-foreground leading-relaxed mb-4">The Centience Governance Program follows a structured operating rhythm. Most firms stop at an assessment. Centience starts there and runs the program continuously from that point forward.</p>
-          <p className="text-muted-foreground leading-relaxed font-medium">This is where most firms stop — at the assessment. This is where Centience starts.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">The program follows a structured operating rhythm that starts with a scoped baseline and runs from there.</p>
+          <p className="text-muted-foreground leading-relaxed font-medium">Most firms stop at an assessment. This is where the program starts.</p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -262,16 +262,19 @@ const GovernancePage = () => (
     {/* CTA */}
     <section className="section-navy py-20 lg:py-28">
       <div className="container mx-auto text-center max-w-2xl">
-        <h2 className="text-3xl md:text-4xl font-display font-bold mb-5">The Program Starts With a Free Governance Score.</h2>
-        <p className="text-lg opacity-70 mb-6">The Free Governance Score evaluates your posture across infrastructure, cybersecurity, AI, and compliance — then delivers a prioritized gap map and program enrollment recommendation instantly.</p>
+        <h2 className="text-3xl md:text-4xl font-display font-bold mb-5">Start with a 30-minute review.</h2>
+        <p className="text-lg opacity-70 mb-6">Talk through your IT, security and AI controls and which engagement model fits. No system access is needed for the first call. Prefer to start on your own? The free Governance Score questionnaire gives a self-reported starting point.</p>
         <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm opacity-50 mb-10">
-          <span>✓ Free — no cost, no commitment</span>
-          <span>✓ Results instantly</span>
-          <span>✓ Documented track record of successful outcomes</span>
+          <span>✓ Free, no commitment</span>
+          <span>✓ No system access needed</span>
+          <span>✓ A clear next step</span>
         </div>
         <Button variant="cta" size="xl" asChild>
-          <Link href="/assessments/governance-score">Get Your Free Governance Score <ArrowRight size={16} /></Link>
+          <Link href="/book-review?intent=governance">Book a 30-minute review <ArrowRight size={16} /></Link>
         </Button>
+        <p className="text-sm mt-4">
+          <Link href="/assessments/governance-score" className="text-gold hover:text-gold/80 font-semibold">Or take the self-reported Governance Score</Link>
+        </p>
         <p className="text-sm opacity-50 mt-5">
           Or call us directly:{" "}
           <a href="tel:+18779457177" className="text-gold hover:text-gold/80 transition-colors font-semibold">

@@ -3,15 +3,15 @@ import CoManagementPage from '@/page-components/CoManagementPage';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Governance Support for Existing Teams | Centience",
-  description: "The Centience Governance Program works alongside whoever you already have in place. One accountable operator. No displacement required.",
+  title: "Co-Managed IT Security & Governance for RIAs | Centience",
+  description: "Keep your IT provider. Centience adds security operations, AI and data governance and the evidence your CCO needs, with responsibilities written into the scope.",
   keywords: ["governance support existing team","technology governance operator","vCISO governance support","CISO governance program","regulated technology governance","AI governance program","governance layer","governance accountability"],
   alternates: {
     canonical: "https://centience.ai/co-management",
   },
   openGraph: {
-    title: "Governance Support for Existing Teams | Centience",
-    description: "The Centience Governance Program works with your existing IT team, vCISO, compliance counsel, and cybersecurity providers. One accountable governance operator. No displacement.",
+    title: "Co-Managed IT Security & Governance for RIAs | Centience",
+    description: "Keep your IT provider. Centience adds security operations, AI and data governance and the evidence your CCO needs, with responsibilities written into the scope.",
     url: "https://centience.ai/co-management",
     type: 'website',
     siteName: 'Centience',
@@ -20,14 +20,14 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Governance Support for Existing Teams | Centience",
+        alt: "Co-Managed IT Security & Governance for RIAs | Centience",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Governance Support for Existing Teams | Centience",
-    description: "The Centience Governance Program works alongside whoever you already have in place. One accountable operator. No displacement required.",
+    title: "Co-Managed IT Security & Governance for RIAs | Centience",
+    description: "Keep your IT provider. Centience adds security operations, AI and data governance and the evidence your CCO needs, with responsibilities written into the scope.",
     images: ["https://centience.ai/og-image.png"],
   },
 };
@@ -37,9 +37,9 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://centience.ai/co-management/#service",
-  "name": "Governance Support for Existing Teams",
+  "name": "Co-Managed IT Security & Governance",
   "url": "https://centience.ai/co-management",
-  "description": "The Centience Governance Program works alongside your existing IT team, vCISO, compliance counsel, and cybersecurity providers. One accountable governance operator. No displacement required.",
+  "description": "Keep your IT provider. Centience adds security operations, AI and data governance and the evidence your CCO needs, with responsibilities written into the scope.",
   "provider": { "@id": "https://centience.ai/#organization" },
   "areaServed": "Nationwide"
 };
@@ -50,7 +50,7 @@ const breadcrumbSchema = {
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://centience.ai" },
     { "@type": "ListItem", "position": 2, "name": "The Program", "item": "https://centience.ai/governance" },
-    { "@type": "ListItem", "position": 3, "name": "Works With Your Team", "item": "https://centience.ai/co-management" }
+    { "@type": "ListItem", "position": 3, "name": "Co-Managed", "item": "https://centience.ai/co-management" }
   ]
 };
 

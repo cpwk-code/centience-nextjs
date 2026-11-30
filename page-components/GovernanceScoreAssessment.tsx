@@ -11,7 +11,6 @@ import type { LeadFormData } from "@/components/LeadCaptureModal";
 import {
   computeScore,
   routeTier,
-  getBenchmark,
   DOMAIN_LABELS,
   type ScoreQuestion,
   type ScoreAnswers,
@@ -66,7 +65,6 @@ const GovernanceScoreAssessment = ({ headline, subCopy, questions, industrySlug,
   const allAnswered = answers.every((a) => a !== null);
   const result = computeScore(questions, answers);
   const routing = routeTier({ overall: result.overall, criticalGapCount: result.criticalGapCount, firmSize });
-  const benchmark = getBenchmark(industrySlug);
   const style = bandStyles[result.band];
 
   const handleStartAssessment = async () => {
@@ -157,7 +155,7 @@ const GovernanceScoreAssessment = ({ headline, subCopy, questions, industrySlug,
         <div className="container mx-auto max-w-3xl text-center">
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-display font-extrabold mb-6">{headline}</h1>
           <p className="text-lg opacity-70 leading-relaxed mb-6">{subCopy}</p>
-          <p className="text-sm opacity-50 mb-4">Takes under 5 minutes · Instant 0–100 score with peer benchmark</p>
+          <p className="text-sm opacity-50 mb-4">Takes under 5 minutes · A 0–100 score based on your answers</p>
           <p className="text-sm opacity-50">
             Prefer to discuss? Call{" "}
             <a href="tel:+18779457177" className="text-gold font-semibold hover:text-gold/80 transition-colors">(877) 945-7177</a>
@@ -172,7 +170,7 @@ const GovernanceScoreAssessment = ({ headline, subCopy, questions, industrySlug,
               <h2 className="text-2xl font-display font-bold text-primary mb-4">Ready to get your Governance Score?</h2>
               <p className="text-muted-foreground mb-8">
                 Enter your details to begin this {questions.length}-question assessment and receive your personalized
-                0–100 score, per-domain breakdown, and peer benchmark.
+                0–100 score and per-domain breakdown, based on your answers.
               </p>
               <Button variant="cta" size="xl" onClick={handleStartAssessment}>
                 Start My Assessment <ArrowRight size={16} />
@@ -189,8 +187,7 @@ const GovernanceScoreAssessment = ({ headline, subCopy, questions, industrySlug,
                 <p className={`text-center text-6xl font-display font-extrabold mb-2 ${style.color}`}>{result.overall}</p>
                 <p className={`text-center text-lg font-semibold mb-2 ${style.color}`}>{result.bandLabel}</p>
                 <p className="text-center text-sm text-muted-foreground">
-                  Peer average for your industry: <strong>{benchmark.overall}</strong>{" "}
-                  {result.overall >= benchmark.overall ? "· you're above peers" : "· you're below peers"}
+                  Based on your answers. This is a self-reported starting point, not a technical review of your systems.
                 </p>
               </div>
 
@@ -204,9 +201,6 @@ const GovernanceScoreAssessment = ({ headline, subCopy, questions, industrySlug,
                         <span className="text-foreground font-medium">{d.label}</span>
                         <span className="text-muted-foreground">
                           {d.score}
-                          {benchmark.domains[d.domain] !== undefined && (
-                            <span className="opacity-60"> · peer {benchmark.domains[d.domain]}</span>
-                          )}
                         </span>
                       </div>
                       <div className="h-2 bg-muted rounded-full overflow-hidden">
@@ -278,8 +272,8 @@ const GovernanceScoreAssessment = ({ headline, subCopy, questions, industrySlug,
                 >
                   Retake Assessment
                 </Button>
-                <p className="text-[11px] text-muted-foreground/60 pt-2">
-                  Peer benchmark shown is an industry seed estimate and updates as more firms complete the Score.
+                <p className="text-xs text-muted-foreground pt-2">
+                  Your score reflects your answers only. A scoped technical review can verify the systems and controls in scope.
                 </p>
               </div>
             </motion.div>

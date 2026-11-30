@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "HIPAA Governance Score — Free Healthcare Compliance Assessment | Centience",
-    description: "Get your healthcare organization's 0–100 HIPAA Governance Score in under 5 minutes. Instant per-domain breakdown, peer benchmark, and priority gaps mapped to the HIPAA Security, Privacy, and Breach Notification Rules.",
+    description: "Get your healthcare organization's 0–100 HIPAA Governance Score in under 5 minutes. Per-domain breakdown, and priority gaps mapped to the HIPAA Security, Privacy, and Breach Notification Rules.",
     url: "https://centience.ai/assessments/governance-score-healthcare",
     type: 'website',
     siteName: 'Centience',

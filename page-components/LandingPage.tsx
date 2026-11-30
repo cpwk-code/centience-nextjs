@@ -117,7 +117,7 @@ const LandingPage = ({ content }: { content: LandingContent }) => (
           {content.ctaHeading ?? "See where your firm stands — in minutes."}
         </h2>
         <p className="text-lg opacity-70 mb-8">
-          The free Governance Score gives you a 0–100 readiness score, a peer benchmark, and your priority gaps mapped to the rules that matter.
+          The free Governance Score gives you a 0–100 readiness score, and your priority gaps mapped to the rules that matter.
         </p>
         <Button variant="cta" size="xl" asChild>
           <Link href="/assessments/governance-score">Get Your Free Governance Score <ArrowRight size={16} /></Link>

@@ -1,220 +1,197 @@
 "use client";
 import Layout from "@/components/Layout";
+import AnimatedSection from "@/components/AnimatedSection";
+import BookReviewSection, { bookReviewHref } from "@/components/BookReviewSection";
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, Users, Shield, Brain, Server } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
-const worksWith = [
-  { label: "Internal IT Teams", desc: "Centience operates the governance layer. Your internal team handles day-to-day operations. Both work from the same evidence base." },
-  { label: "vCISOs & Fractional Security Leaders", desc: "The vCISO sets the security strategy. Centience builds and maintains the governance infrastructure that makes the strategy demonstrable." },
-  { label: "Compliance Counsel & Outside Advisors", desc: "Legal and compliance counsel advises on regulatory requirements. Centience builds the technical controls and evidence that satisfy them." },
-  { label: "Cybersecurity Providers", desc: "Existing security vendors continue operating. Centience governs the output — controls, evidence, and regulatory alignment — across all providers." },
-  { label: "GRC Platforms & Tools", desc: "If you have a GRC tool or compliance platform in place, Centience operates inside it — or establishes the governance dashboard as part of the program." },
+const responsibilities = [
+  {
+    work: "User support and routine IT administration",
+    owner: "Your IT team or provider",
+    specify: "Any exceptions and how issues are escalated",
+  },
+  {
+    work: "Agreed security tools and controls",
+    owner: "Centience, where contracted",
+    specify: "Systems covered, hours, authority and response coverage",
+  },
+  {
+    work: "Governance reviews and evidence tracking",
+    owner: "Centience",
+    specify: "Reporting cadence and evidence sources",
+  },
+  {
+    work: "Corrective changes in your systems",
+    owner: "The owner named in the scope",
+    specify: "Who approves, makes and verifies each change",
+  },
+  {
+    work: "Regulatory interpretation and compliance decisions",
+    owner: "Your CCO and advisers",
+    specify: "Required approvals and escalation points",
+  },
 ];
 
-const principles = [
+const adds = [
   {
-    icon: Shield,
-    title: "One accountable operator",
-    desc: "Governance without a single accountable operator produces documentation, not governance. Centience takes operational accountability for the program — regardless of what other teams, tools, or advisors are in place.",
+    title: "Security operations",
+    text: "The security tools and controls in your scope, run by Centience: endpoint, email and identity protection, vulnerability management and incident readiness.",
   },
   {
-    icon: Users,
-    title: "No displacement required",
-    desc: "Centience does not require replacing your existing IT team, security provider, or compliance advisor. The program is additive — it provides the governance layer that most teams, tools, and advisors do not supply.",
+    title: "AI and data governance",
+    text: "Approved AI tools, data boundaries, access and retention, governed and recorded alongside your provider's day-to-day work.",
   },
   {
-    icon: Brain,
-    title: "Governance lives in the program, not in relationships",
-    desc: "When governance depends on a person, it leaves when that person does. The Centience Governance Program creates institutional continuity — documented controls, evidence, registers, and reporting that persist independent of any individual.",
+    title: "Evidence your CCO can use",
+    text: "Every control has a status, an owner and the proof behind it. Corrective work is tracked to completion and re-checked.",
   },
-  {
-    icon: Server,
-    title: "Infrastructure support is included by design",
-    desc: "Centience includes operational IT support because unsupported infrastructure creates governance gaps. The program covers infrastructure, cybersecurity, AI, and data — not governance alone.",
-  },
+];
+
+const worksWith = [
+  "Outsourced IT providers (MSPs)",
+  "Internal IT teams",
+  "vCISOs and fractional security leaders",
+  "Compliance consultants and outside counsel",
 ];
 
 const CoManagementPage = () => (
   <Layout>
-    {/* Hero */}
-    <section className="section-navy pt-32 pb-20 lg:pt-40 lg:pb-28 relative overflow-hidden">
+    <section className="section-navy relative overflow-hidden">
       <div className="absolute top-0 left-0 right-0 h-[2px]" style={{ background: "var(--gradient-gold)" }} />
-      <div className="container mx-auto max-w-4xl relative z-10">
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-        >
-          <div className="flex items-center gap-3 mb-8">
-            <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">
-              The Centience Governance Program
+      <div className="container mx-auto relative z-10 pt-32 pb-20 lg:pt-40 lg:pb-28">
+        <div className="grid lg:grid-cols-[1.25fr_1fr] gap-12 items-start">
+          <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+            <div className="flex items-center gap-3 mb-6">
+              <div className="gold-line" />
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Co-managed</p>
+            </div>
+            <h1 className="text-4xl md:text-5xl lg:text-[3.25rem] font-display font-extrabold leading-[1.1] mb-6">
+              Keep your IT team. <span className="text-gradient-gold">Add security, governance and evidence.</span>
+            </h1>
+            <p className="text-lg leading-relaxed opacity-75 mb-8 max-w-2xl">
+              Your existing provider handles daily IT. Centience operates the security controls and governance work agreed
+              in your scope, tracks corrective action, and maintains evidence for your CCO.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button variant="cta" size="xl" asChild>
+                <Link href={bookReviewHref("co-managed")}>Book a 30-minute review <ArrowRight size={16} /></Link>
+              </Button>
+              <Button variant="cta-outline" size="xl" asChild>
+                <Link href="#responsibilities">Who does what</Link>
+              </Button>
+            </div>
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.15 }}
+            className="rounded-xl border border-border/10 bg-primary/30 p-7"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-gold mb-3">Works alongside</p>
+            <ul className="space-y-3 text-sm opacity-90">
+              {worksWith.map((t) => (
+                <li key={t} className="flex gap-3">
+                  <Check size={16} className="text-gold mt-0.5 shrink-0" />
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+
+    <section className="py-20 lg:py-28 bg-background">
+      <div className="container mx-auto">
+        <AnimatedSection>
+          <div className="max-w-3xl mb-12">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="gold-line" />
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What Centience adds</p>
+            </div>
+            <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
+              The layer most IT providers do not supply.
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              Your provider keeps the help desk and the day-to-day. You keep the relationship. We add what an examiner and
+              your CCO will ask about.
             </p>
           </div>
-          <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-display font-extrabold leading-[1.1] mb-6">
-            Governance Support for{" "}
-            <span className="text-gradient-gold">Your Existing Team</span>
-          </h1>
-          <p className="text-lg opacity-70 leading-relaxed max-w-2xl mb-10">
-            Centience works alongside your existing IT team, vCISO, compliance counsel, cybersecurity provider, or outside advisors. The program does not require replacing any of them. It requires one thing: a single accountable governance operator. That is Centience.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Button variant="cta" size="xl" asChild>
-              <Link href="/assessments/governance-score">
-                Get Your Free Assessment <ArrowRight size={16} />
-              </Link>
-            </Button>
-            <Button variant="cta-outline" size="xl" asChild>
-              <Link href="/governance">See the Full Program</Link>
-            </Button>
-          </div>
-        </motion.div>
-      </div>
-    </section>
-
-    {/* The key distinction */}
-    <section className="py-16 bg-muted border-y border-border">
-      <div className="container mx-auto max-w-4xl">
-        <blockquote className="text-xl md:text-2xl font-display font-bold text-primary leading-snug border-l-4 border-gold pl-8">
-          "Centience is not a co-managed IT provider. It is the governance operator for regulated technology environments — and it works with whatever team, tools, and advisors are already in place."
-        </blockquote>
-      </div>
-    </section>
-
-    {/* Who we work with */}
-    <section className="py-24 lg:py-32 bg-background">
-      <div className="container mx-auto max-w-5xl">
-        <div className="max-w-2xl mb-16">
-          <div className="flex items-center gap-3 mb-4">
-            <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Who We Work Alongside</p>
-          </div>
-          <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
-            The Program Works With Your Existing Structure
-          </h2>
-          <p className="text-muted-foreground leading-relaxed">
-            Most regulated organizations have some combination of internal IT staff, outside security resources, compliance advisors, and technology vendors already in place. The Centience Governance Program operates on top of that structure — providing the governance layer those teams, tools, and advisors do not supply.
-          </p>
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-5 mb-16">
-          {worksWith.map((item, i) => (
-            <motion.div
-              key={item.label}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: i * 0.07 }}
-              className="card-premium p-7 flex gap-4"
-            >
-              <CheckCircle2 size={20} className="text-gold shrink-0 mt-0.5" />
-              <div>
-                <h3 className="font-display font-bold text-primary mb-2">{item.label}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+        </AnimatedSection>
+        <div className="grid md:grid-cols-3 gap-6">
+          {adds.map((a, i) => (
+            <AnimatedSection key={a.title} delay={i * 0.08} className="h-full">
+              <div className="h-full rounded-xl bg-muted p-7">
+                <div className="w-9 h-[3px] bg-accent mb-5" />
+                <h3 className="font-display font-bold text-primary text-xl mb-2">{a.title}</h3>
+                <p className="text-muted-foreground leading-relaxed">{a.text}</p>
               </div>
-            </motion.div>
+            </AnimatedSection>
           ))}
         </div>
-
-        <div className="bg-primary rounded-2xl p-8 md:p-10 text-warm-white">
-          <p className="text-xs font-bold uppercase tracking-[0.25em] text-gold mb-4">The One Requirement</p>
-          <h3 className="text-2xl md:text-3xl font-display font-bold mb-4 leading-snug">
-            Governance requires one accountable operator.
-          </h3>
-          <p className="opacity-70 leading-relaxed max-w-2xl">
-            Partner flexibility does not mean shared accountability. The Centience Governance Program works with any existing team — but the governance layer has one operator, one evidence standard, and one reporting cadence. That accountability is what makes the program defensible.
-          </p>
-        </div>
       </div>
     </section>
 
-    {/* Operating principles */}
-    <section className="py-24 lg:py-32 bg-muted">
-      <div className="container mx-auto max-w-5xl">
-        <div className="max-w-2xl mb-16">
-          <div className="flex items-center gap-3 mb-4">
-            <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">How It Works</p>
+    <section id="responsibilities" className="py-20 lg:py-28 bg-muted scroll-mt-20">
+      <div className="container mx-auto">
+        <AnimatedSection>
+          <div className="max-w-3xl mb-10">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="gold-line" />
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Who does what</p>
+            </div>
+            <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
+              Responsibilities are written into your scope.
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              The starting point we agree with you and your provider, so nothing falls between two teams.
+            </p>
           </div>
-          <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
-            Four Principles Behind the Program
-          </h2>
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-6 mb-16">
-          {principles.map((item, i) => (
-            <motion.div
-              key={item.title}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: i * 0.08 }}
-              className="card-premium p-8"
-            >
-              <div className="w-11 h-11 rounded-lg bg-accent/10 text-accent flex items-center justify-center mb-5">
-                <item.icon size={20} />
-              </div>
-              <h3 className="font-display font-bold text-primary text-lg mb-3">{item.title}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
-            </motion.div>
-          ))}
-        </div>
-
-        <div>
-          <div className="flex items-center gap-3 mb-8">
-            <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Program Components</p>
+        </AnimatedSection>
+        <AnimatedSection>
+          <div className="overflow-x-auto rounded-xl border border-border bg-card">
+            <table className="w-full text-sm min-w-[640px]">
+              <thead className="bg-muted/60">
+                <tr>
+                  {["Work", "Default responsibility", "What we agree in the scope"].map((h) => (
+                    <th key={h} className="text-left font-display font-bold text-primary px-5 py-4">{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {responsibilities.map((r) => (
+                  <tr key={r.work} className="border-t border-border">
+                    <td className="px-5 py-4 text-foreground font-medium">{r.work}</td>
+                    <td className="px-5 py-4 text-foreground">{r.owner}</td>
+                    <td className="px-5 py-4 text-muted-foreground">{r.specify}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {[
-              { label: "AI Governance", href: "/ai-governance" },
-              { label: "Cybersecurity Governance", href: "/cybersecurity" },
-              { label: "Data Governance", href: "/data-governance" },
-              { label: "Technology Governance", href: "/governance" },
-            ].map((link) => (
-              <Link
-                key={link.label}
-                href={link.href}
-                className="card-premium p-5 flex items-center justify-between group hover:border-gold/30 transition-colors"
-              >
-                <span className="font-semibold text-sm text-primary">{link.label}</span>
-                <ArrowRight size={15} className="text-muted-foreground group-hover:text-gold transition-colors" />
-              </Link>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
-
-    {/* CTA */}
-    <section className="section-navy py-20">
-      <div className="container mx-auto max-w-3xl text-center">
-        <div className="flex items-center gap-3 justify-center mb-6">
-          <div className="gold-line" />
-          <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-gold">Get Started</p>
-          <div className="gold-line" />
-        </div>
-        <h2 className="text-3xl md:text-4xl font-display font-bold mb-5 leading-tight">
-          Ready to Enroll in the Centience Governance Program?
-        </h2>
-        <p className="text-lg opacity-60 leading-relaxed mb-8 max-w-xl mx-auto">
-          The Free Governance Score is the first step. Results instantly.
-        </p>
-        <Button variant="cta" size="xl" asChild>
-          <Link href="/assessments/governance-score">
-            Get Your Free Assessment <ArrowRight size={16} />
+        </AnimatedSection>
+        <p className="text-sm text-muted-foreground mt-6 max-w-3xl">
+          Want one team for everything instead?{" "}
+          <Link href="/infrastructure" className="text-gold-ink font-semibold underline-offset-2 hover:underline">
+            See fully managed IT
           </Link>
-        </Button>
-        <p className="text-sm opacity-50 mt-6">
-          Questions?{" "}
-          <a href="tel:+18779457177" className="text-gold hover:text-gold/80 font-semibold transition-colors">
-            (877) 945-7177
-          </a>
+          . Already have strong IT and only need the program?{" "}
+          <Link href="/governance" className="text-gold-ink font-semibold underline-offset-2 hover:underline">
+            See Governance &amp; Controls
+          </Link>
+          .
         </p>
       </div>
     </section>
+
+    <BookReviewSection
+      heading="Keep your provider. Close the gap."
+      text="Tell us how IT works at your firm today and where the evidence falls short. No system access is needed for the first call."
+      intent="co-managed"
+    />
   </Layout>
 );
 

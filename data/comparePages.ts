@@ -76,7 +76,7 @@ export const comparePages: Record<string, LandingPageData> = {
       {
         question: "How do we tell where we stand today?",
         answer:
-          "Start with the free Governance Score. It gives you a 0 to 100 readiness score, a peer benchmark, and your priority gaps mapped to the rules that matter, so you can decide where a person versus a system will move the needle most.",
+          "Start with the free Governance Score. It gives you a 0 to 100 readiness score, and your priority gaps mapped to the rules that matter, so you can decide where a person versus a system will move the needle most.",
       },
     ],
     related: [
@@ -162,7 +162,7 @@ export const comparePages: Record<string, LandingPageData> = {
       {
         question: "How do we know where we stand right now?",
         answer:
-          "The free Governance Score runs this checklist against your firm and returns a 0 to 100 readiness score, a peer benchmark, and your priority gaps mapped to the rules, so you can prioritize the work that matters before an exam.",
+          "The free Governance Score runs this checklist against your firm and returns a 0 to 100 readiness score, and your priority gaps mapped to the rules, so you can prioritize the work that matters before an exam.",
       },
     ],
     related: [

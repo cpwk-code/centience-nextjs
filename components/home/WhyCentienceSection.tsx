@@ -39,7 +39,7 @@ const WhyCentienceSection = () => (
         <div className="max-w-3xl mb-12">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Why Centience</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Why Centience</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
             Managed IT that produces evidence, not just tickets.
@@ -63,7 +63,7 @@ const WhyCentienceSection = () => (
       </div>
 
       <AnimatedSection>
-        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-6">How every item is run</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink mb-6">How every item is run</p>
         <ol className="grid grid-cols-2 md:grid-cols-5 gap-6 mb-12">
           {steps.map((s) => (
             <li key={s.n}>
@@ -82,7 +82,7 @@ const WhyCentienceSection = () => (
           <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
             <p className="font-display font-bold text-primary text-lg">Microsoft 365 backup and recovery</p>
             <div className="flex gap-2">
-              <span className="text-[11px] font-bold uppercase tracking-wider bg-accent/10 text-accent rounded px-2 py-1">
+              <span className="text-[11px] font-bold uppercase tracking-wider bg-accent/15 text-gold-ink rounded px-2 py-1">
                 Illustrative
               </span>
               <span className="text-xs font-semibold bg-amber-100 text-amber-800 rounded-full px-3 py-1">
@@ -92,7 +92,7 @@ const WhyCentienceSection = () => (
           </div>
           <dl>
             {record.map(([k, v]) => (
-              <div key={k} className="grid grid-cols-[110px_1fr] sm:grid-cols-[150px_1fr] gap-2 py-2 border-t border-border text-sm">
+              <div key={k} className="grid grid-cols-1 sm:grid-cols-[150px_1fr] gap-0.5 sm:gap-2 py-2 border-t border-border text-sm">
                 <dt className="text-muted-foreground">{k}</dt>
                 <dd className="text-foreground">{v}</dd>
               </div>
@@ -100,7 +100,7 @@ const WhyCentienceSection = () => (
           </dl>
           <figcaption className="text-xs text-muted-foreground mt-4">
             Sample record with no customer data.{" "}
-            <Link href="/platform" className="text-accent font-semibold inline-flex items-center gap-1">
+            <Link href="/platform" className="text-gold-ink font-semibold inline-flex items-center gap-1">
               See the platform <ArrowRight size={12} />
             </Link>
           </figcaption>

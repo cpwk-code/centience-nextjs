@@ -8,7 +8,7 @@ const lifecycle = [
     number: "01",
     label: "BASELINE",
     title: "Free Governance Score",
-    description: "Take the free Governance Score to see where you stand across infrastructure, cybersecurity, AI usage, vendor risk, and compliance readiness — an instant 0–100 score, a peer benchmark, and a prioritized gap map before the program begins.",
+    description: "Take the free Governance Score to see where you stand across infrastructure, cybersecurity, AI usage, vendor risk, and compliance readiness — a 0–100 score based on your answers and a prioritized list of areas to review before the program begins.",
   },
   {
     icon: Layers,

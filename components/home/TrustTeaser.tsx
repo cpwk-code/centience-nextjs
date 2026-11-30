@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import AnimatedSection from "@/components/AnimatedSection";
 
 const points = [
-  "Customer data hosted in the United States, encrypted in transit and at rest",
+  "Platform data hosted in the United States, encrypted in transit and at rest",
   "Multi-factor authentication on every Centience staff account",
   "Read-only connections for control checks",
   "Customer data never used to train AI models",

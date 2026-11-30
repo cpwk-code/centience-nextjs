@@ -76,7 +76,7 @@ const InfrastructurePage = () => (
                 "One team for IT, security and the evidence behind them",
                 "Reporting your CCO can use, not just ticket counts",
                 "A team that knows regulated firms",
-                "Planned handover from your current provider",
+                "A planned handover from your current provider",
               ].map((t) => (
                 <li key={t} className="flex gap-3">
                   <Check size={16} className="text-gold mt-0.5 shrink-0" />
@@ -175,7 +175,7 @@ const InfrastructurePage = () => (
               A planned handover, not a scramble.
             </h2>
             <p className="text-lg text-muted-foreground">
-              Your current provider stays in place until the handover is complete. Prefer to keep them?{" "}
+              We coordinate a planned handover with you and your current provider. Prefer to keep them?{" "}
               <Link href="/co-management" className="text-accent font-semibold">See co-managed IT</Link>.
             </p>
           </div>

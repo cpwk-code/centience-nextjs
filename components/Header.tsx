@@ -126,7 +126,7 @@ const Navbar = () => {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-shadow duration-300 ${
         scrolled
           ? "bg-card/95 backdrop-blur-xl shadow-sm border-b border-border"
           : "shadow-sm"
@@ -138,7 +138,7 @@ const Navbar = () => {
           <img
             src={scrolled ? centienceLogoLight.src : centienceLogoDark.src}
             alt="Centience — AI & Technology Governance"
-            className="h-7 w-auto transition-opacity duration-300"
+            className="h-7 w-auto"
           />
         </Link>
 

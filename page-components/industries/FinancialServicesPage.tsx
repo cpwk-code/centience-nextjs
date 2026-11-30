@@ -6,6 +6,8 @@ import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2, Shield, FileText, Brain, Lock, BarChart3, Users } from "lucide-react";
 import FAQSection from "@/components/FAQSection";
 import { financialServicesFaqs } from "@/data/industryFaqs";
+import EngagementSection from "@/components/home/EngagementSection";
+import WhyCentienceSection from "@/components/home/WhyCentienceSection";
 
 const capabilities = [
   {
@@ -118,23 +120,18 @@ const FinancialServicesPage = () => (
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Financial Services</p>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-[3.25rem] font-display font-extrabold leading-[1.1] mb-6">
-            Operate With Examination Confidence.{" "}
-            <span className="text-gradient-gold">Adopt AI Without Regulatory Exposure.</span>
+            Managed IT, security and AI governance{" "}
+            <span className="text-gradient-gold">for investment firms.</span>
           </h1>
           <p className="text-lg leading-relaxed opacity-70 mb-4 max-w-2xl">
-            Financial services firms that govern their technology environment effectively don&apos;t just pass
-            their exams. They operate more efficiently, adopt AI with documented oversight in place, and
-            build the kind of institutional credibility that regulators — and clients — recognize. Centience
-            delivers governance programs whose controls are run, checked, and documented across your entire technology
-            environment — built specifically for the SEC, FINRA, and state regulatory requirements your
-            firm answers to.
+            RIAs, broker-dealers and wealth managers use Centience to run their IT and cybersecurity, put AI to
+            work with oversight in place, and keep evidence of their controls ready for their CCO and examiners.
+            We work as your full IT team, alongside your current provider, or as the governance program on its
+            own, built around the SEC, FINRA and state requirements your firm answers to.
           </p>
-          <div className="inline-block border-l-4 border-accent pl-4 mb-8">
-            <p className="text-sm font-semibold text-gold">Documented track record of successful outcomes across financial services engagements.</p>
-          </div>
           <div className="flex flex-wrap gap-4">
             <Button variant="cta" size="xl" asChild>
-              <Link href="/assessments/governance-score">Get Your Free Governance Score <ArrowRight size={16} /></Link>
+              <Link href="/book-review?intent=managed-it">Book a 30-minute review <ArrowRight size={16} /></Link>
             </Button>
           </div>
           <p className="text-sm opacity-50 mt-5">
@@ -146,6 +143,9 @@ const FinancialServicesPage = () => (
         </motion.div>
       </div>
     </section>
+
+    <EngagementSection />
+    <WhyCentienceSection />
 
     {/* Regulatory Reality */}
     <section className="py-24 lg:py-32 bg-background">
@@ -165,7 +165,7 @@ const FinancialServicesPage = () => (
             Firms that can show governance operating in practice — not just documented policies — go into examinations with their evidence already assembled and fewer gaps left to explain. That is the operational advantage Centience is built to deliver.
           </p>
           <p className="text-muted-foreground leading-relaxed font-semibold">
-            Centience closes that gap — by managing the infrastructure where the controls must live.
+            Centience closes that gap by running or checking the controls where they actually live, and keeping the record.
           </p>
           <blockquote className="mt-8 border-l-4 border-accent pl-5 py-3 bg-card rounded-r-lg">
             <p className="text-primary font-semibold leading-relaxed">
@@ -197,7 +197,7 @@ const FinancialServicesPage = () => (
             What Centience Manages Inside Financial Services Firms
           </h2>
           <p className="text-muted-foreground leading-relaxed">
-            Centience operates the full technology stack for financial services clients — which means governance controls are run, checked, and documented, not just advised on.
+            In fully managed engagements Centience operates the technology stack; in co-managed and governance-only engagements we check the controls your team or provider runs. Either way, controls are run, checked and documented, not just advised on.
           </p>
         </div>
 
@@ -252,13 +252,10 @@ const FinancialServicesPage = () => (
             Financial services regulators do not give credit for governance that is planned. They assess governance that is operating. The difference between a successful examination and a deficiency finding is almost always evidence — documented, organized, and retrievable.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            Centience operates the technology infrastructure inside our clients' organizations. That means we are collecting governance evidence continuously — not preparing it in response to an examination notice.
+            Whether we run the systems or check them, governance evidence is collected as the work happens, not prepared in response to an examination notice.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-10">
-            When a FINRA examination begins or an SEC inquiry arrives, our clients do not scramble. The evidence package is already assembled. Controls are already documented. The technical record is already complete.
-          </p>
-          <p className="text-muted-foreground leading-relaxed mb-10 font-semibold">
-            That operational posture is why Centience has maintained a documented track record of successful outcomes across client engagements.
+            When a FINRA examination begins or an SEC inquiry arrives, the controls are already documented and the evidence is already organized, so your team responds from a record instead of rebuilding one.
           </p>
 
           <blockquote className="border-l-4 border-accent pl-6 py-4 bg-card rounded-r-lg">
@@ -329,19 +326,22 @@ const FinancialServicesPage = () => (
     <section className="section-navy py-20 lg:py-28">
       <div className="container mx-auto text-center max-w-2xl">
         <h2 className="text-2xl md:text-3xl font-display font-bold mb-5">
-          FINRA and SEC Examiners Are Expanding Their Technology Governance Scope. Know Where You Stand Before They Ask.
+          Know where your technology controls stand before an examiner asks.
         </h2>
         <p className="text-lg opacity-70 mb-8">
-          Our financial services governance assessment identifies gaps across your infrastructure, cybersecurity posture, communication compliance, and AI environment — and delivers a prioritized roadmap before your next examination.
+          Book a 30-minute review to talk through your IT, security, communications and AI controls and which engagement model fits. No system access is needed for the first call.
         </p>
         <div className="flex flex-wrap justify-center gap-4 mb-10 text-sm">
           <span className="flex items-center gap-2 opacity-80"><CheckCircle2 size={16} className="text-accent" /> No commitment required</span>
-          <span className="flex items-center gap-2 opacity-80"><CheckCircle2 size={16} className="text-accent" /> Instant results — your governance score in minutes</span>
-          <span className="flex items-center gap-2 opacity-80"><CheckCircle2 size={16} className="text-accent" /> Documented track record of successful outcomes across financial services engagements</span>
+          <span className="flex items-center gap-2 opacity-80"><CheckCircle2 size={16} className="text-accent" /> No system access needed</span>
+          <span className="flex items-center gap-2 opacity-80"><CheckCircle2 size={16} className="text-accent" /> A clear next step</span>
         </div>
         <Button variant="cta" size="xl" asChild>
-          <Link href="/assessments/governance-score">Get Your Free Governance Score <ArrowRight size={16} /></Link>
+          <Link href="/book-review?intent=managed-it">Book a 30-minute review <ArrowRight size={16} /></Link>
         </Button>
+        <p className="text-sm mt-4">
+          <Link href="/assessments/governance-score" className="text-gold hover:text-gold/80 font-semibold">Or take the self-reported Governance Score</Link>
+        </p>
         <p className="text-sm opacity-50 mt-5">
           Or call us directly:{" "}
           <a href="tel:+18779457177" className="text-gold hover:text-gold/80 transition-colors font-semibold">

@@ -25,7 +25,7 @@ const footerLinks = {
     { label: "Partners", href: "/partners" },
     { label: "Contact", href: "/contact" },
     { label: "Trust & Security", href: "/trust" },
-    { label: "Client Support", href: "/book/support" },
+    { label: "Client Support", href: "/support" },
     { label: "Insights", href: "/insights" },
     { label: "Articles", href: "/insights/articles" },
     { label: "Locations", href: "/locations" },
