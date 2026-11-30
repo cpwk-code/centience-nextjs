@@ -8,6 +8,7 @@ import FAQSection from "@/components/FAQSection";
 import { financialServicesFaqs } from "@/data/industryFaqs";
 import EngagementSection from "@/components/home/EngagementSection";
 import WhyCentienceSection from "@/components/home/WhyCentienceSection";
+import CustomerStory from "@/components/CustomerStory";
 
 const capabilities = [
   {
@@ -146,6 +147,7 @@ const FinancialServicesPage = () => (
 
     <EngagementSection />
     <WhyCentienceSection />
+    <CustomerStory />
 
     {/* Regulatory Reality */}
     <section className="py-24 lg:py-32 bg-background">
