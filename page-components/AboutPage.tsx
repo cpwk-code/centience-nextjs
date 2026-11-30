@@ -91,7 +91,7 @@ const founderExpertise = [
 ];
 
 const timeline = [
-  { year: "2005", milestone: "Founded a managed IT and cybersecurity firm for regulated industries" },
+  { year: "2005", milestone: "Founded Compuwork — managed IT and cybersecurity for regulated industries" },
   { year: "2010", milestone: "Engaged at inception to architect OfficeSafe — HIPAA and PCI compliance platform for healthcare organizations nationwide" },
   { year: "2020", milestone: "Co-founded CyberGRID — specialized GRC advisory and cybersecurity compliance firm" },
   { year: "2022", milestone: "Expanded to South Florida, deepening presence in financial services and healthcare markets" },
@@ -146,19 +146,19 @@ const AboutPage = () => (
         </h2>
         <div className="space-y-6 text-muted-foreground leading-relaxed">
           <p>
-            In 2005, Orville Matias founded a managed IT firm serving regulated industries across
-            New York Metro. The business was built on a straightforward premise: regulated
+            In 2005, Orville Matias founded Compuwork — a managed IT services provider serving regulated
+            industries across New York Metro. The business was built on a straightforward premise: regulated
             organizations need technology that is reliable, secure, and capable of standing up to regulatory scrutiny.
           </p>
           <p>
-            Over the next two decades, the firm grew into a trusted technology partner for financial services
+            Over the next two decades, Compuwork grew into a trusted technology partner for financial services
             firms, law practices, healthcare organizations, and accounting firms. The work was technical —
             managing infrastructure, securing networks, maintaining systems, keeping organizations running.
           </p>
           <p className="font-semibold text-primary">But something kept happening.</p>
           <p>
             Every engagement eventually surfaced a compliance obligation. A FINRA examination. A HIPAA audit.
-            An SEC review. Clients would turn to the firm — not just for the technology — but for guidance on
+            An SEC review. Clients would turn to Compuwork — not just for the technology — but for guidance on
             how to make it defensible.
           </p>
           <p className="font-semibold text-primary">In 2010, that pattern became a platform.</p>
@@ -172,7 +172,7 @@ const AboutPage = () => (
             post-acquisition. That engagement ran for nearly 14 years.
           </p>
           <p>
-            It confirmed what his team had been demonstrating since 2005: regulated organizations didn't
+            It confirmed what Compuwork had been demonstrating since 2005: regulated organizations didn't
             just need technology management. They needed governance — run and checked in practice, continuously
             monitored, and documented to withstand regulatory scrutiny.
           </p>
@@ -281,7 +281,7 @@ const AboutPage = () => (
           <div className="lg:col-span-2 space-y-6 text-muted-foreground leading-relaxed">
             <p>
               Orville Matias has spent over 20 years building and operating technology infrastructure
-              inside regulated industries. He founded a managed IT firm in 2005 with a focus on serving
+              inside regulated industries. He founded Compuwork in 2005 with a focus on serving
               compliance-driven organizations across financial services, healthcare, and legal.
             </p>
             <p>

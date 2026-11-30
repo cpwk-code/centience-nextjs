@@ -216,12 +216,6 @@ const nextConfig: NextConfig = {
         destination: '/industries/financial-services',
         permanent: true,
       },
-      // Retired rebrand announcement page → About (the story lives there now)
-      {
-        source: '/rebrand',
-        destination: '/about',
-        permanent: true,
-      },
 
       // ─── Branded booking links ───────────────────────────────────────────
       // centience.ai/book/<person> is handled by app/book/[person]/route.ts,

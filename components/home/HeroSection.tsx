@@ -84,7 +84,7 @@ const HeroSection = () => (
             ))}
           </div>
           <p className="text-xs text-warm-white/60 mt-4 leading-relaxed">
-            Our team has served regulated firms since 2005.
+            Through our OfficeSafe and Compuwork heritage, serving regulated firms since 2005.
           </p>
         </motion.div>
 

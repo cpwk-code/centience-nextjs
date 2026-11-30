@@ -186,7 +186,7 @@ const ProfessionalServicesPage = () => {
   }
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background overflow-x-hidden">
       <SEO
         title={seoTitle}
         description={seoDescription}

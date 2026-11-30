@@ -220,8 +220,8 @@ const ContactPage = () => {
 
             {/* Form */}
             <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
               className="lg:col-span-3 min-w-0"
@@ -396,8 +396,8 @@ const ContactPage = () => {
 
             {/* Sidebar */}
             <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
               className="lg:col-span-2 space-y-6 min-w-0"
@@ -411,8 +411,8 @@ const ContactPage = () => {
                   {locations.map((location, index) => (
                     <motion.div
                       key={location.name}
-                      initial={{ opacity: 0, x: 20 }}
-                      whileInView={{ opacity: 1, x: 0 }}
+                      initial={{ opacity: 0, y: 12 }}
+                      whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true }}
                       transition={{ delay: 0.3 + index * 0.1 }}
                       className="card-premium p-5"
@@ -449,7 +449,7 @@ const ContactPage = () => {
               <div className="card-premium p-6">
                 <h4 className="font-display font-bold text-primary mb-4">Why Partner With Us?</h4>
                 <ul className="space-y-3">
-                  {["1,000+ organizations served", "20+ years of compliance expertise", "Dedicated, responsive support", "10+ year average client relationship"].map((item) => (
+                  {["1,000+ organizations served (OfficeSafe & Compuwork heritage)", "20+ years of compliance expertise", "Dedicated, responsive support", "10+ year average client relationship"].map((item) => (
                     <li key={item} className="flex items-center gap-3 text-muted-foreground text-sm">
                       <div className="w-2 h-2 bg-accent rounded-full flex-shrink-0" />
                       {item}

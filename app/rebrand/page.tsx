@@ -1,0 +1,41 @@
+import type { Metadata } from 'next';
+import RebrandPage from '@/page-components/RebrandPage';
+
+// ─── SEO Metadata ────────────────────────────────────────────────────────────
+export const metadata: Metadata = {
+  title: "Rebrand | Centience",
+  description: "AI and technology governance for regulated organizations.",
+  keywords: ["AI governance","technology governance","compliance"],
+  robots: {
+    index: false,
+    follow: false,
+  },
+  alternates: {
+    canonical: "https://centience.ai/rebrand",
+  },
+  openGraph: {
+    title: "Rebrand | Centience",
+    description: "AI and technology governance for regulated organizations.",
+    url: "https://centience.ai/rebrand",
+    type: 'website',
+    siteName: 'Centience',
+    images: [
+      {
+        url: "https://centience.ai/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Rebrand | Centience",
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: "Rebrand | Centience",
+    description: "AI and technology governance for regulated organizations.",
+    images: ["https://centience.ai/og-image.png"],
+  },
+};
+
+export default function Page() {
+  return <RebrandPage />;
+}
