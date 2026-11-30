@@ -67,7 +67,7 @@ const NonProfitPage = () => (
     <section className="py-24 lg:py-32 bg-background">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Challenge</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Challenge</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">What Non-Profit Organizations Gain From Governed Technology Operations.</h2>
           <p className="text-muted-foreground leading-relaxed mb-4">Non-profits that invest in governance build a stronger foundation for mission delivery: donor confidence is protected, federal grant compliance is maintained, AI tools are deployed with oversight, and boards can demonstrate they are meeting their fiduciary obligations.</p>
           <p className="text-muted-foreground leading-relaxed">Non-profits handle donor financial data subject to PCI compliance. They hold beneficiary information that may be subject to HIPAA if health services are involved. Federal grant recipients face specific cybersecurity requirements from agencies like HHS, DOJ, and NSF. And state charitable registration requirements increasingly include data protection obligations.</p>
@@ -86,7 +86,7 @@ const NonProfitPage = () => (
     <section className="py-24 lg:py-32 bg-muted">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Technical Capabilities</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Technical Capabilities</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">What Centience Manages Inside Non-Profit Organizations</h2>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

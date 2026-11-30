@@ -61,6 +61,7 @@ const config: Config = {
         gold: "hsl(var(--gold))",
         "gold-light": "hsl(var(--gold-light))",
         "gold-dark": "hsl(var(--gold-dark))",
+        "gold-ink": "hsl(var(--gold-ink))",
         "gold-muted": "hsl(var(--gold-muted))",
         "warm-white": "hsl(var(--warm-white))",
         slate: "hsl(var(--slate))",

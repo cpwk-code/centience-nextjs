@@ -73,7 +73,7 @@ const HealthcarePage = () => (
     <section className="py-24 lg:py-32 bg-background">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Challenge</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Challenge</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">What Healthcare Organizations Gain From Governed AI Operations.</h2>
           <p className="text-muted-foreground leading-relaxed mb-4">Healthcare organizations that invest in governance that is run and checked in practice — not just policy documentation — build a durable operational advantage: faster breach response, cleaner HHS audits, stronger vendor oversight, and the ability to deploy AI tools with documented oversight rather than regulatory exposure.</p>
           <p className="text-muted-foreground leading-relaxed">AI tools are now used in clinical decision support, revenue cycle management, patient communication, and administrative operations. Remote care has expanded the infrastructure perimeter. Third-party vendor relationships have multiplied. And HHS enforcement actions have made clear that technical safeguards — not policies — are what auditors assess.</p>
@@ -98,7 +98,7 @@ const HealthcarePage = () => (
     <section className="py-24 lg:py-32 bg-muted">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Technical Capabilities</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Technical Capabilities</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">What Centience Manages Inside Healthcare Organizations</h2>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

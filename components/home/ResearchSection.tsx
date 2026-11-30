@@ -27,7 +27,7 @@ const ResearchSection = () => (
       <div className="max-w-2xl mb-16">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Governance Services</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Governance Services</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
           One Integrated Governance Program. Four Layers. Continuously Operated.

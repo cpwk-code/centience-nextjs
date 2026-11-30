@@ -9,7 +9,7 @@ export default function NotFound() {
       <Navbar />
       <main className="flex-1 flex items-center justify-center px-4 py-32">
         <div className="text-center max-w-lg">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-4">404</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink mb-4">404</p>
           <h1 className="text-5xl font-display font-bold text-primary mb-4">Page Not Found</h1>
           <p className="text-muted-foreground mb-8">
             The page you are looking for does not exist or has been moved.

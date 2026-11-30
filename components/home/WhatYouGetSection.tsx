@@ -30,7 +30,7 @@ const WhatYouGetSection = () => (
       <div className="max-w-2xl mb-16">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">
             The Centience Governance Program
           </p>
         </div>

@@ -27,7 +27,7 @@ export const managedItFaqs: FaqItem[] = [
   {
     question: 'How does switching providers work?',
     answer:
-      'We start with discovery: systems, access, contracts and open issues. Then documentation and credentials are handed over securely, urgent gaps are fixed and a baseline is set, and the regular reporting rhythm begins. Your current provider stays in place until the handover is complete.',
+      'We start with discovery: systems, access, contracts and open issues. Then documentation and credentials are handed over securely, urgent gaps are fixed and a baseline is set, and the regular reporting rhythm begins. We coordinate the handover with you and your current provider.',
   },
   {
     question: 'Do you replace our existing systems?',

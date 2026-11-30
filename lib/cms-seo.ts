@@ -121,7 +121,7 @@ export function mergeSEO(
       title: ogTitle,
       description: ogDescription,
       url: canonical,
-      siteName: 'Compuwork',
+      siteName: 'Centience',
       images: [{ url: ogImage, width: 1200, height: 630, alt: ogTitle }],
       type: 'website' as const,
       locale: 'en_US',

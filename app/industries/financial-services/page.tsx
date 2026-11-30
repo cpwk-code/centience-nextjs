@@ -4,15 +4,15 @@ import { financialServicesFaqs, buildFaqSchema } from '@/data/industryFaqs';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "AI & Technology Governance for Financial Services | Centience",
-  description: "Aligned to SEC FY2026 and FINRA 2026 examination priorities. documented track record of successful outcomes across financial services engagements.",
-  keywords: ["financial services AI governance","SEC FY2026 examination priorities","FINRA 2026 AI governance","broker dealer technology governance","RIA AI governance","SEC cybersecurity compliance","FINRA supervision AI","communication compliance SEC Rule 17a-4","financial services cybersecurity governance","documented track record of successful outcomes"],
+  title: "Managed IT & Security for Financial Services | Centience",
+  description: "Managed IT, cybersecurity and AI governance for RIAs, broker-dealers and wealth managers, with evidence for your CCO. Fully managed, co-managed or program only.",
+  keywords: ["financial services AI governance","SEC FY2026 examination priorities","FINRA 2026 AI governance","broker dealer technology governance","RIA AI governance","SEC cybersecurity compliance","FINRA supervision AI","communication compliance SEC Rule 17a-4","financial services cybersecurity governance"],
   alternates: {
     canonical: "https://centience.ai/industries/financial-services",
   },
   openGraph: {
-    title: "AI & Technology Governance for Financial Services | Centience",
-    description: "Continuous AI and technology governance for broker-dealers, RIAs, and wealth managers — aligned to SEC FY2026 and FINRA 2026 examination priorities. Managed infrastructure, cybersecurity, AI oversight, and communication compliance. documented track record of successful outcomes.",
+    title: "Managed IT & Security for Financial Services | Centience",
+    description: "Managed IT, cybersecurity and AI governance for RIAs, broker-dealers and wealth managers, with evidence for your CCO. Fully managed, co-managed or program only.",
     url: "https://centience.ai/industries/financial-services",
     type: 'website',
     siteName: 'Centience',
@@ -21,14 +21,14 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "AI & Technology Governance for Financial Services | Centience",
+        alt: "Managed IT & Security for Financial Services | Centience",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "AI & Technology Governance for Financial Services | Centience",
-    description: "Aligned to SEC FY2026 and FINRA 2026 examination priorities. documented track record of successful outcomes across financial services engagements.",
+    title: "Managed IT & Security for Financial Services | Centience",
+    description: "Managed IT, cybersecurity and AI governance for RIAs, broker-dealers and wealth managers, with evidence for your CCO. Fully managed, co-managed or program only.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

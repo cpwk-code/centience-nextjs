@@ -103,7 +103,7 @@ const PlatformPage = () => (
                 <Link href="/book-review?intent=platform">Book a demo <ArrowRight size={16} /></Link>
               </Button>
               <Button variant="outline" size="xl" className="bg-white/5 text-white border-white/40 hover:bg-white/15 hover:text-white" asChild>
-                <Link href="/assessments/governance-score">See it first — free Governance Score</Link>
+                <Link href="/assessments/governance-score">Take the self-reported Governance Score</Link>
               </Button>
             </div>
             <p className="text-sm opacity-50 mt-5">
@@ -122,7 +122,7 @@ const PlatformPage = () => (
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-sm p-6 shadow-2xl">
               <div className="flex items-center justify-between mb-5">
                 <p className="text-xs uppercase tracking-widest text-warm-white/50">Governance Score</p>
-                <span className="text-[10px] font-semibold text-accent bg-accent/15 rounded-full px-2 py-0.5">Live</span>
+                <span className="text-[10px] font-semibold text-accent bg-accent/15 rounded-full px-2 py-0.5">Sample dashboard</span>
               </div>
               <div className="flex items-center gap-5 mb-6">
                 <div className="relative w-24 h-24 shrink-0">
@@ -152,7 +152,7 @@ const PlatformPage = () => (
                 ))}
               </div>
             </div>
-            <p className="text-center text-[11px] text-warm-white/35 mt-3">Illustrative — your dashboard reflects your live environment.</p>
+            <p className="text-center text-xs text-warm-white/65 mt-3">Sample data for illustration. Your dashboard reflects the systems you connect.</p>
           </motion.div>
         </div>
       </div>
@@ -230,10 +230,10 @@ const PlatformPage = () => (
             </div>
             <h3 className="font-display font-bold text-primary text-xl mb-3">Run it yourself</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              For firms with internal IT or an existing MSP. Centience becomes your governance layer — monitoring controls, mapping them to the rules, and keeping the evidence — without replacing anyone.
+              A software subscription for firms with internal IT or an existing provider. Your team operates the platform; Centience helps you connect your systems during onboarding and supports you after. It monitors controls, maps them to the rules and keeps the evidence, without replacing anyone.
             </p>
             <ul className="space-y-2.5">
-              {["Works with your existing IT / MSP", "Read-only connection to M365 or Google", "Own your governance program in-house"].map((b) => (
+              {["Software subscription, operated by your team", "Read-only connection to Microsoft 365 or Google Workspace", "Onboarding and support from Centience"].map((b) => (
                 <li key={b} className="flex items-start gap-2.5 text-sm text-muted-foreground">
                   <CheckCircle2 size={17} className="text-accent mt-0.5 shrink-0" /><span>{b}</span>
                 </li>
@@ -246,10 +246,10 @@ const PlatformPage = () => (
             </div>
             <h3 className="font-display font-bold text-primary text-xl mb-3">Have us run it for you</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Prefer it fully managed? Centience operates the program end-to-end — the same platform, run by the team that has supported regulated firms through examinations for 20+ years.
+              Prefer a service? The same platform is included in every Centience engagement: fully managed IT, co-managed alongside your provider, or the Governance & Controls program, run by a team with 20+ years serving regulated firms.
             </p>
             <ul className="space-y-2.5">
-              {["Fully managed governance program", "We operate the platform and the controls", "Continuous, evidence-based exam readiness"].map((b) => (
+              {["Fully managed, co-managed or program only", "We operate the platform and the agreed controls", "Evidence kept current for your CCO"].map((b) => (
                 <li key={b} className="flex items-start gap-2.5 text-sm text-muted-foreground">
                   <CheckCircle2 size={17} className="text-accent mt-0.5 shrink-0" /><span>{b}</span>
                 </li>
@@ -268,17 +268,17 @@ const PlatformPage = () => (
     <section className="py-20 lg:py-28 section-navy relative overflow-hidden">
       <div className="container mx-auto max-w-2xl text-center relative z-10">
         <h2 className="text-3xl md:text-4xl font-display font-bold mb-5 leading-tight">
-          See the platform on your own environment
+          See how the platform works
         </h2>
         <p className="text-lg opacity-70 mb-8">
-          Book a 30-minute demo and we'll show you your Governance Score, your priority gaps, and the evidence trail — on your firm, not a canned example.
+          We will walk through how Centience tracks controls, evidence and corrective work, and discuss your firm's needs. Reviewing your own systems requires an agreed scope and authorized access.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <Button variant="cta" size="xl" asChild>
             <Link href="/book-review?intent=platform">Book a demo <ArrowRight size={16} /></Link>
           </Button>
           <Button variant="outline" size="xl" className="bg-white/5 text-white border-white/40 hover:bg-white/15 hover:text-white" asChild>
-            <Link href="/assessments/governance-score">Get your free Governance Score</Link>
+            <Link href="/assessments/governance-score">Take the self-reported Governance Score</Link>
           </Button>
         </div>
         <p className="text-sm opacity-50 mt-5">

@@ -5,15 +5,15 @@ import GovernancePage from '@/page-components/GovernancePage';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Continuous Technology Governance Programs | Centience",
-  description: "Four integrated governance programs delivered as a single continuously managed operating model. Assessment → Roadmap → Ongoing Program.",
+  title: "Governance & Controls Program for RIAs | Centience",
+  description: "Governance & Controls: your infrastructure, security, data and AI controls checked, fixed and evidenced. Included in every engagement, or available on its own.",
   keywords: ["continuous technology governance","managed technology governance","technology governance program","infrastructure governance","cybersecurity governance","AI governance","regulated organizations","ongoing governance program"],
   alternates: {
     canonical: "https://centience.ai/governance",
   },
   openGraph: {
-    title: "Continuous Technology Governance Programs | Centience",
-    description: "Four integrated governance programs — infrastructure, cybersecurity, data, and AI — delivered as a single continuously managed operating model for regulated organizations. Assessment to roadmap to ongoing program.",
+    title: "Governance & Controls Program for RIAs | Centience",
+    description: "Governance & Controls: your infrastructure, security, data and AI controls checked, fixed and evidenced. Included in every engagement, or available on its own.",
     url: "https://centience.ai/governance",
     type: 'website',
     siteName: 'Centience',
@@ -22,14 +22,14 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Continuous Technology Governance Programs | Centience",
+        alt: "Governance & Controls Program for RIAs | Centience",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Continuous Technology Governance Programs | Centience",
-    description: "Four integrated governance programs delivered as a single continuously managed operating model. Assessment → Roadmap → Ongoing Program.",
+    title: "Governance & Controls Program for RIAs | Centience",
+    description: "Governance & Controls: your infrastructure, security, data and AI controls checked, fixed and evidenced. Included in every engagement, or available on its own.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

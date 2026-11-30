@@ -111,7 +111,7 @@ const TrustPage = () => (
           <div className="max-w-3xl mb-10">
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Service providers</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Service providers</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
               Who processes data for us.

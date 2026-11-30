@@ -64,7 +64,7 @@ export const localGovernancePages: Record<string, LandingPageData> = {
       {
         question: "How do we start?",
         answer:
-          "Start with the free Governance Score. It returns a 0 to 100 readiness score, a peer benchmark, and your priority gaps mapped to the rules, in minutes, with no commitment.",
+          "Start with the free Governance Score. It returns a 0 to 100 readiness score, and your priority gaps mapped to the rules, in minutes, with no commitment.",
       },
     ],
     related: [
@@ -138,7 +138,7 @@ export const localGovernancePages: Record<string, LandingPageData> = {
       {
         question: "How do we see where we stand?",
         answer:
-          "Start with the free Governance Score. It gives you a 0 to 100 readiness score, a peer benchmark, and your priority gaps mapped to the rules that matter, in minutes.",
+          "Start with the free Governance Score. It gives you a 0 to 100 readiness score, and your priority gaps mapped to the rules that matter, in minutes.",
       },
     ],
     related: [
@@ -197,7 +197,7 @@ export const localGovernancePages: Record<string, LandingPageData> = {
       {
         question: "We just relocated to South Florida. Where do we start?",
         answer:
-          "Start with the free Governance Score. It gives you a 0 to 100 readiness score, a peer benchmark, and your priority gaps mapped to the rules in minutes — a fast way to see whether your governance kept pace with your move.",
+          "Start with the free Governance Score. It gives you a 0 to 100 readiness score, and your priority gaps mapped to the rules in minutes — a fast way to see whether your governance kept pace with your move.",
       },
       {
         question: "Are you actually based in South Florida?",

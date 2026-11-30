@@ -60,7 +60,7 @@ const LawFirmsPage = () => (
     <section className="py-24 lg:py-32 bg-background">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Challenge</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Challenge</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">Why Governance Is a Professional Obligation — And an Operational Advantage.</h2>
           <p className="text-muted-foreground leading-relaxed mb-4">Law firms that invest in governance that is run and checked in practice build a durable advantage: they protect client confidentiality more reliably, respond to breaches more effectively, and demonstrate to sophisticated clients that their data is being protected at the technical level — not just the policy level.</p>
           <p className="text-muted-foreground leading-relaxed">Beyond professional responsibility, law firms face an expanding threat landscape. Attackers specifically target law firms for the high-value client data they hold. Ransomware attacks against legal practices have increased significantly. And the adoption of AI tools — for research, drafting, document review, and client communication — has introduced new confidentiality, privilege, and ethical risks that most firms have not yet formally assessed.</p>
@@ -84,7 +84,7 @@ const LawFirmsPage = () => (
     <section className="py-24 lg:py-32 bg-muted">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Technical Capabilities</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Technical Capabilities</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">What Centience Manages Inside Law Firms</h2>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

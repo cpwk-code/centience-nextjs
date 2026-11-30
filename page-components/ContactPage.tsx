@@ -131,16 +131,13 @@ const ContactPage = () => {
               <div className="gold-line" />
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-[3.25rem] font-display font-extrabold leading-[1.1] mb-6">
-              Let's Talk About What Governance Looks Like{" "}
-              <span className="text-gradient-gold">for Your Organization.</span>
+              Talk to{" "}
+              <span className="text-gradient-gold">Centience.</span>
             </h1>
             <p className="text-lg leading-relaxed opacity-70 max-w-2xl mx-auto">
-              Whether you are responding to an upcoming regulatory examination, deploying AI across
-              your organization, or simply trying to understand where your governance gaps are — the
-              right starting point is a conversation. Centience serves regulated organizations across
-              financial services, healthcare, private equity, legal, accounting, and non-profit sectors.
-              Every engagement starts with a governance assessment — a clear picture of where you
-              stand, delivered instantly.
+              Whether you are changing IT providers, preparing for an examination, putting AI to work or
+              trying to see where your gaps are, the right starting point is a 30-minute conversation. No
+              system access is needed for the first call. Existing clients can reach support directly.
             </p>
           </motion.div>
         </div>
@@ -178,26 +175,26 @@ const ContactPage = () => {
       <section className="py-16 lg:py-20 bg-background">
         <div className="container mx-auto">
           <div className="max-w-2xl mx-auto mb-12 text-center">
-            <div className="flex items-center justify-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Three Ways to Engage</p><div className="gold-line" /></div>
+            <div className="flex items-center justify-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">How can we help?</p><div className="gold-line" /></div>
           </div>
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }} className="card-premium p-8 text-center">
               <div className="w-12 h-12 rounded-full bg-accent/10 text-accent flex items-center justify-center mx-auto mb-5"><CheckCircle className="w-6 h-6" /></div>
-              <h3 className="font-display font-bold text-primary text-lg mb-3">I want to understand my governance gaps</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed mb-5">Start with the governance assessment. No commitment required. Instant results — your score in minutes.</p>
-              <a href="/assessments/governance-score" className="inline-flex items-center gap-2 text-accent font-semibold text-sm hover:opacity-80 transition-opacity">Get Your Free Governance Score <ArrowRight className="w-4 h-4" /></a>
+              <h3 className="font-display font-bold text-primary text-lg mb-3">I'm looking for IT, security or AI governance</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed mb-5">Book a 30-minute review: pick a time on our calendar or send a request. No system access needed.</p>
+              <a href="/book-review" className="inline-flex items-center gap-2 text-gold-ink font-semibold text-sm hover:opacity-80 transition-opacity">Book a 30-minute review <ArrowRight className="w-4 h-4" /></a>
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.1 }} className="card-premium p-8 text-center">
               <div className="w-12 h-12 rounded-full bg-accent/10 text-accent flex items-center justify-center mx-auto mb-5"><Phone className="w-6 h-6" /></div>
-              <h3 className="font-display font-bold text-primary text-lg mb-3">I'm preparing for an examination or audit</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed mb-5">Call us directly. Examination timelines are specific and we will tell you honestly what is achievable in the time available.</p>
-              <a href="tel:+18779457177" className="inline-flex items-center gap-2 text-accent font-semibold text-sm hover:opacity-80 transition-opacity"><Phone className="w-4 h-4" /> (877) 945-7177</a>
+              <h3 className="font-display font-bold text-primary text-lg mb-3">I'm an existing client</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed mb-5">Email support, schedule a support session or, for urgent issues, call us.</p>
+              <a href="/support" className="inline-flex items-center gap-2 text-gold-ink font-semibold text-sm hover:opacity-80 transition-opacity">Get client support <ArrowRight className="w-4 h-4" /></a>
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.2 }} className="card-premium p-8 text-center">
               <div className="w-12 h-12 rounded-full bg-accent/10 text-accent flex items-center justify-center mx-auto mb-5"><Building2 className="w-6 h-6" /></div>
               <h3 className="font-display font-bold text-primary text-lg mb-3">I'm a partner or advisor</h3>
               <p className="text-sm text-muted-foreground leading-relaxed mb-5">Contact us through the form or call directly. We will walk you through the co-delivery model.</p>
-              <a href="/partners" className="inline-flex items-center gap-2 text-accent font-semibold text-sm hover:opacity-80 transition-opacity">Contact Us About Partnership <ArrowRight className="w-4 h-4" /></a>
+              <a href="/partners" className="inline-flex items-center gap-2 text-gold-ink font-semibold text-sm hover:opacity-80 transition-opacity">Contact Us About Partnership <ArrowRight className="w-4 h-4" /></a>
             </motion.div>
           </div>
         </div>
@@ -206,12 +203,12 @@ const ContactPage = () => {
       {/* What Happens Next */}
       <section className="py-16 lg:py-20 bg-muted">
         <div className="container mx-auto max-w-3xl">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What Happens Next</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What Happens Next</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">No Pressure. No Obligation. A Straight Conversation.</h2>
-          <p className="text-muted-foreground leading-relaxed mb-4">When you contact Centience, you will hear back within one business day. We will ask a few questions about your organization, your regulatory environment, and what is prompting the conversation. Then we will tell you honestly whether a governance assessment makes sense and what it would cover.</p>
-          <p className="text-muted-foreground leading-relaxed mb-8">If it does — most assessments complete in minutes and you leave with a clear, prioritized roadmap regardless of whether you engage further.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">When you contact Centience, you will hear back within one business day. We will ask a few questions about your organization, your regulatory environment, and what is prompting the conversation. Then we will tell you honestly which engagement model fits, if any, and what a scoped review of your systems would cover.</p>
+          <p className="text-muted-foreground leading-relaxed mb-8">Prefer to start on your own? The free Governance Score is a self-reported questionnaire that helps you decide where to look first.</p>
           <blockquote className="border-l-4 border-accent pl-5 py-3 bg-card rounded-r-lg">
-            <p className="text-primary font-semibold leading-relaxed">This is where most firms stop — at the assessment. This is where Centience starts.</p>
+            <p className="text-primary font-semibold leading-relaxed">No pressure, no obligation, and a clear next step either way.</p>
           </blockquote>
         </div>
       </section>
@@ -219,19 +216,19 @@ const ContactPage = () => {
       {/* Main Content */}
       <section className="py-20 bg-background">
         <div className="container mx-auto">
-          <div className="grid lg:grid-cols-5 gap-12 lg:gap-16">
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16">
 
             {/* Form */}
             <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="lg:col-span-3"
+              className="lg:col-span-3 min-w-0"
             >
               <div className="card-premium p-8 lg:p-10">
                 <h2 className="text-2xl lg:text-3xl font-display font-bold text-primary mb-2">Get in Touch</h2>
-                <p className="text-muted-foreground mb-8">Fill out the form below and we&apos;ll get back to you within 24 hours.</p>
+                <p className="text-muted-foreground mb-8">Fill out the form below and we&apos;ll get back to you within one business day.</p>
 
                 {status === "success" ? (
                   <motion.div
@@ -244,7 +241,7 @@ const ContactPage = () => {
                     </div>
                     <h3 className="text-2xl font-display font-bold text-primary">Message Received</h3>
                     <p className="text-muted-foreground max-w-sm">
-                      Thank you for reaching out. A Centience specialist will contact you within 24 hours.
+                      Thank you for reaching out. A Centience specialist will contact you within one business day.
                     </p>
                     <button
                       onClick={() => setStatus("idle")}
@@ -399,11 +396,11 @@ const ContactPage = () => {
 
             {/* Sidebar */}
             <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="lg:col-span-2 space-y-6"
+              className="lg:col-span-2 space-y-6 min-w-0"
             >
               <div>
                 <h3 className="text-xl font-display font-bold text-primary mb-4 flex items-center gap-2">
@@ -414,8 +411,8 @@ const ContactPage = () => {
                   {locations.map((location, index) => (
                     <motion.div
                       key={location.name}
-                      initial={{ opacity: 0, x: 20 }}
-                      whileInView={{ opacity: 1, x: 0 }}
+                      initial={{ opacity: 0, y: 12 }}
+                      whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true }}
                       transition={{ delay: 0.3 + index * 0.1 }}
                       className="card-premium p-5"

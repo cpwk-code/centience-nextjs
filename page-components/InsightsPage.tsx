@@ -125,7 +125,7 @@ const InsightsPage = () => {
           <div className="max-w-2xl mb-16">
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Guides</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Guides</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
               Downloadable Governance Guides
@@ -170,7 +170,7 @@ const InsightsPage = () => {
           <div className="max-w-2xl mb-16">
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Assessments</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Assessments</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
               Governance Assessments by Industry

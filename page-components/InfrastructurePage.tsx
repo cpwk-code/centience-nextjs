@@ -76,7 +76,7 @@ const InfrastructurePage = () => (
                 "One team for IT, security and the evidence behind them",
                 "Reporting your CCO can use, not just ticket counts",
                 "A team that knows regulated firms",
-                "Planned handover from your current provider",
+                "A planned handover from your current provider",
               ].map((t) => (
                 <li key={t} className="flex gap-3">
                   <Check size={16} className="text-gold mt-0.5 shrink-0" />
@@ -95,7 +95,7 @@ const InfrastructurePage = () => (
           <div className="max-w-3xl mb-12">
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What we run</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What we run</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
               Everything your team uses, managed and documented.
@@ -130,7 +130,7 @@ const InfrastructurePage = () => (
           <div className="max-w-3xl mb-10">
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The difference</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The difference</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
               The same work, run so it leaves a record.
@@ -169,13 +169,13 @@ const InfrastructurePage = () => (
           <div className="max-w-3xl mb-10">
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Switching providers</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Switching providers</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-4 leading-tight">
               A planned handover, not a scramble.
             </h2>
             <p className="text-lg text-muted-foreground">
-              Your current provider stays in place until the handover is complete. Prefer to keep them?{" "}
+              We coordinate a planned handover with you and your current provider. Prefer to keep them?{" "}
               <Link href="/co-management" className="text-accent font-semibold">See co-managed IT</Link>.
             </p>
           </div>

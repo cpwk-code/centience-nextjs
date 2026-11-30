@@ -150,7 +150,7 @@ const PartnerProgramPage = () => (
         <div className="max-w-3xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What We Hear</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What We Hear</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
             You Can Design the Control. Proving It Operated Is a Different Job.
@@ -177,7 +177,7 @@ const PartnerProgramPage = () => (
         <div className="max-w-3xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Platform</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Platform</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
             One Engine Across the Whole Control Set
@@ -218,7 +218,7 @@ const PartnerProgramPage = () => (
         <div className="max-w-2xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Who This Is Built For</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Who This Is Built For</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">Partner Types</h2>
         </div>
@@ -242,7 +242,7 @@ const PartnerProgramPage = () => (
         <div className="max-w-2xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What Partners Get</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What Partners Get</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
             Access, Evidence, and a Line You Can Point To
@@ -270,7 +270,7 @@ const PartnerProgramPage = () => (
         <div className="max-w-2xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Process</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Process</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">How an Engagement Runs</h2>
           <p className="text-muted-foreground leading-relaxed">
@@ -296,7 +296,7 @@ const PartnerProgramPage = () => (
       <div className="container mx-auto max-w-3xl">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Our Commitment</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Our Commitment</p>
         </div>
         <h2 className="text-3xl font-display font-bold text-primary mb-5">Your Client. Your Relationship. Protected.</h2>
         <p className="text-muted-foreground leading-relaxed mb-4">

@@ -60,7 +60,7 @@ const PlatformSection = () => (
           <div className="rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-sm p-6 shadow-2xl">
             <div className="flex items-center justify-between mb-5">
               <p className="text-xs uppercase tracking-widest text-warm-white/50">Governance Score</p>
-              <span className="text-[10px] font-semibold text-accent bg-accent/15 rounded-full px-2 py-0.5">Live</span>
+              <span className="text-[10px] font-semibold text-accent bg-accent/15 rounded-full px-2 py-0.5">Sample dashboard</span>
             </div>
             <div className="flex items-center gap-5">
               <div className="relative w-24 h-24 shrink-0">
@@ -82,7 +82,7 @@ const PlatformSection = () => (
               </div>
             </div>
           </div>
-          <p className="text-center text-[11px] text-warm-white/35 mt-3">Illustrative — your dashboard reflects your live environment.</p>
+          <p className="text-center text-xs text-warm-white/65 mt-3">Sample data for illustration. Your dashboard reflects the systems you connect.</p>
         </motion.div>
       </div>
     </div>

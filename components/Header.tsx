@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation';
 import { Button } from "@/components/ui/button";
 import { Menu, X, ChevronDown, Phone } from "lucide-react";
+import { trackEvent } from "@/lib/analytics";
 import centienceLogoLight from "@/assets/centience-logo-light-v2.png";
 import centienceLogoDark from "@/assets/centience-logo-dark-v2.png";
 
@@ -126,7 +127,7 @@ const Navbar = () => {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-shadow duration-300 ${
         scrolled
           ? "bg-card/95 backdrop-blur-xl shadow-sm border-b border-border"
           : "shadow-sm"
@@ -138,7 +139,7 @@ const Navbar = () => {
           <img
             src={scrolled ? centienceLogoLight.src : centienceLogoDark.src}
             alt="Centience — AI & Technology Governance"
-            className="h-7 w-auto transition-opacity duration-300"
+            className="h-7 w-auto"
           />
         </Link>
 
@@ -171,7 +172,7 @@ const Navbar = () => {
           </a>
           <span className={`text-xs ${scrolled ? "text-foreground/20" : "text-warm-white/20"}`}>|</span>
           <Button variant="cta-nav" size="sm" asChild className="whitespace-nowrap shrink-0">
-            <Link href="/book-review">Book a 30-minute review</Link>
+            <Link href="/book-review" onClick={() => trackEvent("review_cta_click", { placement: "header" })}>Book a 30-minute review</Link>
           </Button>
         </div>
 
@@ -246,7 +247,7 @@ const Navbar = () => {
                 (877) 945-7177
               </a>
               <Button variant="cta" size="default" className="w-full" asChild>
-                <Link href="/book-review">Book a 30-minute review</Link>
+                <Link href="/book-review" onClick={() => trackEvent("review_cta_click", { placement: "header" })}>Book a 30-minute review</Link>
               </Button>
             </div>
           </nav>

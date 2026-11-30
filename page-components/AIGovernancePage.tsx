@@ -8,10 +8,10 @@ import { motion } from "framer-motion";
 import { ArrowRight, Brain, Eye, FileText, AlertTriangle, BarChart3, CheckCircle2, Cpu, Zap, Shield } from "lucide-react";
 
 const capabilities = [
-  { icon: Eye, title: "AI Usage Discovery", description: "Identify where AI tools and models are being used across the organization — sanctioned and unsanctioned — to establish visibility before governance. You cannot govern what you cannot see." },
+  { icon: Eye, title: "AI Usage Discovery", description: "See which AI tools your people use, approved or not: ChatGPT, Gemini, Claude, Grok, Microsoft Copilot, Perplexity and many others. Discovery draws on your identity provider's app approvals, sign-in activity and endpoint software inventory, for the systems you connect." },
   { icon: FileText, title: "AI Policy Development", description: "Develop AI usage policies, acceptable use guidelines, and governance frameworks tailored to your industry's regulatory requirements and your organization's specific AI deployment profile." },
   { icon: AlertTriangle, title: "AI Risk Assessment", description: "Evaluate AI-related risks including data privacy, model bias, vendor dependency, and regulatory exposure across all AI tools and platforms in your environment." },
-  { icon: Zap, title: "Ongoing AI Monitoring", description: "Continuous monitoring of AI usage across your organization — so new tools, new use cases, and new vendor AI integrations are captured and governed as they emerge, not discovered during an examination." },
+  { icon: Zap, title: "Ongoing AI Monitoring", description: "Ongoing monitoring of AI usage in the systems you connect, so new tools, new use cases and new vendor AI features are picked up and governed as they appear, not found during an examination. Where providers offer enterprise usage and compliance data, we bring it into the same record." },
   { icon: BarChart3, title: "Executive and Board Reporting", description: "Structured AI governance reporting for leadership and boards, translating technical AI risk into business-level oversight metrics that regulators and directors can evaluate and act on." },
   { icon: Cpu, title: "AI Implementation", description: "Deploy approved AI tools inside your governed infrastructure — ensuring every tool is configured, documented, and integrated within your governance framework from day one." },
 ];
@@ -53,14 +53,14 @@ const AIGovernancePage = () => (
             Regulated organizations that govern AI effectively do not just avoid enforcement risk — they gain a measurable operational advantage. They deploy AI faster, adopt new tools with confidence, and demonstrate to regulators and clients that their AI environment is supervised. The question is not whether to govern AI. It is whether your governance program is run and checked in practice or just documented.
           </p>
           <p className="text-lg leading-relaxed opacity-70 mb-6 max-w-2xl">
-            Centience discovers AI usage across your organization, builds governance frameworks aligned to your regulatory requirements, and monitors compliance continuously — technically, not theoretically.
+            Centience finds the AI tools in use across the systems you connect, from ChatGPT, Gemini, Claude and Grok to Copilot and many others, builds governance aligned to your regulatory requirements, and keeps monitoring as usage changes.
           </p>
           <p className="text-base leading-relaxed opacity-60 mb-10 max-w-2xl italic">
             Governed AI is not a constraint on modernization. It is what makes modernization sustainable.
           </p>
           <div className="flex flex-wrap gap-4">
             <Button variant="cta" size="xl" asChild>
-              <Link href="/assessments/governance-score">Get Your Free Governance Score <ArrowRight size={16} /></Link>
+              <Link href="/book-review?intent=ai">Book a 30-minute review <ArrowRight size={16} /></Link>
             </Button>
           </div>
           <p className="text-sm opacity-50 mt-5">
@@ -80,7 +80,7 @@ const AIGovernancePage = () => (
           <div>
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What Governed AI Enables</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What Governed AI Enables</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
               AI Adoption Is a Competitive Advantage — When Governance Keeps Pace.
@@ -108,13 +108,13 @@ const AIGovernancePage = () => (
       <div className="container mx-auto max-w-3xl">
         <div className="flex items-center gap-3 mb-4">
           <div className="gold-line" />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">What Regulators Now Require</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">What Regulators Now Require</p>
         </div>
         <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">
           AI Is Now an Examination Priority. The Governance Gap Has a Price Tag.
         </h2>
         <p className="text-muted-foreground leading-relaxed mb-4">
-          FINRA's 2026 Annual Regulatory Oversight Report introduced a dedicated Generative AI section for the first time — requiring documented governance over AI use cases, model risks, vendor oversight, and AI-enabled communications capture. The SEC's FY2026 examination priorities explicitly flag AI technologies and automated investment tools as primary focus areas for broker-dealers and investment advisers.
+          FINRA's 2026 Annual Regulatory Oversight Report highlights how existing supervision, communications and recordkeeping obligations apply to firms' use of generative AI. The report does not create new requirements, but it shows where examiners look: AI use cases, model risk, vendor oversight and AI-enabled communications. The SEC's FY2026 examination priorities explicitly flag AI technologies and automated investment tools as primary focus areas for broker-dealers and investment advisers.
         </p>
         <p className="text-muted-foreground leading-relaxed">
           Employees are using AI tools across your organization today. Without a governance framework, every AI tool is a potential regulatory liability — and regulators are now asking for documentation of how it is being supervised.
@@ -128,7 +128,7 @@ const AIGovernancePage = () => (
         <div className="max-w-2xl mb-16">
           <div className="flex items-center gap-3 mb-4">
             <div className="gold-line" />
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The AI Governance Program</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The AI Governance Program</p>
           </div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">What Centience Delivers</h2>
         </div>
@@ -153,7 +153,7 @@ const AIGovernancePage = () => (
           <div>
             <div className="flex items-center gap-3 mb-4">
               <div className="gold-line" />
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Standards Alignment</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Standards Alignment</p>
             </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5 leading-tight">Aligned With Leading AI Governance Standards</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
@@ -240,15 +240,18 @@ const AIGovernancePage = () => (
     <section className="section-navy py-20 lg:py-28">
       <div className="container mx-auto text-center max-w-2xl">
         <h2 className="text-3xl md:text-4xl font-display font-bold mb-5">Governed AI Is Not a Constraint on Modernization. It Is What Makes Modernization Sustainable.</h2>
-        <p className="text-lg opacity-70 mb-6">Our AI governance assessment identifies AI usage across your environment, evaluates governance gaps, and delivers a prioritized roadmap to regulatory readiness — typically instantly.</p>
+        <p className="text-lg opacity-70 mb-6">Book a 30-minute review to talk through how your firm uses AI today and what oversight it needs. No system access is needed for the first call. Finding the AI tools actually in use is part of a scoped review of the systems you connect.</p>
         <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm opacity-50 mb-10">
           <span>✓ No commitment required</span>
-          <span>✓ Results instantly</span>
-          <span>✓ documented track record of successful outcomes</span>
+          <span>✓ No system access needed</span>
+          <span>✓ A clear next step</span>
         </div>
         <Button variant="cta" size="xl" asChild>
-          <Link href="/assessments/governance-score">Get Your Free Governance Score <ArrowRight size={16} /></Link>
+          <Link href="/book-review?intent=ai">Book a 30-minute review <ArrowRight size={16} /></Link>
         </Button>
+        <p className="text-sm mt-4">
+          <Link href="/assessments/governance-score" className="text-gold hover:text-gold/80 font-semibold">Or take the self-reported Governance Score</Link>
+        </p>
         <p className="text-sm opacity-50 mt-5">
           Or call us directly:{" "}
           <a href="tel:+18779457177" className="text-gold hover:text-gold/80 transition-colors font-semibold">

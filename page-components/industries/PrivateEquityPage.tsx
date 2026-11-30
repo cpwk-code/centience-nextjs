@@ -64,7 +64,7 @@ const PrivateEquityPage = () => (
     <section className="py-24 lg:py-32 bg-background">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">The Challenge</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">The Challenge</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">Why Governance Drives Portfolio Value.</h2>
           <p className="text-muted-foreground leading-relaxed mb-4">Firms that govern technology across the portfolio — not just at the firm level — enter exit processes with a material advantage. Governance documentation is ready. Cybersecurity posture is defensible. AI usage is supervised. Due diligence does not surface surprises.</p>
           <p className="text-muted-foreground leading-relaxed">Beyond exit value, portfolio governance reduces regulatory exposure for registered investment advisers, protects LP relationships, and gives portfolio company management teams the governance infrastructure they need to scale without creating undisclosed risk.</p>
@@ -83,7 +83,7 @@ const PrivateEquityPage = () => (
     <section className="py-24 lg:py-32 bg-muted">
       <div className="container mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Technical Capabilities</p></div>
+          <div className="flex items-center gap-3 mb-4"><div className="gold-line" /><p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-ink">Technical Capabilities</p></div>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mb-5">What Centience Delivers for Private Equity Firms and Their Portfolios</h2>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

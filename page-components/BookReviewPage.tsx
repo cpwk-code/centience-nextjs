@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { trackEvent } from "@/lib/analytics";
 
 /** Microsoft Bookings, via the branded redirect in app/book/[person]/route.ts. */
 const BOOKING_URL = "/book/orvillem";
@@ -75,6 +76,7 @@ const BookReviewPage = () => {
         return;
       }
       setSent(true);
+      trackEvent("review_request_submitted", { intent });
     } catch {
       toast.error("We could not send your request. Please call (877) 945-7177.");
     } finally {
@@ -120,7 +122,7 @@ const BookReviewPage = () => {
               ))}
             </ol>
             <Button variant="cta" size="lg" asChild className="w-full">
-              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent("calendar_handoff_click", { intent })}>
                 <CalendarClock size={18} /> Choose a time now
               </a>
             </Button>
@@ -135,10 +137,10 @@ const BookReviewPage = () => {
                 <CheckCircle2 size={40} className="text-accent mx-auto mb-4" />
                 <h2 className="font-display font-bold text-primary text-2xl mb-2">Request received.</h2>
                 <p className="text-muted-foreground mb-6">
-                  We will reply by email to arrange a time. If you would rather pick one yourself now, use the calendar.
+                  We will reply by email within one business day to arrange a time. If you would rather pick one yourself now, use the calendar.
                 </p>
                 <Button variant="cta" asChild>
-                  <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+                  <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent("calendar_handoff_click", { intent, placement: "after_request" })}>
                     Choose a time <ArrowRight size={16} />
                   </a>
                 </Button>
@@ -147,7 +149,7 @@ const BookReviewPage = () => {
               <form onSubmit={submit} className="space-y-5">
                 <div>
                   <h2 className="font-display font-bold text-primary text-2xl mb-1">Or send us a request</h2>
-                  <p className="text-sm text-muted-foreground">We reply by email to find a time that works.</p>
+                  <p className="text-sm text-muted-foreground">We reply by email within one business day to find a time that works.</p>
                 </div>
                 <fieldset>
                   <legend className="text-sm font-semibold mb-2">What is this about?</legend>
