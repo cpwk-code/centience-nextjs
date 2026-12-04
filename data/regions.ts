@@ -44,9 +44,9 @@ export const regions: Region[] = [
     latitude: 40.7614,
     longitude: -73.9776,
     alsoServing: ['Manhattan', 'Westchester', 'White Plains', 'Long Island', 'Northern New Jersey'],
-    metaTitle: 'AI Governance New York | NYDFS Part 500 & SEC Readiness | Centience',
+    metaTitle: 'AI Governance in New York: NYDFS Part 500 & SEC | Centience',
     metaDescription:
-      'Technology and AI governance for New York firms carrying both federal and NYDFS obligations. Part 500 certification evidence, SEC and FINRA recordkeeping, operated continuously.',
+      'Technology and AI governance for New York firms with federal and NYDFS obligations: Part 500 certification evidence plus SEC and FINRA record retention.',
     keywords: [
       'AI governance New York',
       'NYDFS Part 500 compliance',
@@ -117,9 +117,9 @@ export const regions: Region[] = [
     latitude: 41.0262,
     longitude: -73.6282,
     alsoServing: ['Stamford', 'Westport', 'Darien', 'New Canaan', 'Norwalk'],
-    metaTitle: 'AI Governance Greenwich & Stamford CT | Fund Manager Compliance | Centience',
+    metaTitle: 'AI Governance for Greenwich & Stamford Firms | Centience',
     metaDescription:
-      'Technology and AI governance for Connecticut fund managers and advisers. Connecticut safe-harbor-qualifying written programs, institutional due diligence readiness, operated continuously.',
+      'Technology and AI governance for Connecticut fund managers and advisers: written security programs, institutional due diligence readiness, current evidence.',
     keywords: [
       'AI governance Greenwich CT',
       'technology governance Stamford',
@@ -189,9 +189,9 @@ export const regions: Region[] = [
     latitude: 25.7617,
     longitude: -80.1918,
     alsoServing: ['Fort Lauderdale', 'West Palm Beach', 'Boca Raton', 'Palm Beach Gardens', 'Coral Gables'],
-    metaTitle: 'AI Governance Miami & South Florida | Relocated Fund Compliance | Centience',
+    metaTitle: 'AI Governance in Miami & South Florida | Centience',
     metaDescription:
-      'Technology and AI governance for South Florida investment firms and healthcare organizations. Multi-state obligations, retained registrations, HIPAA, operated continuously.',
+      'Technology and AI governance for South Florida investment firms and healthcare organizations: multi-state obligations, retained registrations and HIPAA.',
     keywords: [
       'AI governance Miami',
       'technology governance South Florida',

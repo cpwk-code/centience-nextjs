@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     url,
     type: "website",
     siteName: "Centience",
+    images: [{ url: "https://centience.ai/og-image.png", width: 1200, height: 630, alt: "Centience" }],
   },
 };
 

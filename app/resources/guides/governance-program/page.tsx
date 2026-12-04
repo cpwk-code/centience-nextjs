@@ -4,14 +4,14 @@ import { GUIDE_CONTENT } from '@/data/guideContent';
 
 export const metadata: Metadata = {
   title: "Technology Governance Program Guide | Centience",
-  description: "The Centience governance model — Assessment, Roadmap, and Program — built around your specific regulatory obligations.",
+  description: "How the Centience governance program works, from assessment and roadmap to ongoing operation, built around the regulatory obligations your firm carries.",
   keywords: ["technology governance program", "governance program guide", "compliance program guide", "technology governance model"],
   alternates: {
     canonical: "https://centience.ai/resources/guides/governance-program",
   },
   openGraph: {
     title: "Technology Governance Program Guide | Centience",
-    description: "The Centience governance model — Assessment, Roadmap, and Program — built around your specific regulatory obligations.",
+    description: "How the Centience governance program works, from assessment and roadmap to ongoing operation, built around the regulatory obligations your firm carries.",
     url: "https://centience.ai/resources/guides/governance-program",
     type: 'website',
     siteName: 'Centience',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "Technology Governance Program Guide | Centience",
-    description: "The Centience governance model — Assessment, Roadmap, and Program — built around your specific regulatory obligations.",
+    description: "How the Centience governance program works, from assessment and roadmap to ongoing operation, built around the regulatory obligations your firm carries.",
     images: ["https://centience.ai/og-guide-governance-program.png"],
   },
 };

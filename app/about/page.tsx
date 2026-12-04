@@ -3,14 +3,14 @@ import AboutPage from '@/page-components/AboutPage';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "About Centience — Built From 20 Years Inside Regulated Organizations",
-  description: "Centience was founded by Orville Matias — builder of OfficeSafe, scaled to 5,000+ healthcare practices before acquisition by Rectangle Health.",
+  title: "About Centience: 20 Years Inside Regulated Organizations",
+  description: "Centience was founded by Orville Matias, builder of OfficeSafe, which scaled to 5,000+ healthcare practices before its acquisition by Rectangle Health.",
   keywords: ["Centience about","Orville Matias","OfficeSafe","technology governance firm","AI governance company","regulated industries governance","continuous technology governance","documented track record of successful outcomes"],
   alternates: {
     canonical: "https://centience.ai/about",
   },
   openGraph: {
-    title: "About Centience — Built From 20 Years Inside Regulated Organizations",
+    title: "About Centience: 20 Years Inside Regulated Organizations",
     description: "Centience was founded by Orville Matias — builder of OfficeSafe (5,000+ healthcare practices, acquired by Rectangle Health). 20+ years governing regulated IT. documented track record of successful outcomes. Continuous AI and technology governance.",
     url: "https://centience.ai/about",
     type: 'website',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "About Centience — Built From 20 Years Inside Regulated Organizations",
+        alt: "About Centience: 20 Years Inside Regulated Organizations",
       },
     ],
   },

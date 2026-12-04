@@ -4,14 +4,14 @@ import { privateEquityFaqs, buildFaqSchema } from '@/data/industryFaqs';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Portfolio-Level AI & Technology Governance for Private Equity | Centience",
-  description: "Portfolio-level governance from hold period through exit. SEC examination readiness. Due diligence support. Governance that protects portfolio value.",
+  title: "AI & Technology Governance for Private Equity | Centience",
+  description: "Portfolio-level technology governance from hold period through exit: SEC exam readiness, LP due diligence support and governance that protects deal value.",
   keywords: ["private equity AI governance","PE portfolio technology governance","SEC registered investment adviser compliance","portfolio company governance","PE exit due diligence technology","private equity cybersecurity governance","portfolio AI governance","PE firm SEC examination"],
   alternates: {
     canonical: "https://centience.ai/industries/private-equity",
   },
   openGraph: {
-    title: "Portfolio-Level AI & Technology Governance for Private Equity | Centience",
+    title: "AI & Technology Governance for Private Equity | Centience",
     description: "Centience delivers portfolio-level governance for PE firms — firm-level SEC compliance through portfolio company technology baseline. Governance built during hold period protects value at exit. Due diligence support included.",
     url: "https://centience.ai/industries/private-equity",
     type: 'website',
@@ -21,14 +21,14 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Portfolio-Level AI & Technology Governance for Private Equity | Centience",
+        alt: "AI & Technology Governance for Private Equity | Centience",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: "AI & Technology Governance for Private Equity | Centience",
-    description: "Portfolio-level governance from hold period through exit. SEC examination readiness. Due diligence support. Governance that protects portfolio value.",
+    description: "Portfolio-level technology governance from hold period through exit: SEC exam readiness, LP due diligence support and governance that protects deal value.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

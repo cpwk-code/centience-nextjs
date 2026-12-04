@@ -4,7 +4,7 @@ import { GUIDE_CONTENT } from '@/data/guideContent';
 
 export const metadata: Metadata = {
   title: "AI Governance Guide for Regulated Organizations | Centience",
-  description: "A practical framework for governing AI tools under SEC, FINRA, and HIPAA requirements. Download the free AI Governance Guide from Centience.",
+  description: "A practical framework for governing AI tools under SEC, FINRA and HIPAA requirements: approved tools, data boundaries and supervision. Free from Centience.",
   keywords: ["AI governance guide", "AI governance SEC", "AI governance FINRA", "AI governance HIPAA", "regulated organizations AI"],
   alternates: {
     canonical: "https://centience.ai/resources/guides/ai-governance",

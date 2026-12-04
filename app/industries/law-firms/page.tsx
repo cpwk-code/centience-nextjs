@@ -4,14 +4,14 @@ import { lawFirmsFaqs, buildFaqSchema } from '@/data/industryFaqs';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Legal AI Governance & Technology Governance for Law Firms | Centience",
-  description: "AI governance for legal practice. Client confidentiality protected. Privilege risk managed. ABA and state bar professional responsibility alignment.",
+  title: "AI & Technology Governance for Law Firms | Centience",
+  description: "AI governance for legal practice: client confidentiality protected, privilege risk managed, and controls aligned with ABA and state bar ethics obligations.",
   keywords: ["legal AI governance","law firm AI governance","ABA technology governance","attorney client confidentiality governance","legal cybersecurity governance","law firm data security","state bar technology requirements","legal technology governance","law firm AI compliance","privilege risk AI"],
   alternates: {
     canonical: "https://centience.ai/industries/law-firms",
   },
   openGraph: {
-    title: "Legal AI Governance & Technology Governance for Law Firms | Centience",
+    title: "AI & Technology Governance for Law Firms | Centience",
     description: "Centience governs AI adoption in legal practice — protecting client confidentiality, managing privilege risk, and meeting ABA and state bar professional responsibility requirements. Governance that is run, checked, and documented for law firms deploying AI.",
     url: "https://centience.ai/industries/law-firms",
     type: 'website',
@@ -21,14 +21,14 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Legal AI Governance & Technology Governance for Law Firms | Centience",
+        alt: "AI & Technology Governance for Law Firms | Centience",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: "Legal AI Governance for Law Firms | Centience",
-    description: "AI governance for legal practice. Client confidentiality protected. Privilege risk managed. ABA and state bar professional responsibility alignment.",
+    description: "AI governance for legal practice: client confidentiality protected, privilege risk managed, and controls aligned with ABA and state bar ethics obligations.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

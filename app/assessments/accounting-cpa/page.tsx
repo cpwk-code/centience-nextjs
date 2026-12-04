@@ -4,14 +4,14 @@ import AccountingCpaAssessment from '@/page-components/assessments/AccountingCpa
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
   title: "Accounting & CPA Firm Governance Assessment | Centience",
-  description: "Free technology and AI governance assessment for accounting and CPA firms. Identify gaps relative to AICPA standards and SOC 2 requirements.",
+  description: "Free technology and AI governance assessment for accounting and CPA firms. Identify gaps against AICPA standards and SOC 2 criteria, and where to start.",
   keywords: ["accounting firm assessment","CPA governance assessment","AICPA assessment","SOC 2 assessment","accounting technology assessment"],
   alternates: {
     canonical: "https://centience.ai/assessments/accounting-cpa",
   },
   openGraph: {
     title: "Accounting & CPA Firm Governance Assessment | Centience",
-    description: "Free technology and AI governance assessment for accounting and CPA firms. Identify gaps relative to AICPA standards and SOC 2 requirements. Get your customized roadmap.",
+    description: "Free technology and AI governance assessment for accounting and CPA firms. Identify gaps against AICPA standards and SOC 2 criteria, and where to start. Get your customized roadmap.",
     url: "https://centience.ai/assessments/accounting-cpa",
     type: 'website',
     siteName: 'Centience',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "Accounting & CPA Firm Governance Assessment | Centience",
-    description: "Free technology and AI governance assessment for accounting and CPA firms. Identify gaps relative to AICPA standards and SOC 2 requirements. Get your customized roadmap.",
+    description: "Free technology and AI governance assessment for accounting and CPA firms. Identify gaps against AICPA standards and SOC 2 criteria, and where to start. Get your customized roadmap.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

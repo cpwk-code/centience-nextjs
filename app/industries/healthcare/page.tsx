@@ -4,14 +4,14 @@ import { healthcareFaqs, buildFaqSchema } from '@/data/industryFaqs';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "HIPAA-Compliant AI & Technology Governance for Healthcare | Centience",
+  title: "HIPAA AI & Technology Governance for Healthcare | Centience",
   description: "OfficeSafe heritage: 5,000+ healthcare practices governed. HIPAA-compliant AI governance for clinical and operational environments. Continuously enforced.",
   keywords: ["HIPAA AI governance","healthcare AI governance","HIPAA technology governance","clinical AI governance","healthcare cybersecurity governance","HIPAA compliance managed services","patient data governance","OfficeSafe","healthcare IT governance","OCR audit readiness","HIPAA technical safeguards"],
   alternates: {
     canonical: "https://centience.ai/industries/healthcare",
   },
   openGraph: {
-    title: "HIPAA-Compliant AI & Technology Governance for Healthcare | Centience",
+    title: "HIPAA AI & Technology Governance for Healthcare | Centience",
     description: "Centience governs AI adoption in clinical and operational healthcare environments — HIPAA-compliant from day one. OfficeSafe heritage: 5,000+ healthcare practices governed before acquisition by Rectangle Health. Continuously enforced. Audit-ready.",
     url: "https://centience.ai/industries/healthcare",
     type: 'website',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "HIPAA-Compliant AI & Technology Governance for Healthcare | Centience",
+        alt: "HIPAA AI & Technology Governance for Healthcare | Centience",
       },
     ],
   },

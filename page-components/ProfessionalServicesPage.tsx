@@ -21,7 +21,6 @@ import {
   RefreshCw,
   Server,
   UserCheck,
-  Loader2,
   Phone
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -36,7 +35,7 @@ import KeyFacts from "@/components/KeyFacts";
 import { useCMSIndustries } from "@/hooks/useCMS";
 
 const ProfessionalServicesPage = () => {
-  const { industries, isLoading } = useCMSIndustries();
+  const { industries } = useCMSIndustries();
   const industry = industries.find(ind => ind.slug === 'professional-services');
 
   // Default SEO values (fallback)
@@ -177,14 +176,8 @@ const ProfessionalServicesPage = () => {
     "Reliable System Availability"
   ];
 
-  if (isLoading) {
-    return (
-      <div className="min-h-screen bg-background flex items-center justify-center">
-        <Loader2 className="w-8 h-8 animate-spin text-gold" />
-      </div>
-    );
-  }
-
+  // Render the page with built-in defaults while CMS data loads, so the
+  // server-rendered HTML carries the real content and H1 (not a spinner).
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">
       <SEO

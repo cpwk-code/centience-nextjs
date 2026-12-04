@@ -12,8 +12,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
   // ── Lovable defaults (extracted from <SEO> component at sync time) ──────
   const baseMetadata: Metadata = {
-  title: "Contact Centience — AI & Technology Governance for Regulated Firms",
-  description: "Contact Centience to discuss the Governance Program for your regulated organization — AI governance, cybersecurity, data, and infrastructure oversight. Offices in New York and South Florida.",
+  title: "Contact Centience: Managed IT, Security & AI Governance",
+  description: "Talk to Centience about managed IT, cybersecurity and AI governance for your regulated firm. Book a 30-minute review or call us; we reply in one business day.",
   keywords: ["contact Centience", "AI governance contact", "technology governance program", "cybersecurity governance", "regulated industries governance", "SEC FINRA governance", "HIPAA governance", "governance readiness review"],
   robots: "index, follow",
   alternates: {

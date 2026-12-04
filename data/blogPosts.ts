@@ -150,8 +150,8 @@ What did the SEC find missing in the M Holdings case? | According to the SEC's s
     image: "/assets/blog/centience-findings-accountability-gap-v2.png",
     author: "Orville Matias",
     date: "October 2026",
-    metaTitle: "Who Chases the Finding? Remediation Accountability in Compliance Programs | Centience",
-    metaDescription: "Compliance programs fail at follow-through, not detection. What SEC Rule 206(4)-7, FINRA 3110/3120 and NYDFS 500.17 require about implementation, why findings sit unfixed, and how to assign accountability that holds.",
+    metaTitle: "Who Chases the Finding? Remediation Accountability",
+    metaDescription: "Compliance programs fail at follow-through, not detection. What Rule 206(4)-7, FINRA 3110/3120 and NYDFS 500.17 say about fixing findings, and who owns them.",
     content: `
 [STAT_CARDS]
 4 Years | How Long Two Sigma's Known Flaw Sat | Identified by March 2019, addressed August 2023
@@ -273,8 +273,8 @@ What evidence should a remediation record contain? | When the finding was raised
     image: "/assets/blog/centience-vendor-due-diligence-third-party-risk-v2.png",
     author: "Orville Matias",
     date: "September 2026",
-    metaTitle: "Vendor Due Diligence in 2026: Reg S-P, FINRA 21-29, and What Assessors Test | Centience",
-    metaDescription: "Amended Reg S-P service provider oversight, the 72-hour breach notice expectation, and FINRA Notice 21-29's four phases. What vendor due diligence questionnaires actually test and how to build an evidence record you can reuse.",
+    metaTitle: "Vendor Due Diligence: Reg S-P and FINRA 21-29 | Centience",
+    metaDescription: "Reg S-P service provider oversight, the 72-hour notice and FINRA Notice 21-29's four phases: what vendor questionnaires test and how to build reusable evidence.",
     content: `
 [STAT_CARDS]
 72 Hours | Reg S-P Service Provider Notice | Policies must be reasonably designed to obtain breach notification from providers this quickly
@@ -411,8 +411,8 @@ What is the difference between a finding being remediated and being verified? | 
     image: "/assets/blog/centience-ai-prompts-books-and-records-v2.png",
     author: "Orville Matias",
     date: "August 2026",
-    metaTitle: "AI Prompts Are Books and Records: SEC & FINRA Audit Trail Requirements | Centience",
-    metaDescription: "FINRA 4511 and SEC 17a-4 apply to AI prompts and outputs about firm business. Why most regulated firms cannot produce an AI audit trail, the Copilot sub-processor gap, and how to build defensible AI recordkeeping.",
+    metaTitle: "AI Prompts as Books and Records: SEC & FINRA | Centience",
+    metaDescription: "When FINRA 4511 and SEC 17a-4 reach AI prompts and outputs about firm business, why many firms cannot produce an AI audit trail, and how to assess workflows.",
     content: `
 [STAT_CARDS]
 3 Years | SEC Rule 17a-4 Retention | Business communications must be immutable, with the first two years readily accessible
@@ -517,8 +517,8 @@ Where should a firm start if it has none of this in place? | Start with the inve
     image: "/assets/blog/centience-ai-governance-operating-model.png",
     author: "Orville Matias",
     date: "July 2026",
-    metaTitle: "Mid-Year 2026 Compliance Check: 6 SEC & FINRA Technology-Governance Gaps | Centience",
-    metaDescription: "The six technology-governance gaps most likely to surface in a 2026 SEC or FINRA exam — MFA, immutable archiving, current WSPs, shadow AI, tested backups, and continuous evidence — and how regulated firms can close them.",
+    metaTitle: "6 SEC & FINRA Technology Gaps to Close in 2026 | Centience",
+    metaDescription: "Six technology gaps that commonly surface in SEC and FINRA exams: MFA, archiving, current WSPs, shadow AI, tested backups and evidence, and how to close them.",
     content: `
 [STAT_CARDS]
 June 3, 2026 | Reg S-P Deadline Passed | Smaller SEC-registered advisers are now in scope
@@ -605,8 +605,8 @@ How do I know which gaps apply to my firm? | Take the free Centience Governance 
     image: "/assets/blog/centience-reg-sp-june-2026-deadline.png",
     author: "Orville Matias",
     date: "July 2026",
-    metaTitle: "Reg S-P Compliance for Smaller RIAs: Post-Deadline Checklist | Centience",
-    metaDescription: "The June 3, 2026 SEC Reg S-P deadline for smaller RIAs under $1.5B AUM has passed. Learn exactly what incident response, vendor oversight, and customer notification requirements examiners now expect to be in place.",
+    metaTitle: "Reg S-P for Smaller RIAs: Post-Deadline Checklist",
+    metaDescription: "The June 3, 2026 Reg S-P compliance date for smaller firms has passed. A checklist for incident response, service provider oversight and customer notices.",
     content: `
 [STAT_CARDS]
 June 3 | Compliance Deadline | Smaller RIAs under $1.5B AUM
@@ -744,7 +744,7 @@ Centience delivers a Reg S-P readiness assessment and program build for smaller 
     author: "Orville Matias",
     date: "March 2026",
     metaTitle: "AI Governance Framework for HIPAA Compliance | Centience",
-    metaDescription: "Learn how to build an AI governance framework that satisfies HIPAA Privacy and Security Rule requirements. Practical steps for healthcare organizations deploying AI tools.",
+    metaDescription: "How to build an AI governance framework around HIPAA Privacy and Security Rule requirements, with practical steps for healthcare organizations using AI.",
     content: `
 AI tools are now embedded in clinical documentation, revenue cycle management, patient scheduling, and internal communications at healthcare organizations across the country. Most were deployed without a governance framework. That is the problem.
 
@@ -870,7 +870,7 @@ Schedule your AI Governance Assessment. Instant results — your score in minute
     image: "/assets/blog/centience-ai-governance-sec.png",
     author: "Orville Matias",
     date: "April 2026",
-    metaTitle: "AI Governance for SEC Registered Investment Advisers | Centience",
+    metaTitle: "AI Governance for SEC-Registered Advisers | Centience",
     metaDescription: "SEC examiners are reviewing AI governance at registered investment advisers. Learn what documentation, controls, and policies satisfy examination requirements.",
     content: `
 The SEC's Division of Examinations included AI in its 2024 and 2025 examination priorities. The 2026 examination cycle continues that focus. For registered investment advisers (RIAs), this is not an abstract regulatory development. Examiners are actively reviewing AI governance programs — or the absence of them — during routine inspections.
@@ -982,8 +982,8 @@ Schedule your AI Governance Assessment. We identify gaps before the examiner doe
     image: "/assets/blog/centience-ai-governance-finra.png",
     author: "Orville Matias",
     date: "April 2026",
-    metaTitle: "FINRA 2026 AI Governance Requirements for Broker-Dealers | Centience",
-    metaDescription: "FINRA's 2026 Annual Regulatory Oversight Report includes new GenAI governance requirements. Learn what broker-dealers must implement to satisfy examination expectations.",
+    metaTitle: "FINRA 2026 AI Expectations for Broker-Dealers | Centience",
+    metaDescription: "FINRA's 2026 oversight report addresses GenAI. What it describes, how existing supervision and recordkeeping rules apply, and what broker-dealers can do now.",
     content: `
 FINRA's 2026 Annual Regulatory Oversight Report, published in December 2025, added a dedicated Generative AI section for the first time in the report's history. This is a significant signal. When FINRA creates a standalone section on a topic in the AROR, it becomes an examination priority across the member firm population.
 
@@ -1075,7 +1075,7 @@ Schedule your AI Governance Assessment. We identify gaps before FINRA does.
     author: "Orville Matias",
     date: "April 2026",
     metaTitle: "Cybersecurity Governance for HIPAA Compliance | Centience",
-    metaDescription: "HIPAA Security Rule compliance requires technically enforced cybersecurity controls, not just documentation. Learn what a defensible cybersecurity governance program looks like for covered entities.",
+    metaDescription: "HIPAA Security Rule compliance takes implemented safeguards, not just documents. What a defensible cybersecurity governance program looks like for providers.",
     content: `
 Healthcare organizations are among the most targeted by ransomware groups and data extortion actors in the United States. The combination of high-value PHI, aging infrastructure, and compliance programs that prioritize documentation over technical enforcement creates an attractive target profile.
 
@@ -1181,7 +1181,7 @@ Schedule your AI Governance Assessment. We evaluate cybersecurity controls along
     author: "Orville Matias",
     date: "April 2026",
     metaTitle: "Cybersecurity Governance for SEC Regulated Firms | Centience",
-    metaDescription: "SEC cybersecurity rules expect registered investment advisers and broker-dealers to have cybersecurity programs that are implemented, not just written. Learn what the rules require and where firms fall short.",
+    metaDescription: "SEC rules expect advisers and broker-dealers to implement their cybersecurity programs, not just write them. What the rules require and where firms fall short.",
     content: `
 The SEC's cybersecurity regulatory activity between 2023 and 2026 has been more significant than any prior period in the agency's history. For SEC-regulated organizations — registered investment advisers, broker-dealers, and public companies — cybersecurity is now a formal regulatory compliance obligation with specific documentation, disclosure, and incident response requirements.
 
@@ -1281,8 +1281,8 @@ Schedule your AI Governance Assessment — we evaluate cybersecurity governance 
     image: "/assets/blog/centience-cybersecurity-finra.png",
     author: "Orville Matias",
     date: "April 2026",
-    metaTitle: "Cybersecurity Governance for FINRA Member Firms 2026 | Centience",
-    metaDescription: "FINRA's 2026 examination program includes specific cybersecurity governance expectations. Learn what broker-dealers must implement to satisfy examination requirements and avoid findings.",
+    metaTitle: "Cybersecurity Governance for FINRA Member Firms | Centience",
+    metaDescription: "What FINRA's 2026 oversight report and existing rules say about cybersecurity for broker-dealers, plus the controls and evidence that reduce exam findings.",
     content: `
 Cybersecurity has appeared in FINRA's Annual Regulatory Oversight Report every year since 2015. The 2026 report does not break that pattern — it expands expectations, adding AI-related cybersecurity risks and autonomous agent oversight to the existing framework.
 
@@ -1379,8 +1379,8 @@ Schedule your AI Governance Assessment. We evaluate cybersecurity and AI governa
     image: "/assets/blog/centience-sec-ai-washing-enforcement.png",
     author: "Orville Matias",
     date: "April 2026",
-    metaTitle: "SEC AI Washing Enforcement Actions | Complete Guide for Investment Firms",
-    metaDescription: "Complete breakdown of every SEC AI washing enforcement action, penalties assessed, and violations cited. Learn what registered investment advisers and broker-dealers must do to avoid AI washing exposure.",
+    metaTitle: "SEC AI Washing Enforcement: Guide for Investment Firms",
+    metaDescription: "A breakdown of SEC AI washing enforcement actions, penalties and violations cited, and what investment advisers and broker-dealers can do to limit exposure.",
     content: `
 The SEC has made AI washing one of its highest-profile enforcement priorities. Between February 2024 and April 2026, the Commission brought enforcement actions against multiple investment advisers and companies for making false or misleading statements about their use of artificial intelligence. The penalties have ranged from $175,000 to over $1.8 million per action.
 
@@ -1512,8 +1512,8 @@ Schedule your AI Governance Assessment. We identify gaps before the SEC does.
     image: "/assets/blog/centience-shadow-ai-sec-disclosure.png",
     author: "Orville Matias",
     date: "June 2026",
-    metaTitle: "Shadow AI SEC Disclosure: What Regulated Organizations Must Know | Centience",
-    metaDescription: "CB Financial Services filed the first SEC Form 8-K triggered by shadow AI in May 2026. Learn what shadow AI is, why policies fail to stop it, and what technically enforced AI governance looks like for financial services and healthcare organizations.",
+    metaTitle: "Shadow AI and SEC Disclosure: What Firms Need to Know",
+    metaDescription: "What shadow AI is, why written policies alone rarely stop it, and how regulated financial and healthcare organizations can find, govern and document AI use.",
     content: `
 On May 5, 2026, a Pennsylvania-based regional bank made history — and not in a way anyone wants to.
 
@@ -1631,8 +1631,8 @@ Centience conducts a structured AI Governance Score for regulated organizations 
     image: "/assets/blog/centience-ai-governance-sec.png",
     author: "Orville Matias",
     date: "June 2026",
-    metaTitle: "SEC AI Governance Requirements for Investment Advisers 2026 | Centience",
-    metaDescription: "The SEC now expects registered investment advisers to have documented AI governance controls. Learn what the agency requires — supervision policies, records retention, disclosure obligations, and examination readiness.",
+    metaTitle: "SEC AI Governance for Investment Advisers | Centience",
+    metaDescription: "How existing SEC rules apply to AI at investment advisers: supervision policies, records retention, disclosure obligations, and preparing for exam questions.",
     content: `
 [STAT_CARDS]
 $200M+ | AI Washing Fines | Delphia and Global Predictions (2024)
@@ -1755,8 +1755,8 @@ What do SEC examiners ask about AI governance?|Based on 2026 examination priorit
     image: "/assets/blog/centience-ai-governance-finra.png",
     author: "Orville Matias",
     date: "June 2026",
-    metaTitle: "FINRA Books and Records AI Requirements: What Broker-Dealers Must Know | Centience",
-    metaDescription: "FINRA Rule 4511 and SEC Rule 17a-4 require broker-dealers to retain AI-generated communications and outputs as business records. Learn what must be captured, for how long, and what FINRA examiners will ask about.",
+    metaTitle: "FINRA Books and Records Rules and AI | Centience",
+    metaDescription: "How FINRA Rule 4511 and SEC Rule 17a-4 apply to AI-generated communications and records at broker-dealers: what to capture, how long, and what to assess.",
     content: `
 [STAT_CARDS]
 3 Years | Minimum Retention | Most FINRA books and records (first 2 years accessible)
@@ -1875,8 +1875,8 @@ What does FINRA expect firms to do about AI supervision?|Under Rule 3110, firms 
     image: "/assets/blog/centience-ai-governance-hipaa.png",
     author: "Orville Matias",
     date: "June 2026",
-    metaTitle: "HIPAA AI Compliance for Healthcare Organizations 2026 | Centience",
-    metaDescription: "Using AI with protected health information without a Business Associate Agreement is a HIPAA violation. Learn what healthcare organizations must govern — BAAs, Security Rule safeguards, shadow AI risks, and OCR enforcement trends — to use AI compliantly.",
+    metaTitle: "HIPAA AI Compliance for Healthcare in 2026 | Centience",
+    metaDescription: "What healthcare organizations need to govern before using AI with PHI: business associate agreements, Security Rule safeguards, shadow AI and OCR trends.",
     content: `
 [STAT_CARDS]
 $7.4M | Average Healthcare Breach Cost | Highest of any industry, 14 consecutive years (IBM 2025)
@@ -2003,8 +2003,8 @@ How does HIPAA apply to AI features embedded in existing software?|Many software
     image: "/assets/blog/centience-data-governance-financial-services.png",
     author: "Orville Matias",
     date: "June 2026",
-    metaTitle: "Data Governance for Financial Services Firms: SEC Rule 17a-4 and FINRA Records 2026 | Centience",
-    metaDescription: "Financial firms must classify, retain, and control access to data under SEC Rule 17a-4, FINRA Rule 4511, and Reg S-P. Learn what a defensible data governance program requires — and where most firms have gaps before an examination.",
+    metaTitle: "Data Governance for Financial Firms: 17a-4 and FINRA",
+    metaDescription: "How financial firms classify, retain and control access to data under SEC Rule 17a-4, FINRA Rule 4511 and Reg S-P, and where data governance gaps appear.",
     content: `
 [STAT_CARDS]
 $2.3B+ | FINRA/SEC Records Fines Since 2021 | Off-channel and records preservation failures
@@ -2172,8 +2172,8 @@ What are the largest FINRA and SEC fines for records failures?|FINRA and the SEC
     image: "/assets/blog/centience-data-governance-law-firms.png",
     author: "Orville Matias",
     date: "June 2026",
-    metaTitle: "Data Governance for Law Firms: ABA Rule 1.6, Privilege, and AI in 2026 | Centience",
-    metaDescription: "Law firms must govern client data under ABA Model Rule 1.6, matter-centric classification, and AI tools that process privileged information. Learn what defensible law firm data governance requires in 2026.",
+    metaTitle: "Law Firm Data Governance: ABA Rule 1.6 and AI | Centience",
+    metaDescription: "How law firms govern client data under ABA Model Rule 1.6: matter-centric classification, privilege, and AI tools that process confidential client data.",
     content: `
 [STAT_CARDS]
 73% | Law Firms Using AI Tools | Without formal data governance policy (Thomson Reuters 2025)

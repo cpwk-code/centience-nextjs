@@ -5,7 +5,7 @@ import { dataGovernanceFaqs } from "@/data/serviceFaqs";
 
 export const metadata: Metadata = {
   title: "Data Governance for Regulated Organizations | Centience",
-  description: "Centience delivers continuous data governance for regulated organizations — data classification, SEC Rule 17a-4 retention, AI data lineage.",
+  description: "Data governance for regulated organizations: data classification, SEC Rule 17a-4 and FINRA retention, access control and AI data lineage, managed by Centience.",
   keywords: [
     "data governance regulated organizations",
     "data governance financial services",

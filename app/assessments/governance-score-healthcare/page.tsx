@@ -3,15 +3,15 @@ import HealthcareGovernanceScore from '@/page-components/assessments/HealthcareG
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "HIPAA Governance Score — Free Healthcare Compliance Assessment | Centience",
-  description: "Get your healthcare organization's 0–100 HIPAA Governance Score in under 5 minutes.",
+  title: "Free HIPAA Governance Score Assessment | Centience",
+  description: "Get your healthcare organization's 0–100 HIPAA Governance Score in under 5 minutes, with a per-domain breakdown and the priority gaps to address first.",
   keywords: ["HIPAA governance score", "HIPAA compliance assessment", "healthcare security risk analysis", "HIPAA readiness", "ePHI protection assessment", "medical practice compliance"],
   alternates: {
     canonical: "https://centience.ai/assessments/governance-score-healthcare",
   },
   openGraph: {
-    title: "HIPAA Governance Score — Free Healthcare Compliance Assessment | Centience",
-    description: "Get your healthcare organization's 0–100 HIPAA Governance Score in under 5 minutes. Per-domain breakdown, and priority gaps mapped to the HIPAA Security, Privacy, and Breach Notification Rules.",
+    title: "Free HIPAA Governance Score Assessment | Centience",
+    description: "Get your healthcare organization's 0–100 HIPAA Governance Score in under 5 minutes, with a per-domain breakdown and the priority gaps to address first. Per-domain breakdown, and priority gaps mapped to the HIPAA Security, Privacy, and Breach Notification Rules.",
     url: "https://centience.ai/assessments/governance-score-healthcare",
     type: 'website',
     siteName: 'Centience',
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "HIPAA Governance Score — Free Healthcare Compliance Assessment | Centience",
-    description: "Get your healthcare organization's 0–100 HIPAA Governance Score in under 5 minutes.",
+    title: "Free HIPAA Governance Score Assessment | Centience",
+    description: "Get your healthcare organization's 0–100 HIPAA Governance Score in under 5 minutes, with a per-domain breakdown and the priority gaps to address first.",
     images: ["https://centience.ai/og-image.png"],
   },
 };
