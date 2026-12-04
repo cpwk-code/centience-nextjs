@@ -7,7 +7,7 @@ export const comparePages: Record<string, LandingPageData> = {
     h1: "vCISO vs. a Continuous Governance Program: What Regulated Firms Actually Need",
     metaTitle: "vCISO vs. Continuous Governance Program | Centience",
     metaDescription:
-      "A virtual CISO gives you a person; a continuous governance program gives you evidence. Compare the two for SEC, FINRA, and HIPAA-regulated firms and see which closes exam gaps.",
+      "A virtual CISO gives you a person; a governance program gives you evidence. Compare the two for SEC-, FINRA- and HIPAA-regulated firms to see which fits.",
     keywords: [
       "vCISO vs governance program",
       "virtual CISO for RIA",
@@ -93,7 +93,7 @@ export const comparePages: Record<string, LandingPageData> = {
     h1: "SEC Exam Readiness Checklist for Investment Advisers",
     metaTitle: "SEC Exam Readiness Checklist for RIAs | Centience",
     metaDescription:
-      "A practical SEC exam readiness checklist for RIAs: safeguards, books and records, marketing substantiation, supervision, and the evidence examiners actually ask for.",
+      "A practical SEC exam readiness checklist for RIAs: safeguards, books and records, marketing substantiation, supervision and evidence examiners request.",
     keywords: [
       "SEC exam readiness checklist",
       "RIA exam preparation",
@@ -179,7 +179,7 @@ export const comparePages: Record<string, LandingPageData> = {
     h1: "AI Governance: Self-Serve Software vs. a Managed Program",
     metaTitle: "AI Governance Software vs. Managed Program | Centience",
     metaDescription:
-      "Compare self-serve AI governance software against a managed governance program for regulated firms. See which actually keeps AI use compliant with SEC, FINRA, and HIPAA.",
+      "Compare self-serve AI governance software with a managed governance program for regulated firms, and see which best fits your SEC, FINRA and HIPAA needs.",
     keywords: [
       "AI governance software vs managed",
       "AI governance for regulated firms",

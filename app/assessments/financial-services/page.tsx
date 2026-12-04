@@ -4,14 +4,14 @@ import FinancialServicesAssessment from '@/page-components/assessments/Financial
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
   title: "Financial Services Governance Assessment | Centience",
-  description: "Free technology and AI governance assessment for financial services firms. Identify gaps relative to SEC, FINRA, and OCC requirements.",
+  description: "Free technology and AI governance assessment for financial services firms. Identify gaps relative to SEC, FINRA and OCC requirements and where to start.",
   keywords: ["financial services assessment","SEC governance assessment","FINRA compliance assessment","financial technology assessment","investment firm governance"],
   alternates: {
     canonical: "https://centience.ai/assessments/financial-services",
   },
   openGraph: {
     title: "Financial Services Governance Assessment | Centience",
-    description: "Free technology and AI governance assessment for financial services firms. Identify gaps relative to SEC, FINRA, and OCC requirements. Get your customized governance roadmap.",
+    description: "Free technology and AI governance assessment for financial services firms. Identify gaps relative to SEC, FINRA and OCC requirements and where to start. Get your customized governance roadmap.",
     url: "https://centience.ai/assessments/financial-services",
     type: 'website',
     siteName: 'Centience',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "Financial Services Governance Assessment | Centience",
-    description: "Free technology and AI governance assessment for financial services firms. Identify gaps relative to SEC, FINRA, and OCC requirements. Get your customized governance roadmap.",
+    description: "Free technology and AI governance assessment for financial services firms. Identify gaps relative to SEC, FINRA and OCC requirements and where to start. Get your customized governance roadmap.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

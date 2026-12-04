@@ -4,7 +4,7 @@ import PartnerProgram from '@/page-components/PartnerProgram';
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
   title: "Governance Partner Program | Centience",
-  description: "For compliance consultants, CCOs of record, vCISOs and MSPs serving regulated firms. We operate the technical controls and keep the evidence. You keep the program and the relationship.",
+  description: "For compliance consultants, CCOs of record, vCISOs and MSPs serving regulated firms. We run the technical controls and keep the evidence; you keep the client.",
   keywords: ["governance partner program","fractional CISO partner","vCISO governance partner","compliance consultant partner","CCO of record partner","data privacy attorney partner","technology governance co-delivery","managed governance partner","control testing evidence","governance referral partner"],
   alternates: {
     canonical: "https://centience.ai/partners",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "Governance Partner Program | Centience",
-    description: "For compliance consultants, CCOs of record, vCISOs and MSPs serving regulated firms. We operate the technical controls and keep the evidence. You keep the program and the relationship.",
+    description: "For compliance consultants, CCOs of record, vCISOs and MSPs serving regulated firms. We run the technical controls and keep the evidence; you keep the client.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

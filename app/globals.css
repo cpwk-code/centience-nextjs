@@ -129,6 +129,13 @@
     color: hsl(var(--warm-white));
   }
 
+  /* Used by the industry templates' dark sections. It was referenced but never
+     defined, so those heroes rendered white text on the light page background. */
+  .mesh-gradient {
+    background: var(--gradient-hero);
+    color: hsl(var(--warm-white));
+  }
+
   .section-navy-flat {
     background-color: hsl(var(--navy));
     color: hsl(var(--warm-white));

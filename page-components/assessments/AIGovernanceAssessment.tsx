@@ -17,7 +17,7 @@ const questions = [
 const AIGovernanceAssessment = () => (
   <IndustryAssessment
     headline="AI Governance Readiness Assessment"
-    subCopy="Identify gaps in your AI governance program across policy, risk management, vendor oversight, and regulatory alignment — in under 5 minutes."
+    subCopy="Identify gaps in your AI governance program across policy, risk management, vendor oversight and regulatory alignment in under 5 minutes. Free to use."
     questions={questions}
     guideLabel="Download the AI Governance Guide"
     guideHref="/guides/centience-compliance-readiness-guide.pdf"

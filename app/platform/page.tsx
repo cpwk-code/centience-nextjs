@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import PlatformPage from "@/page-components/PlatformPage";
 import { buildBreadcrumbSchema } from "@/lib/landingSchema";
 
-const title = "The Centience Platform — Governance Software for Regulated Firms";
+const title = "Centience Platform: Governance Software for Regulated Firms";
 const description =
-  "Continuous technology and AI governance in software. Connect Microsoft 365 or Google, get scored against SEC, FINRA, and HIPAA, and keep a standing evidence trail. Book a demo.";
+  "Technology and AI governance in software. Connect Microsoft 365 or Google, check controls against SEC, FINRA and HIPAA, and keep an evidence trail. Book a demo.";
 const url = "https://centience.ai/platform";
 
 export const metadata: Metadata = {

@@ -7,7 +7,7 @@ export const localGovernancePages: Record<string, LandingPageData> = {
     h1: "RIA & Hedge Fund Governance in Greenwich, CT",
     metaTitle: "RIA & Hedge Fund Governance in Greenwich CT | Centience",
     metaDescription:
-      "Continuous SEC and FINRA governance for RIAs, hedge funds, and family offices in Greenwich and Fairfield County. Evidence-based readiness, not one-time consulting.",
+      "SEC and FINRA governance for RIAs, hedge funds and family offices in Greenwich and Fairfield County. Evidence-based exam readiness, not one-time consulting.",
     keywords: [
       "RIA governance Greenwich CT",
       "hedge fund compliance Greenwich",
@@ -81,7 +81,7 @@ export const localGovernancePages: Record<string, LandingPageData> = {
     h1: "RIA & Broker-Dealer Governance in New York City",
     metaTitle: "RIA & Broker-Dealer Governance in New York | Centience",
     metaDescription:
-      "Continuous SEC and FINRA governance for RIAs, broker-dealers, and asset managers in New York City. Evidence-based exam readiness across Manhattan and the metro area.",
+      "SEC and FINRA governance for RIAs, broker-dealers and asset managers in New York City. Evidence-based exam readiness across Manhattan and the wider metro area.",
     keywords: [
       "RIA governance New York",
       "broker-dealer compliance NYC",
@@ -155,7 +155,7 @@ export const localGovernancePages: Record<string, LandingPageData> = {
     h1: "Financial Services Governance in South Florida",
     metaTitle: "Financial Services Governance in South Florida | Centience",
     metaDescription:
-      "Continuous SEC, FINRA, and HIPAA governance for financial and regulated firms across Miami, Fort Lauderdale, and Palm Beach. Evidence-based readiness from a South Florida team.",
+      "SEC, FINRA and HIPAA governance for regulated firms across Miami, Fort Lauderdale and Palm Beach, with evidence-based exam readiness from a South Florida team.",
     keywords: [
       "financial services governance South Florida",
       "SEC compliance Miami",

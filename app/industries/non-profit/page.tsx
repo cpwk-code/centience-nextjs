@@ -4,14 +4,14 @@ import { nonProfitFaqs, buildFaqSchema } from '@/data/industryFaqs';
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "AI & Technology Governance for Non-Profit Organizations | Centience",
-  description: "Donor data protected. Federal grant requirements met. AI governed. Board fiduciary documentation provided. Scaled for non-profit organizations.",
+  title: "AI & Technology Governance for Non-Profits | Centience",
+  description: "Technology and AI governance for non-profit organizations: donor data protection, support for federal grant requirements and documentation for your board.",
   keywords: ["nonprofit AI governance","nonprofit technology governance","donor data protection","federal grant cybersecurity requirements","NIST SP 800-171 nonprofit","nonprofit HIPAA compliance","charity data governance","board fiduciary technology oversight","nonprofit AI compliance","federal grant CUI requirements"],
   alternates: {
     canonical: "https://centience.ai/industries/non-profit",
   },
   openGraph: {
-    title: "AI & Technology Governance for Non-Profit Organizations | Centience",
+    title: "AI & Technology Governance for Non-Profits | Centience",
     description: "Governance scaled for non-profits — protecting donor data, meeting federal grant cybersecurity requirements, governing AI adoption, and providing boards with fiduciary oversight documentation. Governance right for your organization.",
     url: "https://centience.ai/industries/non-profit",
     type: 'website',
@@ -21,14 +21,14 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-image.png",
         width: 1200,
         height: 630,
-        alt: "AI & Technology Governance for Non-Profit Organizations | Centience",
+        alt: "AI & Technology Governance for Non-Profits | Centience",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: "AI & Technology Governance for Non-Profits | Centience",
-    description: "Donor data protected. Federal grant requirements met. AI governed. Board fiduciary documentation provided. Scaled for non-profit organizations.",
+    description: "Technology and AI governance for non-profit organizations: donor data protection, support for federal grant requirements and documentation for your board.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

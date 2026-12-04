@@ -4,14 +4,14 @@ import HealthcareAssessment from '@/page-components/assessments/HealthcareAssess
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
   title: "Healthcare Governance Assessment | Centience",
-  description: "Free technology and AI governance assessment for healthcare organizations. Identify gaps relative to HIPAA, FDA, and ONC requirements.",
+  description: "Free technology and AI governance assessment for healthcare organizations. Identify gaps relative to HIPAA, FDA and ONC requirements and where to start.",
   keywords: ["healthcare governance assessment","HIPAA assessment","healthcare technology assessment","healthcare AI assessment","health compliance assessment"],
   alternates: {
     canonical: "https://centience.ai/assessments/healthcare",
   },
   openGraph: {
     title: "Healthcare Governance Assessment | Centience",
-    description: "Free technology and AI governance assessment for healthcare organizations. Identify gaps relative to HIPAA, FDA, and ONC requirements. Get your customized governance roadmap.",
+    description: "Free technology and AI governance assessment for healthcare organizations. Identify gaps relative to HIPAA, FDA and ONC requirements and where to start. Get your customized governance roadmap.",
     url: "https://centience.ai/assessments/healthcare",
     type: 'website',
     siteName: 'Centience',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "Healthcare Governance Assessment | Centience",
-    description: "Free technology and AI governance assessment for healthcare organizations. Identify gaps relative to HIPAA, FDA, and ONC requirements. Get your customized governance roadmap.",
+    description: "Free technology and AI governance assessment for healthcare organizations. Identify gaps relative to HIPAA, FDA and ONC requirements and where to start. Get your customized governance roadmap.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

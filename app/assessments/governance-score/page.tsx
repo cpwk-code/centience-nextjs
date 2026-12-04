@@ -3,15 +3,15 @@ import FinancialServicesGovernanceScore from '@/page-components/assessments/Fina
 
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Governance Score — Free SEC/FINRA Readiness Assessment | Centience",
-  description: "Get your firm's 0–100 Governance Score in under 5 minutes. Per-domain breakdown, and priority gaps mapped to SEC and FINRA requirements.",
+  title: "Free SEC/FINRA Governance Score Assessment | Centience",
+  description: "Get your firm's 0–100 Governance Score in under 5 minutes, with a per-domain breakdown and priority gaps mapped to SEC and FINRA requirements. It is free.",
   keywords: ["governance score", "SEC exam readiness", "FINRA compliance assessment", "RIA governance assessment", "broker-dealer compliance score", "Reg S-P readiness"],
   alternates: {
     canonical: "https://centience.ai/assessments/governance-score",
   },
   openGraph: {
-    title: "Governance Score — Free SEC/FINRA Readiness Assessment | Centience",
-    description: "Get your firm's 0–100 Governance Score in under 5 minutes. Per-domain breakdown, and priority gaps mapped to SEC and FINRA requirements.",
+    title: "Free SEC/FINRA Governance Score Assessment | Centience",
+    description: "Get your firm's 0–100 Governance Score in under 5 minutes, with a per-domain breakdown and priority gaps mapped to SEC and FINRA requirements. It is free.",
     url: "https://centience.ai/assessments/governance-score",
     type: 'website',
     siteName: 'Centience',
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Governance Score — Free SEC/FINRA Readiness Assessment | Centience",
-    description: "Get your firm's 0–100 Governance Score in under 5 minutes. Per-domain breakdown, and priority gaps mapped to SEC and FINRA requirements.",
+    title: "Free SEC/FINRA Governance Score Assessment | Centience",
+    description: "Get your firm's 0–100 Governance Score in under 5 minutes, with a per-domain breakdown and priority gaps mapped to SEC and FINRA requirements. It is free.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

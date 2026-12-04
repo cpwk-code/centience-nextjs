@@ -6,7 +6,7 @@ export const complianceContent: Record<string, LandingPageData> = {
     eyebrow: "SEC · Regulation S-P",
     h1: "Regulation S-P Readiness: Safeguards and Breach Response",
     metaTitle: "Regulation S-P Readiness Guide | Centience",
-    metaDescription: "Understand the amended SEC Regulation S-P: customer-information safeguards, a written incident response program, and breach notification. See where firms fall short.",
+    metaDescription: "Understand amended SEC Regulation S-P: customer-information safeguards, a written incident response program and breach notification, and where firms fall short.",
     keywords: ["Regulation S-P compliance", "SEC safeguards rule", "Regulation S-P incident response program", "Reg S-P breach notification 30 days", "customer information safeguards RIA", "broker-dealer data protection rule", "Regulation S-P amendments deadline", "SEC customer data privacy requirements"],
     intro: [
       "Regulation S-P is the SEC rule that governs how investment advisers and broker-dealers protect the nonpublic personal information of their customers. The recent amendments modernized the rule for a world of cloud vendors, remote work, and AI tools, adding a formal incident response requirement and a customer notification obligation when sensitive data is compromised.",
@@ -65,7 +65,7 @@ export const complianceContent: Record<string, LandingPageData> = {
     eyebrow: "SEC · Rule 17a-4 & FINRA Rule 4511",
     h1: "SEC Rule 17a-4 Readiness: WORM Retention and Comms",
     metaTitle: "SEC Rule 17a-4 & FINRA Rule 4511 Readiness | Centience",
-    metaDescription: "Understand SEC Rule 17a-4 and FINRA Rule 4511: immutable electronic recordkeeping, three- and six-year retention periods, and business communications across email, Teams, and Slack.",
+    metaDescription: "SEC Rule 17a-4 and FINRA Rule 4511 explained: electronic recordkeeping, three- and six-year retention periods and business communications in email and chat.",
     keywords: ["SEC Rule 17a-4 compliance", "FINRA Rule 4511 recordkeeping", "WORM storage requirement", "broker-dealer books and records retention", "SEC record retention periods", "off-channel communications compliance", "Teams Slack archiving FINRA", "immutable electronic records SEC"],
     intro: [
       "SEC Rule 17a-4, adopted under the Securities Exchange Act of 1934, and FINRA Rule 4511 govern how broker-dealers preserve their books and records. Together they require that many records be kept for defined periods, in a format that cannot be altered or deleted, and produced promptly when a regulator asks. These are among the most heavily examined obligations in the industry.",
@@ -242,7 +242,7 @@ export const complianceContent: Record<string, LandingPageData> = {
     eyebrow: "HHS · HIPAA Security Rule",
     h1: "HIPAA Security Rule Readiness: Safeguards for ePHI",
     metaTitle: "HIPAA Security Rule Readiness | Centience",
-    metaDescription: "Understand the HIPAA Security Rule: administrative, physical, and technical safeguards for ePHI, required risk analysis, access controls, and business associate agreements.",
+    metaDescription: "Understand the HIPAA Security Rule: administrative, physical and technical safeguards for ePHI, the required risk analysis, access controls and vendors.",
     keywords: ["HIPAA Security Rule compliance", "ePHI safeguards requirements", "HIPAA risk analysis requirement", "administrative physical technical safeguards", "business associate agreement HIPAA", "HIPAA encryption access controls", "AI PHI HIPAA compliance", "HIPAA Security Rule audit readiness"],
     intro: [
       "The HIPAA Security Rule sets national standards for protecting electronic protected health information, or ePHI. It applies to covered entities such as health plans and providers, and to the business associates that handle ePHI on their behalf. Rather than prescribe specific products, it requires a program of administrative, physical, and technical safeguards appropriate to each organization.",

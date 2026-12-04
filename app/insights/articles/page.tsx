@@ -4,7 +4,7 @@ import { buildBreadcrumbSchema } from '@/lib/landingSchema';
 
 export const metadata: Metadata = {
   title: "AI Governance & Cybersecurity Articles | Centience Insights",
-  description: "Practitioner-level articles on AI governance, cybersecurity, and regulatory compliance for SEC, FINRA, and HIPAA regulated organizations.",
+  description: "Practitioner articles on AI governance, cybersecurity and regulatory compliance for SEC-, FINRA- and HIPAA-regulated firms, with primary sources cited.",
   keywords: [
     "AI governance articles",
     "SEC compliance blog",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "AI Governance & Cybersecurity Articles | Centience Insights",
-    description: "Practitioner-level articles on AI governance, cybersecurity, and regulatory compliance for SEC, FINRA, and HIPAA regulated organizations.",
+    description: "Practitioner articles on AI governance, cybersecurity and regulatory compliance for SEC-, FINRA- and HIPAA-regulated firms, with primary sources cited.",
     url: "https://centience.ai/insights/articles",
     type: 'website',
     siteName: 'Centience',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "AI Governance & Cybersecurity Articles | Centience Insights",
-    description: "Practitioner-level articles on AI governance, cybersecurity, and regulatory compliance for SEC, FINRA, and HIPAA regulated organizations.",
+    description: "Practitioner articles on AI governance, cybersecurity and regulatory compliance for SEC-, FINRA- and HIPAA-regulated firms, with primary sources cited.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

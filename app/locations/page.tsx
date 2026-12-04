@@ -6,16 +6,17 @@ import { buildBreadcrumbSchema } from '@/lib/landingSchema';
 
 export const metadata: Metadata = {
   title: "AI Governance Locations | Centience",
-  description: "Continuous AI and technology governance for regulated organizations across New York, Connecticut, and South Florida.",
+  description: "Managed IT, cybersecurity and AI governance for regulated organizations across New York, Connecticut and South Florida, from teams that know local requirements.",
   alternates: {
     canonical: "https://centience.ai/locations",
   },
   openGraph: {
     title: "AI Governance Locations | Centience",
-    description: "Continuous AI and technology governance for regulated organizations across New York, Connecticut, and South Florida.",
+    description: "Managed IT, cybersecurity and AI governance for regulated organizations across New York, Connecticut and South Florida, from teams that know local requirements.",
     url: "https://centience.ai/locations",
     type: 'website',
     siteName: 'Centience',
+    images: [{ url: "https://centience.ai/og-image.png", width: 1200, height: 630, alt: "Centience" }],
   },
 };
 

@@ -3,14 +3,14 @@ import AIGovernanceAssessment from '@/page-components/assessments/AIGovernanceAs
 
 export const metadata: Metadata = {
   title: "Free AI Governance Readiness Assessment | Centience",
-  description: "Identify gaps in your AI governance program across policy, risk management, vendor oversight, and regulatory alignment — in under 5 minutes.",
+  description: "Identify gaps in your AI governance program across policy, risk management, vendor oversight and regulatory alignment in under 5 minutes. Free to use.",
   keywords: ["AI governance assessment","AI readiness assessment","NIST AI RMF assessment","ISO 42001 assessment","AI compliance gap assessment","free AI governance assessment"],
   alternates: {
     canonical: "https://centience.ai/assessments/ai-governance",
   },
   openGraph: {
     title: "Free AI Governance Readiness Assessment | Centience",
-    description: "Identify gaps in your AI governance program across policy, risk management, vendor oversight, and regulatory alignment — in under 5 minutes.",
+    description: "Identify gaps in your AI governance program across policy, risk management, vendor oversight and regulatory alignment in under 5 minutes. Free to use.",
     url: "https://centience.ai/assessments/ai-governance",
     type: 'website',
     siteName: 'Centience',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "Free AI Governance Readiness Assessment | Centience",
-    description: "Identify gaps in your AI governance program across policy, risk management, vendor oversight, and regulatory alignment — in under 5 minutes.",
+    description: "Identify gaps in your AI governance program across policy, risk management, vendor oversight and regulatory alignment in under 5 minutes. Free to use.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

@@ -5,7 +5,7 @@ import { accountingCpaFaqs, buildFaqSchema } from '@/data/industryFaqs';
 // ─── SEO Metadata ────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
   title: "AI Governance for CPA & Accounting Firms | Centience",
-  description: "AI governance for tax, audit, and advisory practice. AICPA standards. FTC Safeguards Rule. Professional liability protection.",
+  description: "AI governance for tax, audit and advisory practices: AICPA standards, the FTC Safeguards Rule, client confidentiality and evidence for client reviews.",
   keywords: ["CPA AI governance","accounting firm AI governance","AICPA technology governance","FTC Safeguards Rule accounting","Gramm-Leach-Bliley CPA","tax firm AI governance","audit firm technology governance","CPA cybersecurity","accounting data governance","AI independence risk attest"],
   alternates: {
     canonical: "https://centience.ai/industries/accounting-cpa",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "AI Governance for CPA & Accounting Firms | Centience",
-    description: "AI governance for tax, audit, and advisory practice. AICPA standards. FTC Safeguards Rule. Professional liability protection.",
+    description: "AI governance for tax, audit and advisory practices: AICPA standards, the FTC Safeguards Rule, client confidentiality and evidence for client reviews.",
     images: ["https://centience.ai/og-image.png"],
   },
 };

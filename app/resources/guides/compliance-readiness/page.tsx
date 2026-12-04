@@ -3,15 +3,15 @@ import GuideDetailPage from '@/page-components/resources/GuideDetailPage';
 import { GUIDE_CONTENT } from '@/data/guideContent';
 
 export const metadata: Metadata = {
-  title: "Compliance Readiness Guide for Regulatory Examinations | Centience",
-  description: "What regulators are actually looking for in technology governance examinations — specific to SEC, FINRA, or HIPAA.",
+  title: "Technology Exam Readiness Guide for Regulated Firms",
+  description: "What regulators look for when they examine technology governance, specific to SEC, FINRA or HIPAA, and the evidence your firm should be able to produce.",
   keywords: ["compliance readiness guide", "regulatory examination guide", "SEC examination readiness", "FINRA examination", "HIPAA compliance readiness"],
   alternates: {
     canonical: "https://centience.ai/resources/guides/compliance-readiness",
   },
   openGraph: {
-    title: "Compliance Readiness Guide for Regulatory Examinations | Centience",
-    description: "What regulators are actually looking for in technology governance examinations — specific to SEC, FINRA, or HIPAA.",
+    title: "Technology Exam Readiness Guide for Regulated Firms",
+    description: "What regulators look for when they examine technology governance, specific to SEC, FINRA or HIPAA, and the evidence your firm should be able to produce.",
     url: "https://centience.ai/resources/guides/compliance-readiness",
     type: 'website',
     siteName: 'Centience',
@@ -20,14 +20,14 @@ export const metadata: Metadata = {
         url: "https://centience.ai/og-guide-compliance-readiness.png",
         width: 1200,
         height: 630,
-        alt: "Compliance Readiness Guide for Regulatory Examinations | Centience",
+        alt: "Technology Exam Readiness Guide for Regulated Firms",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Compliance Readiness Guide for Regulatory Examinations | Centience",
-    description: "What regulators are actually looking for in technology governance examinations — specific to SEC, FINRA, or HIPAA.",
+    title: "Technology Exam Readiness Guide for Regulated Firms",
+    description: "What regulators look for when they examine technology governance, specific to SEC, FINRA or HIPAA, and the evidence your firm should be able to produce.",
     images: ["https://centience.ai/og-guide-compliance-readiness.png"],
   },
 };

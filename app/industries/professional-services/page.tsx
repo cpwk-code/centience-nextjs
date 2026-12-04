@@ -11,15 +11,15 @@ export async function generateMetadata(): Promise<Metadata> {
 
   // ── Lovable defaults (extracted from <SEO> component at sync time) ──────
   const baseMetadata: Metadata = {
-    title: "Technology Governance for Professional Services Firms | Centience",
-    description: "Continuous AI, cybersecurity, data, and infrastructure governance for accounting, consulting, and professional services firms — audit-ready, with SOC 2 and client-data protection built in.",
+    title: "Technology Governance for Professional Services | Centience",
+    description: "AI, cybersecurity, data and infrastructure governance for accounting, consulting and professional services firms, with audit-ready client-data protection.",
     keywords: ["professional services technology governance","AI governance professional services","consulting firm governance","accounting firm governance","SOC 2 governance","cybersecurity governance professional services","client data governance","regulated professional services"],
     alternates: {
       canonical: "https://centience.ai/industries/professional-services",
     },
     openGraph: {
-      title: "Technology Governance for Professional Services Firms | Centience",
-      description: "Continuous AI, cybersecurity, data, and infrastructure governance for accounting, consulting, and professional services firms — audit-ready, with SOC 2 and client-data protection built in.",
+      title: "Technology Governance for Professional Services | Centience",
+      description: "AI, cybersecurity, data and infrastructure governance for accounting, consulting and professional services firms, with audit-ready client-data protection.",
       url: "https://centience.ai/industries/professional-services",
       type: 'website',
       siteName: 'Centience',
@@ -28,14 +28,14 @@ export async function generateMetadata(): Promise<Metadata> {
           url: "https://centience.ai/og-image.png",
           width: 1200,
           height: 630,
-          alt: "Technology Governance for Professional Services Firms | Centience",
+          alt: "Technology Governance for Professional Services | Centience",
         },
       ],
     },
     twitter: {
       card: 'summary_large_image',
-      title: "Technology Governance for Professional Services Firms | Centience",
-      description: "Continuous AI, cybersecurity, data, and infrastructure governance for accounting, consulting, and professional services firms — audit-ready, with SOC 2 and client-data protection built in.",
+      title: "Technology Governance for Professional Services | Centience",
+      description: "AI, cybersecurity, data and infrastructure governance for accounting, consulting and professional services firms, with audit-ready client-data protection.",
       images: ["https://centience.ai/og-image.png"],
     },
   };
