@@ -37,6 +37,13 @@ const nextConfig: NextConfig = {
       // Each was ~440 words and shared 78% of its text with the others, which
       // is the doorway-page pattern. The signal follows the traffic to the
       // region that now covers that market.
+      // The founding-customer offer referred to a September launch that has
+      // passed. Temporary, so the page can return with refreshed copy.
+      {
+        source: '/founding',
+        destination: '/platform',
+        permanent: false,
+      },
       {
         source: '/locations/ai-governance-manhattan',
         destination: '/locations/ai-governance-new-york',
