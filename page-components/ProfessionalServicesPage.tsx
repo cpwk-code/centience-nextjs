@@ -50,7 +50,7 @@ const ProfessionalServicesPage = () => {
       'SOC 2 compliant IT',
       'CPA firm IT management',
       // Secondary / Long-Tail Keywords
-      'SOC 2 Type II certification IT',
+      'SOC 2 Type II readiness IT',
       'NIST compliance IT services',
       'professional firm data security',
       'accounting practice technology',
@@ -80,7 +80,7 @@ const ProfessionalServicesPage = () => {
     {
       icon: Shield,
       title: "Cybersecurity Compliance",
-      description: "Controls, documentation, and ongoing monitoring to achieve and maintain SOC 2 Type II certification"
+      description: "Controls, documentation, and ongoing monitoring to prepare for and maintain a SOC 2 Type II report"
     },
     {
       icon: Cloud,
@@ -166,7 +166,7 @@ const ProfessionalServicesPage = () => {
   ];
 
   const benefits = [
-    "Achieve SOC 2 Certification",
+    "Prepare for a SOC 2 Report",
     "Meet Client Security Requirements",
     "Scale for Busy Seasons",
     "Secure Remote Work",
@@ -198,7 +198,7 @@ const ProfessionalServicesPage = () => {
         faq={[
           {
             question: 'What is SOC 2 compliance?',
-            answer: 'SOC 2 is a security framework that demonstrates your organization meets strict data security standards. We help professional firms achieve and maintain SOC 2 Type II certification through proper controls, documentation, and ongoing monitoring.',
+            answer: 'SOC 2 is an attestation report, issued by an independent CPA firm, on how an organization\'s controls meet the AICPA Trust Services Criteria. We provide SOC 2 readiness support: the controls, documentation and ongoing monitoring your auditor will review.',
           },
           {
             question: 'Do you support accounting and consulting firms?',
@@ -215,7 +215,7 @@ const ProfessionalServicesPage = () => {
       <KeyFacts
         entityName="Centience Professional Services IT"
         entityType="Service"
-        description="Managed IT services for accounting firms, consulting companies, and professional services. SOC 2 certification support, secure remote work, and responsive IT support."
+        description="Managed IT services for accounting firms, consulting companies, and professional services. SOC 2 readiness support, secure remote work, and responsive IT support."
         facts={[
           { label: "Target Clients", value: "Accounting Firms, Consulting Companies, Professional Services" },
           { label: "Compliance Focus", value: "SOC 2, NIST, ISO 27001, AICPA" },
@@ -290,7 +290,7 @@ const ProfessionalServicesPage = () => {
                 transition={{ delay: 0.1 }}
                 className="text-xl text-primary-foreground/70 mb-4"
               >
-                Centience runs technology governance — managed infrastructure, cybersecurity, data, and AI oversight as one accountable program — for professional service firms whose clients trust them with sensitive data. We keep your controls enforced and your audit evidence continuously assembled, so you stay exam- and client-review-ready year-round instead of scrambling before each request.
+                Centience runs technology governance — managed infrastructure, cybersecurity, data, and AI oversight as one accountable program — for professional service firms whose clients trust them with sensitive data. We run your controls day to day and keep the evidence current, so you're ready for client reviews and audits year-round instead of scrambling before each request.
               </motion.p>
               
               <motion.p

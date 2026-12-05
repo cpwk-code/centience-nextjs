@@ -1508,7 +1508,7 @@ Schedule your AI Governance Assessment. We identify gaps before the SEC does.
     slug: "shadow-ai-sec-disclosure-what-regulated-organizations-must-know",
     category: "AI Governance",
     title: "One Employee. One Unauthorized AI Tool. One SEC Filing. Shadow AI Is No Longer a Theoretical Risk.",
-    excerpt: "On May 5, 2026, CB Financial Services filed the first-ever SEC Form 8-K triggered by shadow AI — not an external attack, not ransomware, but a single employee using an unauthorized AI tool to process non-public customer data. Here is what every regulated organization needs to understand.",
+    excerpt: "On May 11, 2026, CB Financial Services filed what is widely reported as the first SEC Form 8-K triggered by shadow AI: not an external attack or ransomware, but an internal incident in which an unauthorized AI application was used to handle non-public customer data. Here is what every regulated organization needs to understand.",
     image: "/assets/blog/centience-shadow-ai-sec-disclosure.png",
     author: "Orville Matias",
     date: "June 2026",
@@ -1517,13 +1517,13 @@ Schedule your AI Governance Assessment. We identify gaps before the SEC does.
     content: `
 On May 5, 2026, a Pennsylvania-based regional bank made history — and not in a way anyone wants to.
 
-Community Bank, a subsidiary of CB Financial Services, Inc., detected a cybersecurity incident. No hackers broke in. No ransomware encrypted the servers. No threat actor exploited a vulnerability. Bank operations continued without interruption. Customers could access their accounts. Payment systems functioned normally.
+On May 5, 2026, Community Bank, a subsidiary of CB Financial Services, Inc., became aware of a cybersecurity incident. No hackers broke in. No ransomware encrypted the servers. No threat actor exploited a vulnerability. Bank operations continued without interruption. Customers could access their accounts. Payment systems functioned normally.
 
-One employee used the wrong AI tool to do their job.
+Non-public customer information was handled using an unauthorized AI-based software application.
 
-That single action — an employee processing non-public customer information through an unauthorized AI application — exposed names, Social Security numbers, and dates of birth. Six days later, CB Financial filed a Form 8-K under Item 1.05 with the SEC. According to Wilson Sonsini Goodrich & Rosati, it was the first-ever SEC cybersecurity disclosure triggered by shadow AI rather than an external attack.
+According to the filing, the customer information disclosed included names, Social Security numbers, and dates of birth. Six days later, CB Financial filed a Form 8-K under Item 1.05 with the SEC. According to Wilson Sonsini Goodrich & Rosati, it was the first-ever SEC cybersecurity disclosure triggered by shadow AI rather than an external attack.
 
-> The phrase "unauthorized artificial intelligence" now appears in exactly one 8-K on record in the SEC's full-text filing database. For now.
+> As of December 2026, the phrase "unauthorized artificial intelligence" appears in exactly one 8-K in the SEC's full-text filing search. For now.
 
 ## What Shadow AI Actually Is — And Why Your Policy Won't Stop It
 
@@ -1595,7 +1595,7 @@ The organizations that will survive the next wave of regulatory scrutiny are not
 
 If you are a CEO, COO, or CCO in financial services or healthcare, the CB Financial filing should matter to you personally — not as an abstract case study, but as a preview of what your organization's exposure looks like today.
 
-The incident at Community Bank did not involve a sophisticated attacker. It did not require a systems breach. It required one employee, one unauthorized tool, and data sensitive enough that regulators considered it material.
+The incident at Community Bank did not involve a sophisticated attacker. It did not require a systems breach. It required an unauthorized AI tool and customer data sensitive enough that the company determined the incident was material.
 
 KPMG's Q1 2026 AI Pulse Survey found that 44% of leaders cite cybersecurity and employee misuse as the hardest AI challenge they face through 2030. The regulatory expectations are only becoming more specific.
 
@@ -1610,6 +1610,7 @@ Centience conducts a structured AI Governance Score for regulated organizations 
 ---
 
 **Sources:**
+- CB Financial Services, Inc., Form 8-K, Item 1.05, filed May 11, 2026 (SEC EDGAR, CIK 0001605301)
 - Wilson Sonsini Goodrich & Rosati — Shadow AI Triggers First SEC Form 8-K (May 2026)
 - American Banker — A Bank Breaks Its Silence on Its Shadow AI Breach (June 2026)
 - IBM Cost of a Data Breach Report 2025
@@ -1733,7 +1734,7 @@ Written policies are necessary but not sufficient. The SEC expects evidence of i
 
 **Evidence layer**: Retained records that demonstrate the governance and technical controls are operating as described — examination-ready documentation that examiners can review in the first 24 hours of a visit.
 
-Firms that rely solely on the governance layer — policies without technical enforcement — will struggle in examinations because they cannot demonstrate that employees are actually following the policies. The CB Financial Form 8-K filed in May 2026 is the clearest available illustration of what happens when policies exist but technical controls are absent: one employee, one unauthorized AI tool, one SEC disclosure.
+Firms that rely solely on the governance layer — policies without technical enforcement — will struggle in examinations because they cannot demonstrate that employees are actually following the policies. The CB Financial Form 8-K filed in May 2026 is the clearest public illustration of what can happen when AI use is not controlled: an unauthorized AI tool, sensitive customer data, and an SEC disclosure.
 
 [RELATED_SERVICE:AI Governance Program|Centience builds and operates SEC-ready AI governance programs for registered investment advisers — run, checked, and documented, not just written down.|/governance]
 
@@ -1928,7 +1929,7 @@ The most significant HIPAA AI compliance risk for most healthcare organizations 
 The Wolters Kluwer 2025 Healthcare AI Readiness Report found that 57% of healthcare respondents had encountered or used an unauthorized AI tool at their organization. The IBM Cost of a Data Breach Report found that healthcare organizations have, on average, only 35% visibility into what AI tools are processing their data. The gap between what employees are doing with AI and what the organization knows about is the compliance gap.
 
 [CALLOUT:Warning]
-The CB Financial Form 8-K filed in May 2026 — the first SEC cybersecurity disclosure triggered by shadow AI rather than an external attack — is the most visible public illustration of the shadow AI risk. One employee, one unauthorized AI tool, one regulatory disclosure. Healthcare organizations face the same risk under HIPAA, where the consequences include OCR investigation, civil penalties, corrective action plans, and state attorney general actions.
+The CB Financial Form 8-K filed in May 2026 — reported as the first SEC cybersecurity disclosure triggered by shadow AI rather than an external attack — is the most visible public illustration of the shadow AI risk: an unauthorized AI tool, sensitive customer data, and a regulatory disclosure. Healthcare organizations face the same risk under HIPAA, where the consequences include OCR investigation, civil penalties, corrective action plans, and state attorney general actions.
 [/CALLOUT]
 
 The pattern is consistent: the unauthorized AI use happens at the level of individual employees trying to get their work done more efficiently. The breach is discovered after the fact — often through a vendor audit, a patient complaint, or an internal security review. By that point, the disclosure has occurred, the violation is complete, and the organization's options are limited to remediation and disclosure to OCR.
