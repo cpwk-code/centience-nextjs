@@ -159,13 +159,13 @@ const ContactPage = () => {
               <div className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center group-hover:bg-accent/20 transition-colors">
                 <Phone className="w-5 h-5 text-accent" />
               </div>
-              <span className="font-medium">877.945.7177</span>
+              <span className="font-medium">(877) 945-7177</span>
             </motion.a>
             <div className="flex items-center gap-3 text-foreground">
               <div className="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center">
                 <Clock className="w-5 h-5 text-accent" />
               </div>
-              <span className="font-medium">Responsive Support</span>
+              <span className="font-medium">Reply within one business day</span>
             </div>
           </div>
         </div>
@@ -441,7 +441,7 @@ const ContactPage = () => {
                 <a href="tel:+18779457177"
                   className="inline-flex items-center gap-2 text-accent font-semibold hover:opacity-80 transition-opacity">
                   <Phone className="w-5 h-5" />
-                  Call 877.945.7177
+                  Call (877) 945-7177
                 </a>
               </div>
 
