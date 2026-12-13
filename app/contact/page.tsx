@@ -189,7 +189,7 @@ export default function Page() {
       },
       {
             "label": "Contact Phone",
-            "value": "877.945.7177"
+            "value": "(877) 945-7177"
       },
       {
             "label": "Contact Email",
