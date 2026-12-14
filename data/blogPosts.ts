@@ -14,6 +14,125 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  // ─── SEC recordkeeping and off-channel proposal (December 2026) ──────────
+  {
+    id: 31,
+    slug: "sec-recordkeeping-proposal-off-channel-safe-harbor-ai-meeting-notes",
+    category: "Data Governance",
+    title: "The SEC Wants to Rewrite the Adviser Recordkeeping Rule: Texting, AI Meeting Notes, and the Off-Channel Safe Harbor",
+    excerpt: "On December 10, 2026, the SEC proposed significant changes to the investment adviser recordkeeping rule, plus a safe harbor for off-channel messages that would also cover broker-dealers. It is a proposal, not a rule, and comments are open until February 12, 2027. Here is what it would change, including a specific answer on AI meeting transcripts, and what firms can do now.",
+    image: "/assets/blog/centience-sec-recordkeeping-off-channel-proposal.png",
+    author: "Orville Matias",
+    date: "December 2026",
+    metaTitle: "SEC Recordkeeping Proposal: Off-Channel and AI Notes",
+    metaDescription: "What the SEC's December 2026 proposal would change in Rule 204-2: the off-channel safe harbor, AI meeting transcripts, derived records and outsourcing.",
+    content: `
+[STAT_CARDS]
+Dec 10, 2026 | Proposal Approved | Release Nos. 34-107098 and IA-7044, File No. S7-2026-42
+Feb 12, 2027 | Comments Close | 60 days after Federal Register publication on December 14, 2026
+1961 | Rule 204-2 Adopted | The adviser recordkeeping rule the SEC now proposes to modernize
+16,923 | SEC-Registered Advisers | As of June 2026, according to the proposing release
+[/STAT_CARDS]
+
+On December 10, 2026, the SEC [proposed amendments](https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel) to the recordkeeping rules for investment advisers and broker-dealers. The proposal does two things. It rewrites parts of Rule 204-2, the investment adviser books and records rule, and it adds a safe harbor for "off-channel" communications that would apply to advisers, broker-dealers, security-based swap entities, municipal advisors and credit rating agencies.
+
+For most firms, the practical questions are narrower than the 318-page [proposing release](https://www.sec.gov/files/rules/proposed/2026/34-107098.pdf). What happens to the text message a client sends an adviser's personal phone? Do the transcripts and summaries that AI meeting tools produce have to be kept? And can a firm meet its obligations with data pulled from its systems instead of a duplicate archive?
+
+This article walks through what the proposal would change, what it would not, and what is worth doing before any of it is final.
+
+## First: this is a proposal, and the current rules still apply
+
+Nothing in this release changes your obligations today. The proposal was [published in the Federal Register](https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap) on December 14, 2026 (91 FR 82466), and the comment period closes on February 12, 2027. After that, the Commission can adopt it as proposed, adopt it with changes, or not adopt it. If it is adopted, the final rule will set its own effective and compliance dates.
+
+Until then, Rule 204-2 and Exchange Act Rule 17a-4 apply exactly as written, and so do FINRA's own rules for broker-dealers, which the proposal does not amend. Do not shorten retention, switch off capture or stop archiving any channel on the strength of a proposal.
+
+## What would change in the adviser recordkeeping rule
+
+According to the SEC's [fact sheet](https://www.sec.gov/files/34-107098-fact-sheet.pdf), the adviser amendments would:
+
+- **Narrow the written communications that must be kept.** The core provision, Rule 204-2(a)(7), would still require advisers to keep written communications relating to recommendations or advice, receipts and deliveries of funds or securities, orders, and performance. New exceptions would carve out certain material that does not need to be kept unless another provision requires it.
+- **Allow "derived records."** An adviser could meet an obligation by producing the required information, assembled from its systems, promptly when the Commission asks.
+- **Simplify electronic storage**, including, in the fact sheet's words, "eliminating the requirement to maintain duplicate copies of records and removing references to outdated technologies."
+- **Expressly permit outsourcing** of recordkeeping to third parties, and "eliminate the requirements for on-site record retention."
+
+The new exceptions to (a)(7) are worth reading in full, because they describe the messages that clog most archives. Under the proposed text, unless another provision requires it, an adviser would not have to make and keep under the advice provision:
+
+- unsolicited market letters and similar communications of general public distribution that were not prepared by or for the adviser;
+- unsolicited communications from a person who is not a client or prospective client, if the adviser does not consider them in formulating or providing advice;
+- "any written communications that are solely administrative, logistical, information technology-related, and/or personal in nature"; and
+- automated transcriptions or summaries of oral communications, discussed in the next section.
+
+Note the word *solely*. A scheduling email that also confirms a trade instruction is not solely logistical. In practice, the exception helps most where a firm can separate categories of messages reliably, not where it would require someone to judge each message.
+
+## AI meeting transcripts: a specific answer, with a catch
+
+The most practical part of the proposal for firms using AI meeting tools is a new exception in proposed Rule 204-2(a)(7)(C)(4).
+
+[CALLOUT:Rule]
+The proposed text would exclude "any automated written transcriptions or summaries of oral communications sent or otherwise made available solely to persons who were present for such oral communications." The release explains the reasoning: oral conversations are not written communications, and an automatic transcript or summary shared only with the people who were there "does not constitute the creation of a written communication separate from the oral conversation." **The exception is narrow by design. It turns on who receives the transcript and whether anyone changes it.**
+[/CALLOUT]
+
+The release spells out where the exception stops. A transcript or summary relating to advice that is "sent (e.g., through email) or otherwise made available (e.g., by posting to a shared network folder or similar repository) to persons who were not present" would be "a new and separate written communication" that must be kept. So would one that an attendee "alters or augments," for example "by annotating the transcript or summary with additional details or highlighting key takeaways or follow-up items," before passing it to another attendee.
+
+That maps closely onto how these tools are actually used. A meeting assistant that emails its summary only to the attendees would fall inside the exception. The same summary posted automatically to a team channel or a CRM record that colleagues can open, or forwarded to an operations team who were not on the call, would not. And the edited "here are the action items" follow-up an adviser sends after the meeting would be a record in its own right.
+
+Two cautions. First, under the current rule there is no such exception, so today each AI meeting workflow should be assessed against Rule 204-2(a)(7) as it stands. Second, the exception would only cover the advice provision. If a transcript is required under another provision, or under a broker-dealer's own rules, the exception does not reach it. As with AI prompts generally, the answer depends on the workflow, which is why we recommend recording the decision workflow by workflow rather than tool by tool. (For the broader question, see [whether AI prompts are books and records](/insights/ai-prompts-books-and-records-sec-finra-audit-trail).)
+
+## The off-channel safe harbor
+
+The second half of the proposal responds to enforcement actions over business conversations held on texting and messaging apps that firms did not capture. The SEC's fact sheet acknowledges that "many covered entities, despite reasonably-designed compliance programs, have been unable to prevent all off-channel communications."
+
+Under the proposal, an adviser would "not be deemed to have violated" Rule 204-2(a)(7) "as a result of unapproved communications" if it adopts and implements written policies and procedures reasonably designed to detect and prevent them, and meets the other conditions. Broker-dealers would get a parallel provision in proposed Rule 17a-4(m), tied to the communications requirement in Rule 17a-4(b)(4), and municipal advisors in proposed Rule 15Ba1-8(g).
+
+The key definitions are short. An **approved communications platform** is one the firm "reasonably determines can be used by its supervised persons in compliance with" the rules and permits them to use for advisory business. **Unapproved communications** are written communications in the (a)(7) categories "sent or received by a supervised person on a communications platform that is not an approved communications platform."
+
+[TIMELINE]
+Policies must require an approved-platform list | Under proposed Rule 204-2(l)(1), the policies must, at a minimum, require the firm to maintain a list of approved communications platforms.
+Retain approved and detected messages | The policies must require retaining written communications on approved platforms and "any detected unapproved communications." The safe harbor does not excuse losing messages you find.
+Train at least annually | Training for supervised persons, at least annually, on the approved platforms and the prohibition on unapproved communications.
+Review at least annually and fix gaps | Under proposed (l)(2)(i), an annual review of the adequacy and effectiveness of the policies, covering how well they detect unapproved communications, any instances detected, and any action taken against the supervised person, with prompt action to remedy deficiencies.
+Keep the evidence | Under proposed (l)(2)(ii), records of the policies, of each annual review, and of compliance, including the approved-platform list and the training.
+[/TIMELINE]
+
+Read the conditions together and the safe harbor looks less like an amnesty and more like a documented program. It protects a firm whose people go off-channel despite reasonable controls. It does not protect a firm that cannot show its platform list, its training records or its annual review, because those records are themselves conditions. And it is not a defense to failing to produce records the firm did capture.
+
+## Derived records and outsourcing: useful, with strings attached
+
+Two changes affect how firms buy and run their record systems.
+
+**Derived records.** The proposal defines a derived record as "a true, accurate, and current presentation of information and/or data organized in a human-readable and reasonably usable electronic format, obtained or assembled from any source or sources, that contains all of the information that is required to be included" in the required record. An adviser could satisfy an obligation by "being able to produce a derived record and providing such derived record promptly upon request." The practical test is the word *promptly*. Being able to rebuild a record from your CRM, portfolio system and email archive only helps if someone has actually tried it and knows how long it takes.
+
+**Outsourcing.** Proposed Rule 204-2(h)(3) would expressly let an adviser engage another person to keep records or produce derived records on its behalf, but "engaging such other person does not relieve the investment adviser of any of its obligations." Many archiving and portfolio vendors also hold customer information, so the same contracts usually need to meet amended Regulation S-P. For SEC-registered advisers and broker-dealers, 17 CFR 248.30(a)(5) requires service provider oversight, and 248.30(a)(5)(i)(B) requires policies reasonably designed to ensure a provider notifies the firm no later than 72 hours after becoming aware of a breach affecting a customer information system it maintains. (State-registered and exempt reporting advisers generally fall under the FTC Safeguards Rule instead.) We covered what vendor reviews test in [vendor due diligence in 2026](/insights/vendor-due-diligence-third-party-risk-reg-sp-finra-2026).
+
+## What firms can do now
+
+None of the following depends on the proposal being adopted, and all of it is useful under the current rules. These are Centience's recommendations, not requirements.
+
+- **Write down your approved platforms.** If you cannot list today which channels your people may use for client and advisory business, with an owner for each, start there. Every version of an off-channel program begins with that list.
+- **Map each AI meeting tool's data flow.** For each tool: who receives the transcript or summary, where it is stored, whether it syncs to a CRM or shared drive, and whether people edit it. Record a retention decision per workflow, under the current rule.
+- **Test a production.** Pick a client and a month, and time how long it takes to produce their advice-related communications and order records in a usable format. That number is your real answer to "promptly."
+- **Keep training and review evidence.** Dated training records and a written annual review that looks at detection, incidents and follow-up are good practice under the compliance rule today, and they would be explicit conditions of the safe harbor.
+- **Read your recordkeeping vendor contracts.** Check what they say about production on request, data location, retention, exit, and breach notice timing.
+- **Consider commenting.** The release asks dozens of specific questions, including whether the AI transcript exception should be broader or narrower. Comments are due by February 12, 2027, under File No. S7-2026-42.
+
+If you want a quick view of where your firm stands on records, supervision and AI governance, the Centience Governance Score is a free, five-minute self-assessment.
+
+[CTA_BUTTON:Get Your Free Governance Score|/assessments/governance-score]
+
+[RELATED_SERVICE:Data Governance for Regulated Firms|Communication channels inventoried and approved, retention decisions recorded by workflow, including AI meeting tools, production tested on a schedule, and vendor terms tracked, alongside your existing IT team or MSP.|/data-governance]
+
+For how FINRA's rules treat AI-generated content at broker-dealers, see [FINRA books and records and AI](/insights/finra-books-and-records-ai-what-the-rule-requires). For the governance side of AI tools generally, see [AI governance](/ai-governance).
+
+[FAQ_ACCORDION]
+Is the SEC's recordkeeping proposal in effect? | No. The SEC proposed the amendments on December 10, 2026, and they were published in the Federal Register on December 14, 2026. Comments are due by February 12, 2027. The current Rule 204-2 and Rule 17a-4 continue to apply unless and until the Commission adopts final amendments, which would set their own compliance dates.
+Would AI meeting transcripts no longer need to be kept? | Only in a narrow case. The proposed exception covers automated transcriptions or summaries of oral communications that are sent or made available solely to people who were present. If a transcript or summary relating to advice is sent to someone who was not present, posted to a shared repository, or annotated before being shared, the release says it becomes a separate written communication that must be kept. Under the current rule there is no such exception.
+Does the off-channel safe harbor mean texting with clients is allowed? | No. The safe harbor protects a firm from a recordkeeping violation caused by unapproved communications only if it maintains policies reasonably designed to detect and prevent them, keeps an approved-platform list, retains detected messages, trains at least annually, reviews the program at least annually, and keeps records of all of it. Firms can still approve a texting platform that captures messages, which would make those messages approved communications.
+Does the safe harbor apply to broker-dealers? | Yes, as proposed. Broker-dealers would have a parallel provision in proposed Rule 17a-4(m), tied to the communications requirement in Rule 17a-4(b)(4). The proposal amends SEC rules only; it does not amend FINRA's rules, such as its supervision requirements.
+What is a derived record? | Under the proposal, a derived record is a true, accurate and current presentation of the required information in a human-readable and reasonably usable electronic format, assembled from any source or sources. An adviser could satisfy a recordkeeping obligation by being able to produce one and providing it promptly when the Commission asks.
+Can an adviser outsource its recordkeeping? | The proposal would expressly allow it, in proposed Rule 204-2(h)(3), while stating that engaging another person does not relieve the adviser of any of its obligations. Where the provider also holds customer information, SEC-registered advisers should also consider Regulation S-P's service provider oversight requirements, including the 72-hour notification provision in 17 CFR 248.30(a)(5)(i)(B).
+[/FAQ_ACCORDION]
+`,
+  },
   // ─── SEC FY2027 examination priorities: technology (November 2026) ───────
   {
     id: 30,
